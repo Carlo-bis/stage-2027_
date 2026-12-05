@@ -155,6 +155,33 @@ class HtmlLinksTests(unittest.TestCase):
         self.assertEqual(r["verdict"], "match")
 
 
+class NewAdapterTests(unittest.TestCase):
+    def setUp(self):
+        self.old = scrape.http_get
+
+    def tearDown(self):
+        scrape.http_get = self.old
+
+    def test_workable(self):
+        scrape.http_get = lambda url, **kw: json.dumps({"jobs": [
+            {"title": "Investment Intern", "shortcode": "AB1", "employment_type": "Internship", "city": "Milan",
+             "country": "Italy", "url": "https://apply.workable.com/x/j/AB1/", "published_on": "2026-12-01",
+             "description": "<p>Summer internship of 10 weeks.</p>"}]})
+        [j] = scrape.fetch_workable({"params": {"account": "x"}})
+        self.assertEqual((j["location"], j["ext_id"], j["published"]), ("Milan, Italy", "AB1", "2026-12-01"))
+        self.assertEqual(scrape.classify(j)["verdict"], "match")
+
+    def test_ashby(self):
+        scrape.http_get = lambda url, **kw: json.dumps({"jobs": [
+            {"id": "u1", "title": "Revenue Operations Intern", "location": "Milan, Italy", "isListed": True,
+             "jobUrl": "https://jobs.ashbyhq.com/s/u1", "publishedAt": "2026-11-30T10:00:00Z",
+             "descriptionPlain": "Internship, 6 months."},
+            {"id": "u2", "title": "Hidden", "isListed": False}]})
+        jobs = scrape.fetch_ashby({"params": {"board": "s"}})
+        self.assertEqual([j["title"] for j in jobs], ["Revenue Operations Intern"])
+        self.assertEqual(scrape.classify(jobs[0])["verdict"], "excluded")
+
+
 class PipelineTests(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
