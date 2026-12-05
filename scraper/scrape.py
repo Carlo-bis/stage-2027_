@@ -24,7 +24,7 @@ import sys
 import time
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib import parse, request, robotparser
+from urllib import error, parse, request, robotparser
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES_FILE = ROOT / "data" / "sources.json"
@@ -33,6 +33,7 @@ OUT_FILE = ROOT / "site" / "data" / "offers.json"
 
 UA = "stage-2027-tracker/1.0 (ricerca personale di stage; accesso rispettoso, 1 volta al giorno)"
 CLOSED_KEEP_DAYS = 45
+CLOSE_AFTER_DAYS = 3  # giorni di assenza prima di considerare chiusa un'offerta
 
 # ---------------------------------------------------------------- riconoscimento
 
@@ -197,7 +198,8 @@ def location_class(location: str) -> str:
 FINANCE_CATEGORIES = {"banca", "asset_management", "vc_pe", "family_office"}
 NON_FIN_RE = re.compile(
     r"(software|engineer|developer|devops|sviluppator|designer|\bhr\b|human resources|recruit|legal|counsel|"
-    r"marketing|communication|facilit|\bit support\b|cyber|infrastructure)",
+    r"marketing|communication|facilit|\bit support\b|cyber|infrastructure|data engineer|security|legali|"
+    r"contenzioso|events?\b)",
     re.I,
 )
 
@@ -247,6 +249,11 @@ def classify(raw: dict) -> dict:
     if raw.get("duration_text"):
         months = parse_durations(raw["duration_text"], require_context=False) or months
     d_ok = duration_ok(months)
+    assumed = False
+    if d_ok is None and not months and raw.get("assume_months"):
+        # la fonte dichiara una durata tipica (es. stage extracurriculari Intesa: 6 mesi) e l'annuncio non dice altro
+        months, assumed = [float(raw["assume_months"])], True
+        d_ok = duration_ok(months)
     s_ok = season_ok(" ".join(filter(None, [title, explicit, description[:3000]])))
     loc = location_class(location)
     is_intern = bool(INTERN_RE.search(title) or INTERN_RE.search(raw.get("commitment", "")) or raw.get("force_intern"))
@@ -257,7 +264,8 @@ def classify(raw: dict) -> dict:
     if loc == "fuori":
         excluded.append(f"sede fuori criteri ({location})")
     if d_ok is False:
-        excluded.append("durata " + ("oltre i 3 mesi: " + "/".join(f"{m:g}" for m in months) + " mesi"))
+        label = "presunta (tipica della fonte)" if assumed else "oltre i 3 mesi"
+        excluded.append(f"durata {label}: " + "/".join(f"{m:g}" for m in months) + " mesi")
     if s_ok is False:
         excluded.append("partenza non estiva")
 
@@ -288,12 +296,22 @@ class Blocked(Exception):
     """robots.txt non consente l'accesso automatico."""
 
 
-def http_get(url: str, timeout: int = 25, data: bytes | None = None, headers: dict | None = None) -> str:
-    req = request.Request(url, data=data, headers={"User-Agent": UA, "Accept": "*/*", **(headers or {})})
-    with request.urlopen(req, timeout=timeout) as resp:
-        raw = resp.read(5_000_000)
-        charset = resp.headers.get_content_charset() or "utf-8"
-    return raw.decode(charset, errors="replace")
+def http_get(url: str, timeout: int = 25, data: bytes | None = None, headers: dict | None = None, retries: int = 2) -> str:
+    """GET/POST con nuovi tentativi su 429/502/503/504 (es. Workday di Julius Baer risponde spesso 429)."""
+    hdrs = {"User-Agent": UA, "Accept": "*/*", "Accept-Language": "en-US,en;q=0.8,it;q=0.6", **(headers or {})}
+    for attempt in range(retries + 1):
+        req = request.Request(url, data=data, headers=hdrs)
+        try:
+            with request.urlopen(req, timeout=timeout) as resp:
+                raw = resp.read(5_000_000)
+                charset = resp.headers.get_content_charset() or "utf-8"
+            return raw.decode(charset, errors="replace")
+        except error.HTTPError as e:
+            if e.code not in (429, 502, 503, 504) or attempt == retries:
+                raise
+            wait = e.headers.get("Retry-After", "")
+            time.sleep(min(int(wait), 60) if wait.isdigit() else 10 * (attempt + 1))
+    raise RuntimeError("non raggiungibile")  # non si arriva mai qui
 
 
 _robots: dict[str, robotparser.RobotFileParser | None] = {}
@@ -445,23 +463,84 @@ def fetch_workday(src: dict) -> list[dict]:
     p = src["params"]
     host, tenant, site = p["host"], p["tenant"], p["site"]
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
+    jh = {"Content-Type": "application/json", "Accept": "application/json"}
+    out, seen = [], set()
+    # la ricerca Workday è "sfumata": "intern" restituisce anche ruoli normali; si filtra dopo
+    for term in p.get("searches") or [p.get("search", "intern")]:
+        offset = 0
+        for _ in range(5):
+            body = json.dumps({"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term})
+            data = json.loads(http_get(api, data=body.encode(), headers=jh))
+            posts = data.get("jobPostings", [])
+            for j in posts:
+                path = j.get("externalPath", "")
+                if path in seen:
+                    continue
+                seen.add(path)
+                out.append({
+                    "title": j.get("title", ""),
+                    "location": j.get("locationsText", ""),
+                    "url": f"https://{host}/en-US/{site}{path}",
+                    "published": "",
+                    "description": " ".join(j.get("bulletFields") or []),
+                    "ext_id": path,
+                })
+            offset += 20
+            if not posts or offset >= data.get("total", 0):
+                break
+            time.sleep(1)
+    # dettaglio solo per gli annunci che sembrano stage: descrizione completa, sede, data di pubblicazione
+    for item in out:
+        if not INTERN_RE.search(item["title"]):
+            continue
+        try:
+            time.sleep(1)
+            info = json.loads(http_get(f"https://{host}/wday/cxs/{tenant}/{site}{item['ext_id']}", headers={"Accept": "application/json"}))
+            info = info.get("jobPostingInfo") or {}
+            item["description"] = html_to_text(info.get("jobDescription") or "") or item["description"]
+            extra = [info.get("location", "")] + list(info.get("additionalLocations") or [])
+            if item["location"] in ("", None) or re.match(r"^\d+ Locations?$", item["location"] or ""):
+                item["location"] = ", ".join(x for x in extra if x)
+            item["published"] = (info.get("startDate") or "")[:10]
+            if info.get("timeType"):
+                item["commitment"] = info["timeType"]
+        except Exception:
+            pass  # resta l'annuncio con i dati dell'elenco
+    return out
+
+
+def fetch_smartrecruiters(src: dict) -> list[dict]:
+    company = src["params"]["company"]
+    api = f"https://api.smartrecruiters.com/v1/companies/{company}/postings"
     out, offset = [], 0
-    for _ in range(5):
-        body = json.dumps({"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": p.get("search", "intern")})
-        data = json.loads(http_get(api, data=body.encode(), headers={"Content-Type": "application/json", "Accept": "application/json"}))
-        posts = data.get("jobPostings", [])
-        for j in posts:
+    for _ in range(10):
+        data = json.loads(http_get(f"{api}?limit=100&offset={offset}"))
+        for j in data.get("content", []):
+            loc = j.get("location") or {}
+            level = (j.get("experienceLevel") or {}).get("label", "")
+            etype = (j.get("typeOfEmployment") or {}).get("label", "")
             out.append({
-                "title": j.get("title", ""),
-                "location": j.get("locationsText", ""),
-                "url": f"https://{host}/en-US/{site}{j.get('externalPath', '')}",
-                "published": "",
-                "description": " ".join(j.get("bulletFields") or []),
-                "ext_id": j.get("externalPath", ""),
+                "title": j.get("name", ""),
+                "commitment": " ".join(filter(None, [level, etype])),
+                "location": loc.get("fullLocation") or ", ".join(filter(None, [loc.get("city"), loc.get("country")])),
+                "url": f"https://jobs.smartrecruiters.com/{company}/{j.get('id', '')}",
+                "published": (j.get("releasedDate") or "")[:10],
+                "description": "",
+                "ext_id": str(j.get("id", "")),
             })
-        offset += 20
-        if not posts or offset >= data.get("total", 0):
+        offset += 100
+        if offset >= data.get("totalFound", 0):
             break
+    for item in out:
+        if not (INTERN_RE.search(item["title"]) or INTERN_RE.search(item["commitment"])):
+            continue
+        try:
+            time.sleep(0.5)
+            d = json.loads(http_get(f"{api}/{item['ext_id']}"))
+            sections = ((d.get("jobAd") or {}).get("sections") or {}).values()
+            item["description"] = html_to_text("\n".join(s.get("text", "") for s in sections if isinstance(s, dict)))
+        except Exception:
+            pass
     return out
 
 
@@ -474,6 +553,31 @@ def guess_location(text: str) -> str:
     return ""
 
 
+def is_job_link(href: str, text: str, list_url: str, pattern: str = "") -> bool:
+    """Scarta i link di navigazione (cambio lingua, ordinamento, filtri) che contengono la parola cercata solo
+    perché ripetono la query della pagina, es. ?q=stage&locale=en_US. Con `pattern` (regex sul percorso,
+    es. "/job/") tiene solo i link che lo rispettano."""
+    href_p, list_p = parse.urlparse(href), parse.urlparse(list_url)
+    if pattern:
+        return bool(re.search(pattern, href_p.path))
+    if href_p.netloc == list_p.netloc and href_p.path == list_p.path:
+        return False  # stessa pagina con altri parametri
+    path = parse.unquote(href_p.path)
+    return bool(INTERN_RE.search(text) or INTERN_RE.search(path))
+
+
+def location_from_url(url: str) -> str:
+    """Molti portali (es. SuccessFactors di Intesa) mettono la città nel percorso: /job/Milano-Titolo/123/."""
+    raw_path = parse.unquote(parse.urlparse(url).path)
+    path = raw_path.replace("-", " ").replace("_", " ")
+    m = re.search(r"/job/([^/]+)/", raw_path)
+    if m:
+        first = m.group(1).split("-")[0]
+        if first and first[0].isupper():
+            return first
+    return guess_location(path)
+
+
 def fetch_html_links(src: dict) -> list[dict]:
     p = src["params"]
     url = p["url"]
@@ -482,21 +586,27 @@ def fetch_html_links(src: dict) -> list[dict]:
     page = http_get(url)
     seen, items = set(), []
     for href, text in extract_links(page, url):
-        if href in seen or not (INTERN_RE.search(text) or INTERN_RE.search(parse.unquote(href))):
+        href = href.split("#")[0]
+        if href in seen or not is_job_link(href, text, url, p.get("link_pattern", "")):
+            continue
+        if not INTERN_RE.search(text + " " + parse.unquote(href)):
             continue
         seen.add(href)
         items.append((href, text))
     out = []
-    for href, text in items[: p.get("limit", 15)]:
-        item = {"title": text or "Stage", "location": "", "url": href, "published": "", "description": "", "ext_id": href}
-        if p.get("detail", True) and allowed_by_robots(href):
+    for href, text in items[: p.get("limit", 40)]:
+        item = {"title": text or "Stage", "location": location_from_url(href), "url": href,
+                "published": "", "description": "", "ext_id": href}
+        if p.get("detail", True):
             try:
+                if not allowed_by_robots(href):
+                    raise Blocked("robots")
                 time.sleep(0.7)
                 body = html_to_text(http_get(href))
                 item["description"] = body[:6000]
-                item["location"] = guess_location(body)
-            except Exception:
-                pass
+                item["location"] = item["location"] or guess_location(body)  # la sede nell'URL è più affidabile
+            except Exception as e:
+                item["detail_error"] = type(e).__name__
         out.append(item)
     return out
 
@@ -506,6 +616,7 @@ ADAPTERS = {
     "lever": fetch_lever,
     "recruitee": fetch_recruitee,
     "workday": fetch_workday,
+    "smartrecruiters": fetch_smartrecruiters,
     "html_links": fetch_html_links,
 }
 
@@ -541,7 +652,11 @@ def build_offer(raw: dict, src: dict, origin: str, today: str) -> dict:
         "confidence": raw.get("confidence", ""),
         "checked_on": raw.get("checked_on", today if origin == "auto" else ""),
     }
-    offer.update(classify({**raw, "title": offer["title"], "location": offer["location"], "description": description}))
+    if raw.get("detail_error"):
+        offer["detail_error"] = raw["detail_error"]
+    assume = (src.get("params") or {}).get("assume_months")
+    offer.update(classify({**raw, "title": offer["title"], "location": offer["location"], "description": description,
+                           "assume_months": raw.get("assume_months") or assume}))
     return offer
 
 
@@ -602,18 +717,37 @@ def run(offline: bool, today: str | None = None) -> dict:
         o = build_offer({**lead, "ext_id": key}, src, "manuale", today)
         (excluded if o["verdict"] == "excluded" else offers)[o["id"]] = o
 
-    # prima volta vista / ultima volta vista
-    for oid, o in offers.items():
-        old = prev_offers.get(oid)
-        o["first_seen"] = old["first_seen"] if old else today
-        o["last_seen"] = today
-    new_ids = [oid for oid, o in offers.items() if oid not in prev_offers and previous]
+    today_d = dt.date.fromisoformat(today)
+    closed = [c for c in previous.get("closed", []) if (today_d - dt.date.fromisoformat(c.get("closed_on", today))).days <= CLOSED_KEEP_DAYS]
+    closed_by_id = {c["id"]: c for c in closed}
+    # tutte le offerte già viste (anche scartate) non vanno più segnalate come nuove
+    known = set(prev_offers) | set(closed_by_id) | set(previous.get("seen_ids", []))
 
-    # offerte sparite da fonti che hanno risposto: segnate come chiuse
-    closed = [c for c in previous.get("closed", []) if (dt.date.fromisoformat(today) - dt.date.fromisoformat(c.get("closed_on", today))).days <= CLOSED_KEEP_DAYS]
+    # prima volta vista / ultima volta vista; un'offerta che ricompare dopo essere "sparita" non è nuova
+    for oid, o in offers.items():
+        old = prev_offers.get(oid) or closed_by_id.pop(oid, None)
+        o["first_seen"] = old["first_seen"] if old and old.get("first_seen") else today
+        o["last_seen"] = today
+    closed = list(closed_by_id.values())
+    # una fonte appena aggiunta (o mai riuscita prima) fa da base: le sue offerte non generano avvisi al primo giro
+    prev_ok = {st["id"] for st in previous.get("sources", []) if st.get("run") == "ok"}
+    new_ids = [oid for oid, o in offers.items()
+               if oid not in known and (o["origin"] != "auto" or o["source_id"] in prev_ok)] if previous else []
+
+    # offerte sparite da fonti che hanno risposto: chiuse solo dopo CLOSE_AFTER_DAYS giorni di assenza,
+    # perché le pagine con elenchi parziali (es. prime N offerte) fanno "lampeggiare" gli annunci
     for oid, old in prev_offers.items():
-        if oid not in offers and old.get("source_id") in ok_sources and old.get("origin") == "auto":
+        if oid in offers or oid in excluded or old.get("origin") != "auto":
+            continue
+        if old.get("source_id") not in ok_sources:
+            offers[oid] = old  # fonte in errore: si tiene l'offerta com'era
+            continue
+        last = dt.date.fromisoformat(old.get("last_seen") or today)
+        if (today_d - last).days < CLOSE_AFTER_DAYS:
+            offers[oid] = old
+        else:
             closed.append({**old, "closed_on": today})
+    seen_ids = sorted(known | set(offers) | set(excluded))
 
     result = {
         "schema": 1,
@@ -626,24 +760,38 @@ def run(offline: bool, today: str | None = None) -> dict:
         "closed": closed,
         "sources": statuses,
         "new_ids": new_ids,
+        "seen_ids": seen_ids,
     }
     return result
 
 
 def write_notification(result: dict, path: Path, site_url: str, mention: str) -> bool:
-    fresh = [o for o in result["offers"] if o["id"] in set(result["new_ids"]) and o["relevance"] != "bassa"]
-    if not fresh:
+    new = set(result["new_ids"])
+    fresh = [o for o in result["offers"] if o["id"] in new and o["relevance"] != "bassa"]
+    matches = [o for o in fresh if o["verdict"] == "match"]
+    # "da verificare" entra nell'avviso solo se almeno sede o periodo sono già noti come compatibili:
+    # un annuncio di cui non si sa nulla resta nella dashboard senza generare una notifica
+    checks = [o for o in fresh if o["verdict"] == "check" and (o["location_class"] != "sconosciuta" or o["summer_ok"])]
+    if not (matches or checks):
         if path.exists():
             path.unlink()
         return False
-    lines = []
-    if mention:
-        lines.append(f"@{mention} ci sono nuove offerte di stage.\n")
-    for o in fresh:
+
+    def line(o: dict) -> str:
         where = o["location"] or "sede da verificare"
         dl = f", scadenza {o['deadline']}" if o["deadline"] else ""
         flag = "" if o["verdict"] == "match" else f" _(da verificare: {', '.join(o['reasons'])})_"
-        lines.append(f"- **{o['company']}**: {o['title']} ({where}{dl}) [apri l'offerta]({o['url']}){flag}")
+        return f"- **{o['company']}**: {o['title']} ({where}{dl}) [apri l'offerta]({o['url']}){flag}"
+
+    lines = []
+    if mention:
+        lines.append(f"@{mention} ci sono nuove offerte di stage.\n")
+    if matches:
+        lines.append("### Corrispondono ai criteri")
+        lines += [line(o) for o in matches]
+    if checks:
+        lines.append("\n### Da verificare")
+        lines += [line(o) for o in checks]
     if site_url:
         lines.append(f"\nDashboard: {site_url}")
     path.parent.mkdir(parents=True, exist_ok=True)
