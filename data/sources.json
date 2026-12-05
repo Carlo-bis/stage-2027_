@@ -1,5 +1,5 @@
 {
- "_comment": "Fonti ufficiali monitorate. type = greenhouse | lever | recruitee | workday | smartrecruiters | html_links | manual. Le fonti 'manual' non vengono lette dallo scraper: compaiono nella scheda Fonti come elenco di pagine da controllare a mano. Per aggiungere una fonte basta copiare una riga. verified=true significa che il 20-21 ottobre 2026 la pagina o l'API ha risposto con dati reali. Parametri utili: html_links.link_pattern (regex sul percorso dei link agli annunci), workday.searches (più ricerche), assume_months (durata tipica della fonte, usata solo se l'annuncio non la indica).",
+ "_comment": "Fonti ufficiali monitorate. type = greenhouse | lever | recruitee | workday | smartrecruiters | workable | ashby | html_links | manual. Le fonti 'manual' non vengono lette dallo scraper: compaiono nella scheda Fonti come elenco di pagine da controllare a mano. Per aggiungere una fonte basta copiare una riga. verified=true significa che il 20-21 ottobre 2026 la pagina o l'API ha risposto con dati reali. Parametri utili: html_links.link_pattern (regex sul percorso dei link agli annunci), workday.searches (più ricerche), assume_months (durata tipica della fonte, usata solo se l'annuncio non la indica).",
  "sources": [
   {
    "id": "scalapay",
@@ -149,7 +149,7 @@
    "type": "manual",
    "careers_url": "https://www.goldmansachs.com/careers/students/programs-and-internships/emea/summer-analyst-programme",
    "verified": true,
-   "note": "Il portale higher.gs.com è bloccato da robots.txt."
+   "note": "Portale Avature, senza API pubblica; higher.gs.com è bloccato da robots.txt."
   },
   {
    "id": "jpmorgan",
@@ -180,7 +180,7 @@
    "type": "manual",
    "careers_url": "https://www.pictet.com/ch/en/careers/internship-programmes",
    "verified": true,
-   "note": "Stage estivi di 2-3 mesi a Ginevra con partenza giugno o luglio.",
+   "note": "Portale SuccessFactors (sonda del 5 dicembre). Stage estivi di 2-3 mesi a Ginevra con partenza giugno o luglio.",
    "opens_hint": "Recruiting a marzo 2027."
   },
   {
@@ -262,17 +262,20 @@
    "type": "manual",
    "careers_url": "https://www.nexigroup.com/en/people/careers/job-openings/",
    "verified": true,
-   "note": "Il Graduate Program dura 12 mesi ed è un'assunzione."
+   "note": "Portale Oracle HCM (sonda del 5 dicembre). Il Graduate Program dura 12 mesi ed è un'assunzione."
   },
   {
    "id": "moneyfarm",
    "name": "Moneyfarm",
    "category": "fintech",
    "city": "Milano / Londra",
-   "type": "manual",
+   "type": "workable",
    "careers_url": "https://www.moneyfarm.com/uk/jobs/",
    "verified": true,
-   "note": "Nessun ATS leggibile."
+   "note": "API pubblica Workable, trovata nella pagina carriere ufficiale (sonda del 5 dicembre 2026: 16 annunci, nessuno stage).",
+   "params": {
+    "account": "moneyfarm"
+   }
   },
   {
    "id": "cdp-venture-capital",
@@ -324,7 +327,7 @@
    "type": "manual",
    "careers_url": "https://www.morganstanley.com/people-opportunities/students-graduates/programs/summer-analyst",
    "verified": true,
-   "note": "La ricerca students & graduates risultava vuota il 20 ottobre."
+   "note": "Portale Eightfold/SuccessFactors, senza API pubblica semplice (sonda del 5 dicembre)."
   },
   {
    "id": "citi",
@@ -496,10 +499,13 @@
    "name": "Satispay",
    "category": "fintech",
    "city": "Milano",
-   "type": "manual",
+   "type": "ashby",
    "careers_url": "https://www.satispay.com/careers",
-   "verified": false,
-   "note": "Link non verificato: controllare la pagina carriere e, se ha un sistema di annunci automatico, dirmelo per collegarlo allo scraper."
+   "verified": true,
+   "note": "API pubblica Ashby, trovata nella pagina carriere ufficiale (sonda del 5 dicembre 2026: 79 annunci, 2 stage a Milano).",
+   "params": {
+    "board": "satispay"
+   }
   },
   {
    "id": "illimity",
@@ -583,4 +589,3 @@
   }
  ]
 }
-
