@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T14:43:21Z",
+ "generated_at": "2026-12-05T14:46:47Z",
  "offers": [
   {
    "id": "dbe6ed1007ca",
@@ -2102,7 +2102,7 @@
    "opens_hint": null,
    "count": 10,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "ok"
   },
   {
@@ -2117,7 +2117,7 @@
    "opens_hint": null,
    "count": 8,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "ok"
   },
   {
@@ -2132,7 +2132,7 @@
    "opens_hint": null,
    "count": 15,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "ok"
   },
   {
@@ -2147,7 +2147,7 @@
    "opens_hint": null,
    "count": 11,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "ok"
   },
   {
@@ -2162,7 +2162,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "ok"
   },
   {
@@ -2177,7 +2177,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "ok"
   },
   {
@@ -2192,7 +2192,7 @@
    "opens_hint": "Stage estivi di circa 10 settimane con partenza a luglio; candidature fino a fine marzo (dalla pagina ufficiale).",
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "errore"
   },
   {
@@ -2207,7 +2207,7 @@
    "opens_hint": null,
    "count": 23,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "ok"
   },
   {
@@ -2222,7 +2222,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "errore"
   },
   {
@@ -2237,7 +2237,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2252,7 +2252,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2267,7 +2267,7 @@
    "opens_hint": "Candidature per le partenze di luglio e settembre: tra gennaio e marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2282,7 +2282,7 @@
    "opens_hint": "Recruiting a marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2297,7 +2297,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2312,7 +2312,7 @@
    "opens_hint": "Candidature dal 5 al 15 novembre 2026 (per la partenza di marzo).",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2327,7 +2327,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2342,7 +2342,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2357,7 +2357,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2372,7 +2372,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2387,7 +2387,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2402,7 +2402,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2417,7 +2417,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2432,7 +2432,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2447,7 +2447,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2462,7 +2462,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "errore"
   },
   {
@@ -2477,7 +2477,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2492,7 +2492,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "errore"
   },
   {
@@ -2507,7 +2507,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2522,7 +2522,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2537,7 +2537,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2552,7 +2552,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2567,7 +2567,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2582,7 +2582,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2597,7 +2597,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2612,7 +2612,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2627,7 +2627,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2642,7 +2642,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2657,7 +2657,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2672,7 +2672,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2687,7 +2687,7 @@
    "opens_hint": null,
    "count": 36,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "ok"
   },
   {
@@ -2702,7 +2702,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2717,7 +2717,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2732,7 +2732,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2747,7 +2747,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2762,7 +2762,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2777,7 +2777,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2792,7 +2792,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2807,7 +2807,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2822,7 +2822,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   },
   {
@@ -2837,7 +2837,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:43:21Z",
+   "checked_at": "2026-12-05T14:46:47Z",
    "run": "manuale"
   }
  ],
