@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T15:17:58Z",
+ "generated_at": "2026-12-05T15:42:23Z",
  "offers": [
   {
    "id": "dbe6ed1007ca",
@@ -195,6 +195,39 @@
    "last_seen": "2026-12-05"
   },
   {
+   "id": "9124c9738269",
+   "source_id": "deutsche-bank",
+   "origin": "auto",
+   "company": "Deutsche Bank",
+   "category": "banca",
+   "title": "Internship Trade Finance & International Lending Sales - Corporate Bank - Milan (f/m/x)",
+   "location": "Milano Bicocca Calendario 3",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Bicocca-Calendario-3/Internship-Trade-Finance---International-Lending-Sales---Corporate-Bank---Milan--f-m-x-_R0459373",
+   "published": null,
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "R0459373",
+   "description": "R0459373",
+   "confidence": "",
+   "checked_on": "2026-12-05",
+   "location_class": "milano",
+   "duration_months": [],
+   "duration_ok": null,
+   "summer_ok": null,
+   "relevance": "alta",
+   "verdict": "check",
+   "reasons": [
+    "durata non indicata o ambigua",
+    "periodo non indicato"
+   ],
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "id": "0040240531ee",
    "source_id": "deutsche-bank",
    "origin": "auto",
@@ -294,6 +327,39 @@
    "last_seen": "2026-12-05"
   },
   {
+   "id": "3f6c92b5fdd3",
+   "source_id": "deutsche-bank",
+   "origin": "auto",
+   "company": "Deutsche Bank",
+   "category": "banca",
+   "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
+   "location": "Milano Via Turati 25-27",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455356",
+   "published": null,
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "R0455356",
+   "description": "R0455356",
+   "confidence": "",
+   "checked_on": "2026-12-05",
+   "location_class": "milano",
+   "duration_months": [],
+   "duration_ok": null,
+   "summer_ok": null,
+   "relevance": "alta",
+   "verdict": "check",
+   "reasons": [
+    "durata non indicata o ambigua",
+    "periodo non indicato"
+   ],
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "id": "9f735815d14d",
    "source_id": "goldman-sachs",
    "origin": "manuale",
@@ -327,6 +393,72 @@
    "last_seen": "2026-12-05"
   },
   {
+   "id": "81705d56b601",
+   "source_id": "satispay",
+   "origin": "auto",
+   "company": "Satispay",
+   "category": "fintech",
+   "title": "People Experience & Development Intern",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/dfa1807b-5dd2-47c1-a83c-8316c2082e29",
+   "published": "2026-11-26",
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits,…",
+   "description": "About us\n\nTraditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance.\n\nThat means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close.\n\nWe follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world.\n\nIf you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And together, you'll build something worth being proud of.\n\n\n\nWhat you'll be doing\n\nAs our People Experience & Development Intern, you'll play a hands-on role in building an engaging, continuous-learning work environment and nurturing our company culture in a fast-paced European scale-up. Here's what that looks like in practice:\n\n - Coordinate Learning & Development programs - Organize training sessions, prepare learning materials, schedule workshops, and manage logistics for technical, soft-skill, and leadership development initiatives.\n\n - Assist the performance management process - Provide end-to-end support for performance review rollouts in Lattice (from platform architecture and cycle rollout to data analytics), guide employees on daily tool use, and explore emerging AI tools to foster continuous feedback.\n\n - Cross-functional collaboration - Partner closely with People Operations, Talent Acquisition, and Internal Communication on ad-hoc culture and employer-branding projects.\n\n\n\nWho we're looking for\n\nThis role needs someone genuinely curious about workplace culture and mode",
+   "confidence": "",
+   "checked_on": "2026-12-05",
+   "location_class": "milano",
+   "duration_months": [],
+   "duration_ok": null,
+   "summer_ok": null,
+   "relevance": "media",
+   "verdict": "check",
+   "reasons": [
+    "durata non indicata o ambigua",
+    "periodo non indicato"
+   ],
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "id": "978803422bfb",
+   "source_id": "satispay",
+   "origin": "auto",
+   "company": "Satispay",
+   "category": "fintech",
+   "title": "Revenue Operations Intern",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/5c4290cf-9588-4cd5-a7b3-f379376b35c2",
+   "published": "2026-11-30",
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits,…",
+   "description": "About us\n\nTraditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance.\n\nThat means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close.\n\nWe follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world.\n\nIf you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And together, you'll build something worth being proud of.\n\n\n\nWhat you'll be doing\n\nAs our Revenue Operations Intern, you'll step directly into the operational engine room of Satispay’s commercial organisation. Sitting at the crossroads of Sales, Operations, Marketing, Data, and CRM, you'll work side-by-side with our Revenue Operations Managers in a hands-on, fast-paced role combining commercial analytics, structured problem-solving, and tech rollout execution.\n\nYour scope will split between Core Revenue Operations & Commercial Analytics (~70%) and New LMS Go-Live & Sales Enablement (~30%). Here's what that looks like in practice:\n\n - Funnel & lead operations: Monitor lead routing, operational queues, and pipeline health to spot bottlenecks and keep our commercial teams moving fast.\n\n - Data analysis & CRM hygiene: Run structured analyses on commercial KPIs, conversion rates, and sales performance using CRM data, keeping our data foundations clean and reliable.\n\n - Process building & documentation: Partner with RevOps and CRM Managers to design, build, and document end-to-end comme",
+   "confidence": "",
+   "checked_on": "2026-12-05",
+   "location_class": "milano",
+   "duration_months": [],
+   "duration_ok": null,
+   "summer_ok": null,
+   "relevance": "media",
+   "verdict": "check",
+   "reasons": [
+    "durata non indicata o ambigua",
+    "periodo non indicato"
+   ],
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "id": "fb63de897ff0",
    "source_id": "citi",
    "origin": "auto",
@@ -335,6 +467,38 @@
    "title": "Banking, Corporate Banking, Summer Analyst, Zurich - Switzerland, 2027",
    "location": "Zurich  Switzerland",
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Zurich--Switzerland/Banking--Corporate-Banking--Summer-Analyst--Zurich---Switzerland--2027_26994896",
+   "published": "2026-09-22",
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "You're the brain behind our work. You're ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it's honing your skills or building your network, we know that success can't come without growth. Our programs equip you with…",
+   "description": "You're the brain behind our work.\nYou're ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it's honing your skills or building your network, we know that success can't come without growth. Our programs equip you with the knowledge and training you need to play a valuable role in your team and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.\nCiti is looking for a Summer Analyst to join the Corporate Banking team in Zurich. The start date will be June 2027. \nCorporate Bankers are relationship-focused finance professionals responsible for understanding the wide range of complex financial issues facing our clients around the world. As a Corporate Banker, you will drive the client dialogue on capital structure, liability management, liquidity and funding strategies, risk management, and investment solutions.\nUnique to Citi, Corporate Bankers are also responsible for deciding where to invest the firm's capital and executing on those investments. Corporate Bankers work in partnership with various Citi groups across the firm including Risk Management, Investment Banking, and Capital Markets Origination. If none of these terms make sense right now, that's ok! Our Summer Analyst program is designed to help you increase your knowledge, so whatever your degree is in we will give you the training and support you need to excel.\nWe provide you with the knowledge and skills you need to succeed.\nWe're committed to teaching you the ropes. The 10 week Summer Analyst program starts in June. You will be placed with the Corporate Banking team in Zurich to work with for the duration of the program. Successful Summer Analysts will be considered for a full t",
+   "confidence": "",
+   "checked_on": "2026-12-05",
+   "location_class": "svizzera",
+   "duration_months": [
+    2.3
+   ],
+   "duration_ok": true,
+   "summer_ok": true,
+   "relevance": "alta",
+   "verdict": "match",
+   "reasons": [],
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "id": "3231f3853c50",
+   "source_id": "deutsche-bank",
+   "origin": "auto",
+   "company": "Deutsche Bank",
+   "category": "banca",
+   "title": "Internship – Fixed Income Sales and Trading (f/m/x)",
+   "location": "Zürich Uraniastrasse 9",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Zrich-Uraniastrasse-9/Internship---Fixed-Income-Sales-and-Trading--f-m-x-_R0457690",
    "published": null,
    "deadline": null,
    "deadline_note": "",
@@ -342,18 +506,19 @@
    "period_text": "",
    "process_text": "",
    "requirements": "",
-   "summary": "26994896",
-   "description": "26994896",
+   "summary": "R0457690",
+   "description": "R0457690",
    "confidence": "",
    "checked_on": "2026-12-05",
    "location_class": "svizzera",
    "duration_months": [],
    "duration_ok": null,
-   "summer_ok": true,
+   "summer_ok": null,
    "relevance": "alta",
    "verdict": "check",
    "reasons": [
-    "durata non indicata o ambigua"
+    "durata non indicata o ambigua",
+    "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
@@ -753,7 +918,8 @@
    "location": "Mississauga Ontario Canada",
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Functions---Internal-Audit--Summer-Analyst---Mississauga--ON-2027_26951380",
    "reasons": [
-    "sede fuori criteri (Mississauga Ontario Canada)"
+    "sede fuori criteri (Mississauga Ontario Canada)",
+    "durata oltre i 3 mesi: 3.7 mesi"
    ],
    "origin": "auto"
   },
@@ -1176,37 +1342,13 @@
    "origin": "auto"
   },
   {
-   "id": "9124c9738269",
-   "company": "Deutsche Bank",
-   "title": "Internship Trade Finance & International Lending Sales - Corporate Bank - Milan (f/m/x)",
-   "location": "Milano Bicocca Calendario 3",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Bicocca-Calendario-3/Internship-Trade-Finance---International-Lending-Sales---Corporate-Bank---Milan--f-m-x-_R0459373",
-   "reasons": [
-    "durata oltre i 3 mesi: 6 mesi",
-    "partenza non estiva"
-   ],
-   "origin": "auto"
-  },
-  {
-   "id": "3f6c92b5fdd3",
-   "company": "Deutsche Bank",
-   "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
-   "location": "Milano Via Turati 25-27",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455356",
-   "reasons": [
-    "durata oltre i 3 mesi: 6/6 mesi"
-   ],
-   "origin": "auto"
-  },
-  {
    "id": "7d7044323dec",
    "company": "Deutsche Bank",
    "title": "2027 Summer Internship - Client Coverage (Xtrackers + Private Wealth Sales) - Hong Kong SAR",
    "location": "Hong Kong, Intl Commerce Ctr",
    "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Hong-Kong-Intl-Commerce-Ctr/XMLNAME-2027-Summer-Internship---Client-Coverage--Xtrackers---Private-Wealth-Sales----Hong-Kong-SAR_R0445556-1",
    "reasons": [
-    "sede fuori criteri (Hong Kong, Intl Commerce Ctr)",
-    "durata oltre i 3 mesi: 12 mesi"
+    "sede fuori criteri (Hong Kong, Intl Commerce Ctr)"
    ],
    "origin": "auto"
   },
@@ -1389,7 +1531,7 @@
    "location": "Zurich",
    "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Intern---DCFO-P-BS-100-----Fixed-Term-Contract-of-5-6-months---Julius-Baer-s-Intern-Programme---f-m-d-_r-20015-1",
    "reasons": [
-    "durata oltre i 3 mesi: 5/6/5/6 mesi"
+    "durata oltre i 3 mesi: 5/6 mesi"
    ],
    "origin": "auto"
   },
@@ -1400,8 +1542,7 @@
    "location": "Zurich",
    "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Strategic-Pricing---Product-Management-Intern-100---f-m-d-----Fixed-Term-Contract-of-6-12-months-_r-20118",
    "reasons": [
-    "durata oltre i 3 mesi: 6/12 mesi",
-    "partenza non estiva"
+    "durata oltre i 3 mesi: 6/12 mesi"
    ],
    "origin": "auto"
   },
@@ -2110,6 +2251,1016 @@
    "reasons": [
     "non è uno stage",
     "sede fuori criteri (San Francisco, United States of America)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "07559c8b2aa2",
+   "company": "Moneyfarm",
+   "title": "Copywriter UK",
+   "location": "London, United Kingdom",
+   "url": "https://apply.workable.com/j/D16FE80C83",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (London, United Kingdom)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "79e66a4f7aa3",
+   "company": "Moneyfarm",
+   "title": "Investment Consultant",
+   "location": "London, United Kingdom",
+   "url": "https://apply.workable.com/j/C7040B776F",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (London, United Kingdom)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "a3bef2190b91",
+   "company": "Moneyfarm",
+   "title": "Lead Data Engineer",
+   "location": "Cagliari, Italy",
+   "url": "https://apply.workable.com/j/6BD7278DBA",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Cagliari, Italy)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "127ffe83c526",
+   "company": "Moneyfarm",
+   "title": "Lead Software Engineer - Backend",
+   "location": "Milan, Italy",
+   "url": "https://apply.workable.com/j/6088C3156A",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2ab21182be4a",
+   "company": "Moneyfarm",
+   "title": "Operations Manager",
+   "location": "London, United Kingdom",
+   "url": "https://apply.workable.com/j/759196D756",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (London, United Kingdom)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "12e5f3891d5e",
+   "company": "Moneyfarm",
+   "title": "Operations Specialist - fixed term 6 months",
+   "location": "Cagliari, Italy",
+   "url": "https://apply.workable.com/j/DAAF75EBDA",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Cagliari, Italy)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "f6fc028196c8",
+   "company": "Moneyfarm",
+   "title": "Operations Team Lead",
+   "location": "London, United Kingdom",
+   "url": "https://apply.workable.com/j/063013D82E",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (London, United Kingdom)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "07d5bced0b41",
+   "company": "Moneyfarm",
+   "title": "Pension Consultant",
+   "location": "Preston, United Kingdom",
+   "url": "https://apply.workable.com/j/488C0C4C3E",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Preston, United Kingdom)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "9306a5247f4a",
+   "company": "Moneyfarm",
+   "title": "Senior Data Engineer",
+   "location": "Cagliari, Italy",
+   "url": "https://apply.workable.com/j/5B34AEDBBF",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Cagliari, Italy)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "1af588954d3d",
+   "company": "Moneyfarm",
+   "title": "Senior Software Engineer - Backend",
+   "location": "Milan, Italy",
+   "url": "https://apply.workable.com/j/795EB5B945",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "770468881875",
+   "company": "Moneyfarm",
+   "title": "Wealth Advisor",
+   "location": "Milan, Italy",
+   "url": "https://apply.workable.com/j/32B82FA748",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "5c6ab71da041",
+   "company": "Moneyfarm",
+   "title": "Website & CRO Manager",
+   "location": "Milan, Italy",
+   "url": "https://apply.workable.com/j/EAF8239980",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "b15ca3058d68",
+   "company": "Satispay",
+   "title": "Software Engineer III, Backend - Business Domain",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/45744663-4768-48d1-81c9-218eb54a2027",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "3b12df4e68d7",
+   "company": "Satispay",
+   "title": "AML/CTF Compliance Officer",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/c1931dd6-099b-4c59-b572-38187a46e976",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "c8b8271cc3bb",
+   "company": "Satispay",
+   "title": "Inside Business Developer B2B - Milano",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/5ee73f71-9077-47bd-9674-d9b94c7f8808",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "95ab76ac83e2",
+   "company": "Satispay",
+   "title": "Sales Development Representative - Welfare, Napoli",
+   "location": "Naples, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/f4949d38-65a1-43e6-9c8d-bc93dd333d1e",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Naples, Italy)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2c60906ab63a",
+   "company": "Satispay",
+   "title": "Junior Customer Care Representative (L.68/99)",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/45484473-f8e0-4457-983e-ae0ddadbfec1",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "7ca0b31e68ca",
+   "company": "Satispay",
+   "title": "Junior Customer Care Representative",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/72246089-bf9d-4ff2-a54d-75ace4594856",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "6a982e0d7113",
+   "company": "Satispay",
+   "title": "Head of Banking Operations",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/dfa35d1d-ff75-40fb-aa00-a8380f15b5e9",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ec6343bdb958",
+   "company": "Satispay",
+   "title": "Sales Development Representative Welfare, Napoli (L.68/99)",
+   "location": "Naples, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/e7882edd-6243-4951-a9a5-56abce22cd86",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Naples, Italy)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "3f321111d8ba",
+   "company": "Satispay",
+   "title": "Market Development Partner - Welfare (L.68/99)",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/64c940b5-4dc6-4e3b-a26b-28ec7c2af0ab",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "53dda9b048c1",
+   "company": "Satispay",
+   "title": "Senior Product Manager - Credit",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/4839cb24-caf3-4253-9520-9aae59ee79f6",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "7b598a47f448",
+   "company": "Satispay",
+   "title": "Fraud Prevention Specialist",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/11cf5fc3-28d8-4184-88e1-beb187d52e35",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "e17f42917cf6",
+   "company": "Satispay",
+   "title": "Senior Financial Accountant",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/5489d9d5-7d39-48a4-a5c1-111afeb4ca2d",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "565108cc9717",
+   "company": "Satispay",
+   "title": "Lead Backend Engineer - Consumer Growth",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/47b4fbeb-c796-478b-8645-d25686e084bb",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "8df631efa4e7",
+   "company": "Satispay",
+   "title": "Backend Tech Lead - Business Domain",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/424a7547-f4ba-4dc6-acd1-9b0da74872fd",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "169efa84ac1a",
+   "company": "Satispay",
+   "title": "Senior Backend Software Engineer - Core Domain",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/8b74b5c9-3798-40ff-9fa7-9db74e54c2aa",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "c0518ede345b",
+   "company": "Satispay",
+   "title": "FinCrime Investigator",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/315cbd23-6479-4885-b9f2-fda542303a2f",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "9a125f1ae162",
+   "company": "Satispay",
+   "title": "Software Engineer III, Backend - Consumer Payment & Services Domain",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/f97f126b-a3db-41ce-bf91-63f8f4400cda",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "1f9446f70fb3",
+   "company": "Satispay",
+   "title": "Software Engineer III, Backend - Consumer Growth Domain",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/f1e38957-2927-41d6-8e77-dcf77b498931",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "04ccbf9576ac",
+   "company": "Satispay",
+   "title": "Software Engineer III, Backend - Core Domain",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/cdbd208a-2e6f-46ab-ae46-f9edc5f1d4c1",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "5eda15557c2c",
+   "company": "Satispay",
+   "title": "Strategic Projects Manager",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/92321063-2642-4677-b471-c78d48951b94",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "de9a35224586",
+   "company": "Satispay",
+   "title": "HR Operations Specialist",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/10c786c6-e87d-4522-b789-d2922cbba5a5",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "abb708b6b8c9",
+   "company": "Satispay",
+   "title": "KYC Analyst",
+   "location": "Barcelona, Spain",
+   "url": "https://jobs.ashbyhq.com/satispay/18eee6ce-ed43-4d84-bb17-d1384920948c",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Barcelona, Spain)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "c332808b0fae",
+   "company": "Satispay",
+   "title": "Senior Financial Accountant",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/97b08260-2d42-4811-9809-4fc3561d428a",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "0347b124d5a9",
+   "company": "Satispay",
+   "title": "Senior Account Executive, Corporate Welfare",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/8f8cc48c-a4cd-42d3-83a7-e664e2af7186",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2d641be8557a",
+   "company": "Satispay",
+   "title": "Software Engineer, Backend (L. 68/99)",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/01a49e81-494b-4b54-84c9-2b2c1c8690d0",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "fc89d3a81894",
+   "company": "Satispay",
+   "title": "Product Lead - Business Domain",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/79f982d4-60d1-4165-99b8-162c772518e0",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "c4b9fdbeaf18",
+   "company": "Satispay",
+   "title": "Country Manager - Merchant",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/d5165e4a-9e7d-4ddc-92ec-9a8fa464d7b5",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "0ba655fd939d",
+   "company": "Satispay",
+   "title": "Senior Data Engineer",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/4f6b75ff-8209-4639-a408-daab23fc3b41",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "05f514806c8e",
+   "company": "Satispay",
+   "title": "Senior Backend Software Engineer - Consumer Growth",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/794356e3-dcd9-4fdc-863a-f703feaf148c",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "33abc2ec28e4",
+   "company": "Satispay",
+   "title": "Corporate Governance Counsel",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/3f9ea29b-e089-40c5-a904-a824d282e68f",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "8f51bf41bc22",
+   "company": "Satispay",
+   "title": "Functional Training Coordinator",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/648e4b9f-8b30-4533-8a47-540a36aa05fc",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "05da961c5296",
+   "company": "Satispay",
+   "title": "Functional Training Coordinator",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/05d4af99-6eaa-415a-adc6-13872250632d",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "7fdf908d6e65",
+   "company": "Satispay",
+   "title": "FinCrime AML/CTF Manager",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/0df40d9c-b396-4f00-a9f3-f7e0bff9f288",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "56a8823097ab",
+   "company": "Satispay",
+   "title": "Senior Strategic Project Manager",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/b19e3523-f025-4e4b-9c4a-a7d41e5d4f28",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ed64b6d99683",
+   "company": "Satispay",
+   "title": "Legal Counsel, Fintech - New Payments",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/2892f398-c412-4e7d-8b76-188d7ce4ea13",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "b8d5ce5bb888",
+   "company": "Satispay",
+   "title": "Finance Operations Specialist",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/0a92c30c-249d-4798-b9f0-1648f7ddfa64",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2cd4993a8d15",
+   "company": "Satispay",
+   "title": "Senior Regulatory Compliance Officer",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/655fbe27-210f-4a28-ae32-c1a017cefd3f",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "c73a0149b267",
+   "company": "Satispay",
+   "title": "Product Manager - Credit",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/5fa625ec-38cc-4701-92e9-5891118f0eaa",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "1febef2ea44f",
+   "company": "Satispay",
+   "title": "Product Manager - Payments",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/324a4022-2da1-4ef3-9f08-b02ff46a58f1",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "d81b96bfa9f6",
+   "company": "Satispay",
+   "title": "Senior Product Manager - Payments",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/f01e7171-d82f-47d4-b695-c9bc965a6e46",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "43cc580d12bd",
+   "company": "Satispay",
+   "title": "Field Business Developer - Milan",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/74fd92af-66df-4729-ad75-0832bf7502ec",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "a1d265c5a52d",
+   "company": "Satispay",
+   "title": "Field Business Developer - Turin",
+   "location": "Turin, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/3b0eeee3-a6df-431e-8cf9-3ae65799be5b",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Turin, Italy)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "4fb5fcd701eb",
+   "company": "Satispay",
+   "title": "Product Manager - Investments",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/faceee33-175a-44c7-92cd-3d085020af37",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "8b44e86131c4",
+   "company": "Satispay",
+   "title": "Senior Product Manager - Investments",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/0a709ad7-fa1b-4f91-950a-df4fe2a34b01",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "97e1be118c7f",
+   "company": "Satispay",
+   "title": "Chief Technology Officer (CTO)",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/c055743f-1113-4fad-950a-f02b1bd556af",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "97ccd79f9384",
+   "company": "Satispay",
+   "title": "Senior Backend Software Engineer - Consumer Wealth",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/9e4676f6-b6d0-40c0-9108-a25c3f6205d3",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "66a5b59f7048",
+   "company": "Satispay",
+   "title": "Legal Counsel, Fintech - New Payments - Luxembourg",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/863fd1a3-c620-403e-9bac-08c06d8c297a",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "fbe5241f505f",
+   "company": "Satispay",
+   "title": "Analytics Engineer",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/31e09fdd-2cd3-4156-a99d-c09a1733c50a",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "70d137381b85",
+   "company": "Satispay",
+   "title": "Senior Engineering Manager - Consumer Domain",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/bbe0dade-c817-4fae-9acb-558b5b3910f3",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "737428acf630",
+   "company": "Satispay",
+   "title": "Accounting Manager",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/29ee4c79-44ff-48f6-a7e0-8b2608989026",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2d4ac5e118b7",
+   "company": "Satispay",
+   "title": "Investment Products Operations Specialist",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/c68e1e80-21de-4c8e-9ff2-5502d1a7ed37",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "1bdf0eb8508b",
+   "company": "Satispay",
+   "title": "Investment Products Operations Specialist (Relocation to Luxembourg)",
+   "location": "Barcelona, Spain",
+   "url": "https://jobs.ashbyhq.com/satispay/e22c2c14-4505-4f36-af19-b745ed6ce8cf",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Barcelona, Spain)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "99559f4cf836",
+   "company": "Satispay",
+   "title": "People Experience & Development Specialist",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/40968d65-4071-4d14-8ead-f3c625130a54",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "5e08b89058bc",
+   "company": "Satispay",
+   "title": "Head of Banking Operations - Luxembourg",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/3cf1c7e0-36b7-4513-b56f-e15b3d543de5",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "49e4ba29709f",
+   "company": "Satispay",
+   "title": "Incident Manager",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/4f3e1ad5-49d0-4e6b-9346-c53d74c027e0",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "46c8c5fe3d3c",
+   "company": "Satispay",
+   "title": "Staff Data Engineer",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/05b528de-a8d5-4a51-9015-fe7d728d3051",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "1a3a3d9225bf",
+   "company": "Satispay",
+   "title": "SAP Manager",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/6022eee9-feb3-4158-b65f-fb8449437cbe",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "06c828a07232",
+   "company": "Satispay",
+   "title": "MarTech Lead",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/2d697361-7ee7-4c92-b643-49eb25916416",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "7d748c53e83d",
+   "company": "Satispay",
+   "title": "Finance Operations Specialist (Relocation to Luxembourg)",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/801f2ec6-a8de-4b55-bd66-eeae32eb6040",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "a044c52e0643",
+   "company": "Satispay",
+   "title": "Talent Acquisition Partner",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/cbaea0f1-baf1-4cfd-8942-6580a75c527c",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "371c5c9b1d90",
+   "company": "Satispay",
+   "title": "Finance Operations Specialist",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/3ba8a02f-61cb-4888-959e-44d5bbbc90e1",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "456f6222b022",
+   "company": "Satispay",
+   "title": "CRM Manager B2C",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/e1ddeef9-ad2f-4e35-8b9a-a9553f75fb48",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "3c25bf71088e",
+   "company": "Satispay",
+   "title": "Bid & Quality Manager",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/6854842b-f324-4702-8ade-c852f8fffbe4",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "02819eb3bc43",
+   "company": "Satispay",
+   "title": "Senior Data Analyst - Product",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/cb02c52a-e2b0-4a39-8ec9-6f06e9641304",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "88cb1d367b84",
+   "company": "Satispay",
+   "title": "Integration & Solution Specialist - Welfare",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/d3d85586-ec5d-4611-83b7-7ea41265dfa3",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "1cf86a86bb77",
+   "company": "Satispay",
+   "title": "Senior Manager - Indirect Sales Channel",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/07892b08-7040-4c2a-8a87-fed6baa7b878",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "763224a0eb1d",
+   "company": "Satispay",
+   "title": "Finance Regulatory Reporting Specialist",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/a3a435e8-a3e0-48b9-84d5-8437b7697f7f",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "9e1f653c0709",
+   "company": "Satispay",
+   "title": "Finance Regulatory Reporting Specialist (Relocation to Luxembourg)",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/acad9995-a033-4d5a-83a5-6ae1db7761c6",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "fd0fff82c690",
+   "company": "Satispay",
+   "title": "Senior Regulatory Compliance Officer (Relocation to Luxembourg)",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/f4baa999-6fb5-4325-991d-63bce7fc26de",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "d60bf157ce27",
+   "company": "Satispay",
+   "title": "Senior Merchant Underwriting Specialist",
+   "location": "Barcelona, Spain",
+   "url": "https://jobs.ashbyhq.com/satispay/51739fe0-1c76-4f68-9e34-58f217436422",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Barcelona, Spain)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "99da46ef0658",
+   "company": "Satispay",
+   "title": "Senior KYB Specialist - Business Account",
+   "location": "Barcelona, Spain",
+   "url": "https://jobs.ashbyhq.com/satispay/876a84e9-21a7-49d6-ab6e-4157ab84290d",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Barcelona, Spain)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "797faee862f2",
+   "company": "Satispay",
+   "title": "Investment Products Operations Specialist (Relocation to Luxembourg)",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/f7ee1f63-c19d-4fb7-82aa-874bc03a50d1",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "0deb68637212",
+   "company": "Satispay",
+   "title": "Business Developer, Mid-market",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/8025c526-5d37-49b5-99d5-075f8990b012",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "6191b823c234",
+   "company": "Satispay",
+   "title": "HR Business Partner",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/b95b97a3-05f5-4b48-bcab-85757dc4fd36",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "acf3952063c2",
+   "company": "Satispay",
+   "title": "Growth Tech Lead",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/0173e666-b35a-42da-88d4-1c5e7984c2c1",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "09f2bbde9905",
+   "company": "Satispay",
+   "title": "Senior Financial Accountant (Relocation to Luxembourg)",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/349c9883-c15e-47f8-99f7-b400a4338e8a",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "56a765f5383b",
+   "company": "Satispay",
+   "title": "B2B Event Manager",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/bece8580-c00a-4e84-9430-a3d6ce8aabec",
+   "reasons": [
+    "non è uno stage"
    ],
    "origin": "auto"
   },
@@ -3251,7 +4402,7 @@
    "opens_hint": null,
    "count": 10,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "ok"
   },
   {
@@ -3266,7 +4417,7 @@
    "opens_hint": null,
    "count": 8,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "ok"
   },
   {
@@ -3281,7 +4432,7 @@
    "opens_hint": null,
    "count": 15,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "ok"
   },
   {
@@ -3296,7 +4447,7 @@
    "opens_hint": null,
    "count": 11,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "ok"
   },
   {
@@ -3311,7 +4462,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "ok"
   },
   {
@@ -3326,7 +4477,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "ok"
   },
   {
@@ -3341,7 +4492,7 @@
    "opens_hint": "Stage estivi di circa 10 settimane con partenza a luglio; candidature fino a fine marzo (dalla pagina ufficiale).",
    "count": 40,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "ok"
   },
   {
@@ -3356,7 +4507,7 @@
    "opens_hint": null,
    "count": 23,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "ok"
   },
   {
@@ -3371,7 +4522,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "ok"
   },
   {
@@ -3382,11 +4533,11 @@
    "type": "manual",
    "careers_url": "https://www.goldmansachs.com/careers/students/programs-and-internships/emea/summer-analyst-programme",
    "verified": true,
-   "note": "Il portale higher.gs.com è bloccato da robots.txt.",
+   "note": "Portale Avature, senza API pubblica; higher.gs.com è bloccato da robots.txt.",
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3401,7 +4552,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3416,7 +4567,7 @@
    "opens_hint": "Candidature per le partenze di luglio e settembre: tra gennaio e marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3427,11 +4578,11 @@
    "type": "manual",
    "careers_url": "https://www.pictet.com/ch/en/careers/internship-programmes",
    "verified": true,
-   "note": "Stage estivi di 2-3 mesi a Ginevra con partenza giugno o luglio.",
+   "note": "Portale SuccessFactors (sonda del 5 dicembre). Stage estivi di 2-3 mesi a Ginevra con partenza giugno o luglio.",
    "opens_hint": "Recruiting a marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3446,7 +4597,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3461,7 +4612,7 @@
    "opens_hint": "Candidature dal 5 al 15 novembre 2026 (per la partenza di marzo).",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3476,7 +4627,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3491,7 +4642,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3506,7 +4657,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3521,7 +4672,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3536,7 +4687,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3547,11 +4698,11 @@
    "type": "manual",
    "careers_url": "https://www.nexigroup.com/en/people/careers/job-openings/",
    "verified": true,
-   "note": "Il Graduate Program dura 12 mesi ed è un'assunzione.",
+   "note": "Portale Oracle HCM (sonda del 5 dicembre). Il Graduate Program dura 12 mesi ed è un'assunzione.",
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3559,15 +4710,15 @@
    "name": "Moneyfarm",
    "category": "fintech",
    "city": "Milano / Londra",
-   "type": "manual",
+   "type": "workable",
    "careers_url": "https://www.moneyfarm.com/uk/jobs/",
    "verified": true,
-   "note": "Nessun ATS leggibile.",
+   "note": "API pubblica Workable, trovata nella pagina carriere ufficiale (sonda del 5 dicembre 2026: 16 annunci, nessuno stage).",
    "opens_hint": null,
-   "count": 0,
+   "count": 16,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
-   "run": "manuale"
+   "checked_at": "2026-12-05T15:42:23Z",
+   "run": "ok"
   },
   {
    "id": "cdp-venture-capital",
@@ -3581,7 +4732,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3596,7 +4747,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3611,7 +4762,7 @@
    "opens_hint": null,
    "count": 14,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "ok"
   },
   {
@@ -3622,11 +4773,11 @@
    "type": "manual",
    "careers_url": "https://www.morganstanley.com/people-opportunities/students-graduates/programs/summer-analyst",
    "verified": true,
-   "note": "La ricerca students & graduates risultava vuota il 20 ottobre.",
+   "note": "Portale Eightfold/SuccessFactors, senza API pubblica semplice (sonda del 5 dicembre).",
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3641,7 +4792,7 @@
    "opens_hint": null,
    "count": 42,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "ok"
   },
   {
@@ -3656,7 +4807,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3671,7 +4822,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3686,7 +4837,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3701,7 +4852,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3716,7 +4867,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3731,7 +4882,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3746,7 +4897,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3761,7 +4912,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3776,7 +4927,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3791,7 +4942,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3806,7 +4957,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3821,7 +4972,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3836,7 +4987,7 @@
    "opens_hint": null,
    "count": 36,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "ok"
   },
   {
@@ -3851,7 +5002,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3859,15 +5010,15 @@
    "name": "Satispay",
    "category": "fintech",
    "city": "Milano",
-   "type": "manual",
+   "type": "ashby",
    "careers_url": "https://www.satispay.com/careers",
-   "verified": false,
-   "note": "Link non verificato: controllare la pagina carriere e, se ha un sistema di annunci automatico, dirmelo per collegarlo allo scraper.",
+   "verified": true,
+   "note": "API pubblica Ashby, trovata nella pagina carriere ufficiale (sonda del 5 dicembre 2026: 79 annunci, 2 stage a Milano).",
    "opens_hint": null,
-   "count": 0,
+   "count": 79,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
-   "run": "manuale"
+   "checked_at": "2026-12-05T15:42:23Z",
+   "run": "ok"
   },
   {
    "id": "illimity",
@@ -3881,7 +5032,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3896,7 +5047,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3911,7 +5062,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3926,7 +5077,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3941,7 +5092,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3956,7 +5107,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3971,7 +5122,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   },
   {
@@ -3986,7 +5137,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:17:58Z",
+   "checked_at": "2026-12-05T15:42:23Z",
    "run": "manuale"
   }
  ],
@@ -3996,26 +5147,46 @@
   "00c2b605c218",
   "01039fae1d5c",
   "01a68cda755c",
+  "02819eb3bc43",
   "02839fc86f9d",
   "02b1cb4b8996",
+  "0347b124d5a9",
   "0465b0099256",
+  "04ccbf9576ac",
+  "05da961c5296",
+  "05f514806c8e",
+  "06c828a07232",
+  "07559c8b2aa2",
+  "07d5bced0b41",
+  "09f2bbde9905",
+  "0ba655fd939d",
   "0d9379190fc6",
   "0daccf11954e",
+  "0deb68637212",
   "0ee07d14789b",
   "0f6e47d80172",
   "0f8ca1a017b1",
   "0fa09df9a969",
   "10e40b92a732",
   "1274cf503758",
+  "127ffe83c526",
+  "12e5f3891d5e",
   "136cfac12ffd",
   "1537e4a7fbc2",
   "162875c1bffd",
   "169530ef5867",
+  "169efa84ac1a",
   "1814542c41a2",
   "184d74f7e0ab",
+  "1a3a3d9225bf",
+  "1af588954d3d",
   "1b483746d10b",
+  "1bdf0eb8508b",
+  "1cf86a86bb77",
   "1f5171a05650",
+  "1f9446f70fb3",
   "1fead6665d91",
+  "1febef2ea44f",
   "21d58cdfc7f2",
   "21ff830d6a70",
   "22b262f97380",
@@ -4032,9 +5203,14 @@
   "27f3eab3fc77",
   "291ce4a720e1",
   "297ef88f5f9f",
+  "2ab21182be4a",
+  "2c60906ab63a",
   "2c889c8af564",
   "2ca2759f0920",
+  "2cd4993a8d15",
   "2cfcbd136b25",
+  "2d4ac5e118b7",
+  "2d641be8557a",
   "2d9c959fb3ac",
   "2e2c32153029",
   "2e66b579387d",
@@ -4047,89 +5223,139 @@
   "32b006403dbb",
   "32b49684c053",
   "3305d963892f",
+  "33abc2ec28e4",
   "358e7a94887f",
+  "371c5c9b1d90",
   "394dcde46e1a",
   "3acc7dc4bde6",
+  "3b12df4e68d7",
+  "3c25bf71088e",
   "3cf28d84298c",
   "3dde5091d7dc",
+  "3f321111d8ba",
   "3f58ced71e05",
   "3f6c92b5fdd3",
   "4016ec3851d5",
   "4043d3af37d8",
   "42f8f1c3dc09",
+  "43cc580d12bd",
+  "456f6222b022",
   "461d357503c2",
+  "46c8c5fe3d3c",
   "478010dbd9f9",
+  "49e4ba29709f",
   "4a10f71a14e6",
   "4a7e3d0aa7c8",
   "4b3f21c6ad86",
   "4c9fecffb972",
   "4f348915f19d",
+  "4fb5fcd701eb",
   "51f1191e8746",
   "51fd5c7b1db6",
   "527a14c537e1",
   "53a6f533c4ea",
   "53b6755280ec",
+  "53dda9b048c1",
   "53e48e0d6f79",
   "55dbd0fbe33e",
+  "565108cc9717",
+  "56a765f5383b",
+  "56a8823097ab",
   "57620b3724e6",
   "5ba0ad61c6c4",
+  "5c6ab71da041",
   "5de26a17c3e1",
+  "5e08b89058bc",
+  "5eda15557c2c",
   "5efb23f0cbde",
   "5f6fe94c304e",
   "615e6306ca29",
+  "6191b823c234",
   "6193fb854fc3",
   "625c79b81fa4",
   "6432c9ee0867",
   "663651f388b0",
   "663dca63086f",
   "6669e843e727",
+  "66a5b59f7048",
   "681a8fd23f1f",
+  "6a982e0d7113",
   "6adcdf22a993",
   "6b111d179f2e",
   "6e998206d3c4",
   "706a268cd0dc",
+  "70d137381b85",
+  "737428acf630",
   "73d0821a42cd",
   "76265bc261d6",
+  "763224a0eb1d",
   "766234b7d9ce",
+  "770468881875",
+  "797faee862f2",
+  "79e66a4f7aa3",
+  "7b598a47f448",
   "7b7e4c9f4ba8",
+  "7ca0b31e68ca",
   "7d7044323dec",
+  "7d748c53e83d",
   "7f18f2903e9c",
   "7f1aa6530b73",
+  "7fdf908d6e65",
   "80e771e93d37",
+  "81705d56b601",
   "82db9412b0f2",
   "83cac1c889e9",
   "83cee2876acc",
   "83d9be213195",
   "885640c5e56f",
+  "88cb1d367b84",
   "89f227819f48",
   "8b42f1ae5118",
+  "8b44e86131c4",
+  "8df631efa4e7",
+  "8f51bf41bc22",
   "9124c9738269",
   "91da7a2cbefa",
   "922007acd910",
+  "9306a5247f4a",
+  "95ab76ac83e2",
   "95e471066a9e",
   "9746c881998c",
+  "978803422bfb",
+  "97ccd79f9384",
+  "97e1be118c7f",
   "98a04ce84205",
   "98e0742d72f7",
   "9936a6907cd1",
+  "99559f4cf836",
+  "99da46ef0658",
   "9a085b4045a5",
+  "9a125f1ae162",
+  "9e1f653c0709",
   "9ed1add51954",
   "9ed6ae9f976d",
   "9f6a0eab8c99",
   "9f735815d14d",
+  "a044c52e0643",
   "a0f496b91a4f",
+  "a1d265c5a52d",
+  "a3bef2190b91",
   "a3e04d5a29d3",
   "a7e23097e4e3",
   "a8810886e045",
   "a8b64ad01f10",
   "a97b8ebd228c",
   "aab179f73ced",
+  "abb708b6b8c9",
   "ac2154593a1c",
   "ac7afe8ada26",
   "ac946031d702",
+  "acf3952063c2",
   "af3fa209c7f5",
   "b0b5a0508fa1",
   "b0f0837fb328",
   "b12dd2dd9ff5",
+  "b15ca3058d68",
   "b1a55e329e61",
   "b2bf819868ac",
   "b2f0ef465cd9",
@@ -4140,6 +5366,7 @@
   "b58fd3624817",
   "b6a8126eabb7",
   "b84a01a9059a",
+  "b8d5ce5bb888",
   "b9d15186ca84",
   "ba151e1e554d",
   "baac2387b955",
@@ -4150,15 +5377,20 @@
   "be634238818e",
   "be9bfb27b980",
   "bf6c22e52053",
+  "c0518ede345b",
   "c16b9ad43ee5",
   "c2970e26b26b",
+  "c332808b0fae",
   "c373c8598492",
   "c3ea600804d0",
   "c4110d0ecccb",
   "c4583fdda050",
+  "c4b9fdbeaf18",
   "c6163cef8a83",
   "c6acdb94d7b8",
+  "c73a0149b267",
   "c7ecc7101bc5",
+  "c8b8271cc3bb",
   "c9150de33291",
   "c9d2f2c54765",
   "ca053810e6c4",
@@ -4173,7 +5405,9 @@
   "d185ab68d4f1",
   "d29043107803",
   "d2e745dce4f9",
+  "d60bf157ce27",
   "d6efbc075bcf",
+  "d81b96bfa9f6",
   "da8b6a1dee32",
   "db07ec54cc90",
   "db162d2da329",
@@ -4182,8 +5416,10 @@
   "dc1f989c18d5",
   "dc3fd288a5f4",
   "dc7742e252f5",
+  "de9a35224586",
   "e0b3aab4af26",
   "e0b580e87ef7",
+  "e17f42917cf6",
   "e1b9b4c39c29",
   "e34991c11681",
   "e3d984c03cc8",
@@ -4194,20 +5430,26 @@
   "ead80ffbaeb9",
   "eaec50783116",
   "eb59b7a17f8f",
+  "ec6343bdb958",
+  "ed64b6d99683",
   "ef8dbf8592be",
   "f02f75cd9f77",
   "f28847b5c466",
   "f2ee33e8f0e4",
   "f5e2d537b45d",
+  "f6fc028196c8",
   "f742759c1d73",
   "f7e68241c70a",
   "f972b443b9cb",
   "fa87eaaa9375",
   "fb63de897ff0",
   "fb722335c1dd",
+  "fbe5241f505f",
   "fc586ea55eae",
+  "fc89d3a81894",
   "fcfdcfac1cea",
   "fd007d288e40",
+  "fd0fff82c690",
   "ff2e265a204c"
  ]
 }
