@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T14:13:44Z",
+ "generated_at": "2026-12-05T14:15:08Z",
  "offers": [
   {
    "id": "dbe6ed1007ca",
@@ -163,6 +163,38 @@
    "last_seen": "2026-12-05"
   },
   {
+   "id": "3cf28d84298c",
+   "source_id": "citi",
+   "origin": "auto",
+   "company": "Citi",
+   "category": "banca",
+   "title": "Banking, Commercial Banking, Summer Analyst, Milan - Italy 2027",
+   "location": "Milan Milano Italy",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Milan-Milano-Italy/Banking--Commercial-Banking--Summer-Analyst--Milan---Italy-2027_26993595",
+   "published": null,
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "26993595",
+   "description": "26993595",
+   "confidence": "",
+   "checked_on": "2026-12-05",
+   "location_class": "milano",
+   "duration_months": [],
+   "duration_ok": null,
+   "summer_ok": true,
+   "relevance": "alta",
+   "verdict": "check",
+   "reasons": [
+    "durata non indicata o ambigua"
+   ],
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "id": "9f735815d14d",
    "source_id": "goldman-sachs",
    "origin": "manuale",
@@ -196,14 +228,14 @@
    "last_seen": "2026-12-05"
   },
   {
-   "id": "55dbd0fbe33e",
-   "source_id": "intesa-sanpaolo",
+   "id": "fb63de897ff0",
+   "source_id": "citi",
    "origin": "auto",
-   "company": "Intesa Sanpaolo",
+   "company": "Citi",
    "category": "banca",
-   "title": "Affari Legali Contenzioso e Contrattualistica - Stage Extracurriculare",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/job/Milano-Affari-Legali-Contenzioso-e-Contrattualistica-Stage-Extracurriculare/1449952033/",
+   "title": "Banking, Corporate Banking, Summer Analyst, Zurich - Switzerland, 2027",
+   "location": "Zurich  Switzerland",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Zurich--Switzerland/Banking--Corporate-Banking--Summer-Analyst--Zurich---Switzerland--2027_26994896",
    "published": null,
    "deadline": null,
    "deadline_note": "",
@@ -211,188 +243,49 @@
    "period_text": "",
    "process_text": "",
    "requirements": "",
-   "summary": "Affari Legali Contenzioso e Contrattualistica - Stage Extracurriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in…",
-   "description": "Affari Legali Contenzioso e Contrattualistica - Stage Extracurriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUS",
+   "summary": "26994896",
+   "description": "26994896",
    "confidence": "",
    "checked_on": "2026-12-05",
-   "location_class": "sconosciuta",
+   "location_class": "svizzera",
    "duration_months": [],
    "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "media",
-   "verdict": "check",
-   "reasons": [
-    "sede da verificare",
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-05"
-  },
-  {
-   "id": "c3ea600804d0",
-   "source_id": "intesa-sanpaolo",
-   "origin": "auto",
-   "company": "Intesa Sanpaolo",
-   "category": "banca",
-   "title": "Supervisory Analytics - Stage extra curriculare",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/job/Milano-Supervisory-Analytics-Stage-extra-curriculare/1457502933/",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "Supervisory Analytics - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e…",
-   "description": "Supervisory Analytics - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking",
-   "confidence": "",
-   "checked_on": "2026-12-05",
-   "location_class": "sconosciuta",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "media",
-   "verdict": "check",
-   "reasons": [
-    "sede da verificare",
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-05"
-  },
-  {
-   "id": "baac2387b955",
-   "source_id": "intesa-sanpaolo",
-   "origin": "auto",
-   "company": "Intesa Sanpaolo",
-   "category": "banca",
-   "title": "Data Engineering - Stage extra curriculare",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/job/Bergamo-Data-Engineering-Stage-extra-curriculare/1454362233/",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "Data Engineering - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e…",
-   "description": "Data Engineering - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSI",
-   "confidence": "",
-   "checked_on": "2026-12-05",
-   "location_class": "sconosciuta",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "media",
-   "verdict": "check",
-   "reasons": [
-    "sede da verificare",
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
-  },
-  {
-   "id": "b0b5a0508fa1",
-   "source_id": "intesa-sanpaolo",
-   "origin": "auto",
-   "company": "Intesa Sanpaolo",
-   "category": "banca",
-   "title": "Cyber and Infrastructure Security Audit - Stage extra curriculare",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/job/MilanoTorino-Cyber-and-Infrastructure-Security-Audit-Stage-extra-curriculare/1449836733/",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "Cyber and Infrastructure Security Audit - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai…",
-   "description": "Cyber and Infrastructure Security Audit - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS",
-   "confidence": "",
-   "checked_on": "2026-12-05",
-   "location_class": "sconosciuta",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "media",
-   "verdict": "check",
-   "reasons": [
-    "sede da verificare",
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
-  },
-  {
-   "id": "527a14c537e1",
-   "source_id": "intesa-sanpaolo",
-   "origin": "auto",
-   "company": "Intesa Sanpaolo",
-   "category": "banca",
-   "title": "Financial Sanctions - Stage extra curriculare",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/job/Milano%2C-Torino-Financial-Sanctions-Stage-extra-curriculare/1460564733/",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "Financial Sanctions - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e…",
-   "description": "Financial Sanctions - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nB",
-   "confidence": "",
-   "checked_on": "2026-12-05",
-   "location_class": "sconosciuta",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
+   "summer_ok": true,
    "relevance": "alta",
    "verdict": "check",
    "reasons": [
-    "sede da verificare",
-    "durata non indicata o ambigua",
-    "periodo non indicato"
+    "durata non indicata o ambigua"
    ],
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
   {
-   "id": "c6acdb94d7b8",
-   "source_id": "intesa-sanpaolo",
+   "id": "9936a6907cd1",
+   "source_id": "swissquote",
    "origin": "auto",
-   "company": "Intesa Sanpaolo",
-   "category": "banca",
-   "title": "Rendicontazione ALM - Stage extra curricolare",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/job/Milano-Rendicontazione-ALM-Stage-extra-curricolare/1462123033/",
-   "published": null,
+   "company": "Swissquote",
+   "category": "fintech",
+   "title": "Brand Marketing Intern",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000164319224",
+   "published": "2026-11-30",
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
    "period_text": "",
    "process_text": "",
    "requirements": "",
-   "summary": "Rendicontazione ALM - Stage extra curricolare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e…",
-   "description": "Rendicontazione ALM - Stage extra curricolare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nB",
+   "summary": "At Swissquote, we’re all in. All in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful. We’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building…",
+   "description": "At Swissquote, we’re all in.\nAll in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful.\nWe’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building real financial solutions for over a million clients worldwide. From trading and investing to everyday banking, we cover the full picture. We move fast, but we build things we’re genuinely proud of. Have a look behind the scenes by checking Humans of Swissquote on Instagram.\nGrowing fast creates room. Room to try things, own things, and grow at a pace most places can’t offer. Whether you like the spotlight or prefer to just put your head down and do great work, there’s space for both here.\nWe’ve ditched the dress code — but never the chance to celebrate. Big win or small, we make it count. The kind of place where the atmosphere takes care of itself.\nAs an equal opportunity employer, we welcome candidates from all backgrounds, experiences and perspectives to join our team and contribute to our shared success.\nFeeling it? It’s a good start. Apply.\nJob Description\nAs a Brand Marketing Intern, you will be fully immersed in the dynamic environment of a Brand Team within the finance sector. Working closely with the social media and brand management team, you will contribute to the development of impactful marketing initiatives while gaining hands-on experience in client engagement, campaign coordination, and strategic analysis. This internship offers a unique opportunity to sharpen your creativity, analytical thinking, and project management skills in an international and fast-paced setting. \nIn this role, you will: \nFor the Social Media part:\nManage the Swissquote social media community: reply to comme",
    "confidence": "",
    "checked_on": "2026-12-05",
-   "location_class": "sconosciuta",
+   "location_class": "svizzera",
    "duration_months": [],
    "duration_ok": null,
    "summer_ok": null,
    "relevance": "media",
    "verdict": "check",
    "reasons": [
-    "sede da verificare",
     "durata non indicata o ambigua",
     "periodo non indicato"
    ],
@@ -400,33 +293,32 @@
    "last_seen": "2026-12-05"
   },
   {
-   "id": "264109791485",
-   "source_id": "intesa-sanpaolo",
+   "id": "ce37978cc083",
+   "source_id": "swissquote",
    "origin": "auto",
-   "company": "Intesa Sanpaolo",
-   "category": "banca",
-   "title": "Audit AI, Digital Innovation & Training - Stage extra curriculare",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/job/MilanoTorinoBresciaBologna-Audit-AI%2C-Digital-Innovation-&-Training-Stage-extra-curriculare/1434986533/",
-   "published": null,
+   "company": "Swissquote",
+   "category": "fintech",
+   "title": "Digital Designer Intern",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000161750331",
+   "published": "2026-11-16",
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
    "period_text": "",
    "process_text": "",
    "requirements": "",
-   "summary": "Audit AI, Digital Innovation & Training - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai…",
-   "description": "Audit AI, Digital Innovation & Training - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS",
+   "summary": "At Swissquote, we’re all in. All in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful. We’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building…",
+   "description": "At Swissquote, we’re all in.\nAll in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful.\nWe’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building real financial solutions for over a million clients worldwide. From trading and investing to everyday banking, we cover the full picture. We move fast, but we build things we’re genuinely proud of. Have a look behind the scenes by checking Humans of Swissquote on Instagram.\nGrowing fast creates room. Room to try things, own things, and grow at a pace most places can’t offer. Whether you like the spotlight or prefer to just put your head down and do great work, there’s space for both here.\nWe’ve ditched the dress code — but never the chance to celebrate. Big win or small, we make it count. The kind of place where the atmosphere takes care of itself.\nAs an equal opportunity employer, we welcome candidates from all backgrounds, experiences and perspectives to join our team and contribute to our shared success.\nFeeling it? It’s a good start. Apply.\nUI/UX Design & Prototyping: Create intuitive and engaging digital experiences using Figma, from initial wireframes to high-fidelity designs and interactive prototypes.\nDigital & Visual Design: Design creative assets for the Swissquote website, email campaigns, social media, and other digital communication channels.\nAI-Powered Creativity: Explore and experiment with generative AI tools (such as Adobe Firefly, ChatGPT, Midjourney, or similar) to support brainstorming, visual creation, image editing, and creative workflows.\nAI Skills & Innovation: Develop effective prompting techniques, discover how AI can enhance design processes, and stay curious about emer",
    "confidence": "",
    "checked_on": "2026-12-05",
-   "location_class": "sconosciuta",
+   "location_class": "svizzera",
    "duration_months": [],
    "duration_ok": null,
    "summer_ok": null,
    "relevance": "media",
    "verdict": "check",
    "reasons": [
-    "sede da verificare",
     "durata non indicata o ambigua",
     "periodo non indicato"
    ],
@@ -434,33 +326,32 @@
    "last_seen": "2026-12-05"
   },
   {
-   "id": "32b006403dbb",
-   "source_id": "intesa-sanpaolo",
+   "id": "478010dbd9f9",
+   "source_id": "swissquote",
    "origin": "auto",
-   "company": "Intesa Sanpaolo",
-   "category": "banca",
-   "title": "AI Prompt Engineer - Stage extra curriculare",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Prompt-Engineer-Stage-extra-curriculare/1452140033/",
-   "published": null,
+   "company": "Swissquote",
+   "category": "fintech",
+   "title": "MLOps Engineer Intern",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000161480658",
+   "published": "2026-11-13",
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
    "period_text": "",
    "process_text": "",
    "requirements": "",
-   "summary": "AI Prompt Engineer - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e…",
-   "description": "AI Prompt Engineer - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBU",
+   "summary": "At Swissquote, we’re all in. All in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful. We’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building…",
+   "description": "At Swissquote, we’re all in.\nAll in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful.\nWe’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building real financial solutions for over a million clients worldwide. From trading and investing to everyday banking, we cover the full picture. We move fast, but we build things we’re genuinely proud of. Have a look behind the scenes by checking Humans of Swissquote on Instagram.\nGrowing fast creates room. Room to try things, own things, and grow at a pace most places can’t offer. Whether you like the spotlight or prefer to just put your head down and do great work, there’s space for both here.\nWe’ve ditched the dress code — but never the chance to celebrate. Big win or small, we make it count. The kind of place where the atmosphere takes care of itself.\nAs an equal opportunity employer, we welcome candidates from all backgrounds, experiences and perspectives to join our team and contribute to our shared success.\nFeeling it? It’s a good start. Apply.\nThe AI Research & Solutions department at Swissquote is looking for an MLOps Intern to help bring AI applications from experimentation to reliable, scalable production.\nYou will gain hands-on experience across the AI lifecycle, with a strong focus on the infrastructure and tooling behind LLM applications and AI agents, alongside traditional machine learning models.\nDuring your internship, you will:\nImprove monitoring and evaluation: Help automate the evaluation and monitoring of deployed AI applications. Develop observability for LLM responses, agent workflows and tool interactions, tracking quality, reliability, latency and cost.\nBuild deployment tooling:",
    "confidence": "",
    "checked_on": "2026-12-05",
-   "location_class": "sconosciuta",
+   "location_class": "svizzera",
    "duration_months": [],
    "duration_ok": null,
    "summer_ok": null,
    "relevance": "media",
    "verdict": "check",
    "reasons": [
-    "sede da verificare",
     "durata non indicata o ambigua",
     "periodo non indicato"
    ],
@@ -468,101 +359,32 @@
    "last_seen": "2026-12-05"
   },
   {
-   "id": "26542fab85cb",
-   "source_id": "intesa-sanpaolo",
+   "id": "b1a55e329e61",
+   "source_id": "swissquote",
    "origin": "auto",
-   "company": "Intesa Sanpaolo",
-   "category": "banca",
-   "title": "AI-Augmented Developer - Stage extra curriculare",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Augmented-Developer-Stage-extra-curriculare/1452139233/",
-   "published": null,
+   "company": "Swissquote",
+   "category": "fintech",
+   "title": "Client Service Representative Intern",
+   "location": "Dübendorf, ZH, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000161230837",
+   "published": "2026-11-12",
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
    "period_text": "",
    "process_text": "",
    "requirements": "",
-   "summary": "AI-Augmented Developer - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e…",
-   "description": "AI-Augmented Developer - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Bankin",
+   "summary": "Bei Swissquote sind wir ALL IN. All in, um Gewohntes zu hinterfragen. All in, um die Bank zu bauen, die Menschen wirklich nutzen möchten. All in, um Finanzdienstleistungen weniger langweilig und deutlich leistungsfähiger zu machen. Als führende Digitalbank der Schweiz…",
+   "description": "Bei Swissquote sind wir ALL IN.\nAll in, um Gewohntes zu hinterfragen. All in, um die Bank zu bauen, die Menschen wirklich nutzen möchten. All in, um Finanzdienstleistungen weniger langweilig und deutlich leistungsfähiger zu machen.\nAls führende Digitalbank der Schweiz beschäftigen wir über 1'500 Mitarbeitende in Europa, dem Nahen Osten und Asien und entwickeln innovative Finanzlösungen für mehr als eine Million Kundinnen und Kunden weltweit. Von Trading und Investments bis zum täglichen Banking bieten wir ein umfassendes digitales Finanzangebot. Wir arbeiten schnell und entwickeln Lösungen, auf die wir stolz sind. Einen Blick hinter die Kulissen erhalten Sie bei Humans of Swissquote auf Instagram.\nUnser Wachstum schafft Raum – Raum, Neues auszuprobieren, Verantwortung zu übernehmen und sich persönlich weiterzuentwickeln. Ob Sie gerne im Mittelpunkt stehen oder lieber im Hintergrund Grossartiges leisten: Bei uns finden beide ihren Platz.\nWir verzichten auf einen Dresscode, nicht aber darauf, Erfolge gemeinsam zu feiern. Ob grosse oder kleine Meilensteine – wir nehmen uns die Zeit, sie gemeinsam zu würdigen. So schaffen wir eine Unternehmenskultur, in der sich Menschen mit unterschiedlichen Hintergründen, Erfahrungen und Perspektiven willkommen fühlen.\nAre you ALL IN? Don't be shy, apply!\nWerden Sie Teil unseres engagierten Customer Care Teams mit über 70 Mitarbeitenden in unserem modernen Customer Care Center in Dübendorf.\nAls Praktikant/in im Bereich Client Service unterstützen Sie unser Team während eines auf 12 Monate befristeten Praktikums. Sie sind die erste Ansprechperson für unsere Kundinnen und Kunden und tragen zu einem erstklassigen Kundenerlebnis im digitalen Banking bei. Mit einem umfassenden Onboarding und gezielten Schulungen bereiten wir Sie optimal auf Ih",
    "confidence": "",
    "checked_on": "2026-12-05",
-   "location_class": "sconosciuta",
+   "location_class": "svizzera",
    "duration_months": [],
    "duration_ok": null,
    "summer_ok": null,
    "relevance": "media",
    "verdict": "check",
    "reasons": [
-    "sede da verificare",
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
-  },
-  {
-   "id": "dc7742e252f5",
-   "source_id": "intesa-sanpaolo",
-   "origin": "auto",
-   "company": "Intesa Sanpaolo",
-   "category": "banca",
-   "title": "Anti Financial Crime - Stage extracurricolare",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/job/Torino-Anti-Financial-Crime-Stage-extracurricolare/1462134133/",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "Anti Financial Crime - Stage extracurricolare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e…",
-   "description": "Anti Financial Crime - Stage extracurricolare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nB",
-   "confidence": "",
-   "checked_on": "2026-12-05",
-   "location_class": "sconosciuta",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "alta",
-   "verdict": "check",
-   "reasons": [
-    "sede da verificare",
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
-  },
-  {
-   "id": "1537e4a7fbc2",
-   "source_id": "intesa-sanpaolo",
-   "origin": "auto",
-   "company": "Intesa Sanpaolo",
-   "category": "banca",
-   "title": "Industry Business Analyst - Stage extracurriculare",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/job/Milano-Industry-Business-Analyst-Stage-extracurriculare/1457577333/",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "Industry Business Analyst - Stage extracurriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi,…",
-   "description": "Industry Business Analyst - Stage extracurriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Bank",
-   "confidence": "",
-   "checked_on": "2026-12-05",
-   "location_class": "sconosciuta",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "alta",
-   "verdict": "check",
-   "reasons": [
-    "sede da verificare",
     "durata non indicata o ambigua",
     "periodo non indicato"
    ],
@@ -581,6 +403,448 @@
     "sede fuori criteri (Londra, Regno Unito)"
    ],
    "origin": "manuale"
+  },
+  {
+   "id": "9ed1add51954",
+   "company": "Citi",
+   "title": "Credit Analysis & Valuation – Officer",
+   "location": "Mumbai Maharashtra India",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Credit-Analysis---Valuation---Officer_26981658-1",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Mumbai Maharashtra India)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "51fd5c7b1db6",
+   "company": "Citi",
+   "title": "Banking, Corporate Banking, Placement Analyst, Milan, Italy 2027 - January/February Start",
+   "location": "Milan Milano Italy",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Milan-Milano-Italy/Banking--Corporate-Banking--Placement-Analyst--Milan--Italy-2027---January-February-Start_261007566",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ead80ffbaeb9",
+   "company": "Citi",
+   "title": "Internal Audit - Summer Analyst, Warsaw, 2027",
+   "location": "Warsaw  Poland",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Warsaw--Poland/Internal-Audit---Summer-Analyst--Warsaw--2027_26991713",
+   "reasons": [
+    "sede fuori criteri (Warsaw  Poland)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2537128e66d7",
+   "company": "Citi",
+   "title": "Functions - Risk, Summer Analyst - Warsaw, 2027",
+   "location": "Warsaw  Poland",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Warsaw--Poland/Risk---Summer-Analyst--Warsaw--2027_26995422",
+   "reasons": [
+    "sede fuori criteri (Warsaw  Poland)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "c6163cef8a83",
+   "company": "Citi",
+   "title": "Wealth - Citigold, Summer Analyst, Singapore, 2027",
+   "location": "Singapore  Singapore",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Wealth---Citigold--Summer-Analyst--Singapore--2027_26988476",
+   "reasons": [
+    "sede fuori criteri (Singapore  Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "f02f75cd9f77",
+   "company": "Citi",
+   "title": "Services - Summer Analyst, Ireland - Dublin, 2027",
+   "location": "Dublin  Ireland",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dublin--Ireland/Services---Summer-Analyst--Ireland---Dublin--2027_26996271",
+   "reasons": [
+    "sede fuori criteri (Dublin  Ireland)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "82db9412b0f2",
+   "company": "Citi",
+   "title": "Enterprise Operations & Technology  Summer Analyst (Internship), Philippines",
+   "location": "Taguig  Philippines",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Enterprise-Operations---Technology--Summer-Analyst--Internship---Philippines_25855095-1",
+   "reasons": [
+    "sede fuori criteri (Taguig  Philippines)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ce194f44885f",
+   "company": "Citi",
+   "title": "Functions - Internal Audit, Summer Analyst - London, 2027",
+   "location": "London  United Kingdom",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Functions---Internal-Audit--Summer-Analyst---London--2027_261002816",
+   "reasons": [
+    "sede fuori criteri (London  United Kingdom)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "4a10f71a14e6",
+   "company": "Citi",
+   "title": "Wealth - Citigold, Summer Analyst, Hong Kong, 2027",
+   "location": "Hong Kong  Hong Kong",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Hong-Kong--Hong-Kong/Wealth---Citigold--Summer-Analyst--Hong-Kong--2027_26988474",
+   "reasons": [
+    "sede fuori criteri (Hong Kong  Hong Kong)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "27a14e801e8c",
+   "company": "Citi",
+   "title": "Wealth - Private Bank, Summer Analyst,  Singapore, 2027",
+   "location": "Singapore  Singapore",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Wealth---Private-Bank--Summer-Analyst---Singapore--2027_26988484",
+   "reasons": [
+    "sede fuori criteri (Singapore  Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "4b3f21c6ad86",
+   "company": "Citi",
+   "title": "Technology - Infrastructure, Summer Analyst (Internship), Philippines, 2027",
+   "location": "Taguig  Philippines",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Technology---Infrastructure--Summer-Analyst--Internship---Philippines--2027_261002885",
+   "reasons": [
+    "sede fuori criteri (Taguig  Philippines)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "c9d2f2c54765",
+   "company": "Citi",
+   "title": "Technology- Application Development, Summer Analyst, Singapore 2027",
+   "location": "Singapore  Singapore",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Technology--Application-Development--Summer-Analyst--Singapore-2027--_261005873",
+   "reasons": [
+    "sede fuori criteri (Singapore  Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "9f6a0eab8c99",
+   "company": "Citi",
+   "title": "Technology - Infrastructure, Summer Analyst, Hungary - Budapest, 2027",
+   "location": "Budapest  Hungary",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Budapest--Hungary/Technology---Infrastructure--Summer-Analyst--Hungary---Budapest--2027_261006351",
+   "reasons": [
+    "sede fuori criteri (Budapest  Hungary)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "a7e23097e4e3",
+   "company": "Citi",
+   "title": "Technology - Cybersecurity, Summer Analyst, Hungary - Budapest, 2027",
+   "location": "Budapest  Hungary",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Budapest--Hungary/Technology---Cybersecurity--Summer-Analyst--Hungary---Budapest--2027_261006458",
+   "reasons": [
+    "sede fuori criteri (Budapest  Hungary)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "243296b9f853",
+   "company": "Citi",
+   "title": "Technology - Application Development, Summer Analyst, Bahrain 2027",
+   "location": "Seef  Bahrain",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Seef--Bahrain/Technology---Application-Development--Summer-Analyst--Bahrain-2027_261005063",
+   "reasons": [
+    "sede fuori criteri (Seef  Bahrain)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ce80c33bea2e",
+   "company": "Citi",
+   "title": "Technology - Application Development, Summer Analyst, Warsaw 2027",
+   "location": "Warsaw  Poland",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Warsaw--Poland/Technology---Application-Development--Summer-Analyst--Warsaw-2027_261011726",
+   "reasons": [
+    "sede fuori criteri (Warsaw  Poland)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "fb722335c1dd",
+   "company": "Citi",
+   "title": "Banking, Commercial Banking, Summer Analyst, Stockholm - Sweden 2027",
+   "location": "Stockholm  Sweden",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Stockholm--Sweden/Banking--Commercial-Banking--Summer-Analyst--Stockholm---Sweden-2027_26993619",
+   "reasons": [
+    "sede fuori criteri (Stockholm  Sweden)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "e1b9b4c39c29",
+   "company": "Citi",
+   "title": "Chief Operating Office - Summer Analyst, UK - Belfast, 2027",
+   "location": "Belfast  United Kingdom",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Chief-Operating-Office---Summer-Analyst--UK---Belfast--2027_26997955",
+   "reasons": [
+    "sede fuori criteri (Belfast  United Kingdom)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "dc1f989c18d5",
+   "company": "Citi",
+   "title": "Human Resources - Summer Analyst, United Kingdom - Belfast, 2027",
+   "location": "Belfast  United Kingdom",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Human-Resources---Summer-Analyst--United-Kingdom---Belfast--2027_261006361",
+   "reasons": [
+    "sede fuori criteri (Belfast  United Kingdom)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "21d58cdfc7f2",
+   "company": "Citi",
+   "title": "Functions - Internal Audit, Summer Analyst - Mississauga, ON 2027",
+   "location": "Mississauga Ontario Canada",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Functions---Internal-Audit--Summer-Analyst---Mississauga--ON-2027_26951380",
+   "reasons": [
+    "sede fuori criteri (Mississauga Ontario Canada)",
+    "durata oltre i 3 mesi: 3.7 mesi"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2472426c415b",
+   "company": "Citi",
+   "title": "Functions - Internal Audit, Summer Analyst, Dallas - USA, 2027",
+   "location": "Irving Texas United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Functions---Internal-Audit--Summer-Analyst--Dallas---USA--2027_26951372",
+   "reasons": [
+    "sede fuori criteri (Irving Texas United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ac7afe8ada26",
+   "company": "Citi",
+   "title": "Banking - Commercial Banking, Summer Analyst, Singapore – APAC, 2027",
+   "location": "Singapore  Singapore",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Banking---Commercial-Banking--Summer-Analyst--Singapore---APAC--2027_26985457",
+   "reasons": [
+    "sede fuori criteri (Singapore  Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2d9c959fb3ac",
+   "company": "Citi",
+   "title": "Banking, Commercial Banking, Summer Analyst, Frankfurt - Germany 2027",
+   "location": "TAURUS",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/TAURUS/Banking--Commercial-Banking--Summer-Analyst--Frankfurt---Germany-2027_26993561",
+   "reasons": [
+    "sede fuori criteri (TAURUS)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "b2bf819868ac",
+   "company": "Citi",
+   "title": "Wealth - Private Bank, Summer Analyst, Hong Kong, 2027",
+   "location": "Hong Kong  Hong Kong",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Hong-Kong--Hong-Kong/Wealth---Private-Bank--Summer-Analyst--Hong-Kong--2027_26988478",
+   "reasons": [
+    "sede fuori criteri (Hong Kong  Hong Kong)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "0f6e47d80172",
+   "company": "Citi",
+   "title": "Technology,  Production Support, Summer Analyst, Mississauga, Canada, 2027",
+   "location": "Mississauga Ontario Canada",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Technology---Production-Support--Summer-Analyst--Mississauga--Canada--2027_261003289",
+   "reasons": [
+    "sede fuori criteri (Mississauga Ontario Canada)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "184d74f7e0ab",
+   "company": "Citi",
+   "title": "Banking, Financing, Summer Analyst, London - United Kingdom 2027",
+   "location": "London  United Kingdom",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Financing--Summer-Analyst--London---United-Kingdom-2027_26993182",
+   "reasons": [
+    "sede fuori criteri (London  United Kingdom)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "83cee2876acc",
+   "company": "Citi",
+   "title": "Technology- Cyber Security, Summer Analyst (Internship), Philippines 2027",
+   "location": "Taguig  Philippines",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Technology--Cyber-Security--Summer-Analyst--Internship---Philippines-2027_261002901",
+   "reasons": [
+    "sede fuori criteri (Taguig  Philippines)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "26d743b1456f",
+   "company": "Citi",
+   "title": "Banking, Corporate Banking, Summer Analyst, Dublin - Ireland, 2027",
+   "location": "Dublin  Ireland",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dublin--Ireland/Banking--Corporate-Banking--Summer-Analyst--Dublin---Ireland--2027_26994909",
+   "reasons": [
+    "sede fuori criteri (Dublin  Ireland)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ba151e1e554d",
+   "company": "Citi",
+   "title": "Technology, Application Development, Summer Analyst, Mississauga, Canada, 2027",
+   "location": "Mississauga Ontario Canada",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Technology--Application-Development--Summer-Analyst--Mississauga--Canada--2027_261003301",
+   "reasons": [
+    "sede fuori criteri (Mississauga Ontario Canada)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2cfcbd136b25",
+   "company": "Citi",
+   "title": "Technology, Application Development, Summer Analyst, Irving - USA, 2027",
+   "location": "Irving Texas United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Technology--Application-Development--Summer-Analyst--Irving---USA--2027_261003288",
+   "reasons": [
+    "sede fuori criteri (Irving Texas United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "d6efbc075bcf",
+   "company": "Citi",
+   "title": "Technology, Application Development, Summer Analyst, Tampa - USA, 2027",
+   "location": "Tampa Florida United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Technology--Application-Development--Summer-Analyst--Tampa---USA--2027_261004395",
+   "reasons": [
+    "sede fuori criteri (Tampa Florida United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "fc586ea55eae",
+   "company": "Citi",
+   "title": "Technology, Production Support, Summer Analyst, Tampa - USA, 2027",
+   "location": "Tampa Florida United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Technology--Production-Support--Summer-Analyst--Tampa---USA--2027_261003298",
+   "reasons": [
+    "sede fuori criteri (Tampa Florida United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "db07ec54cc90",
+   "company": "Citi",
+   "title": "Technology, Cyber Security, Summer Analyst, Irving - USA, 2027",
+   "location": "Irving Texas United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Technology--Cyber-Security--Summer-Analyst--Irving---USA--2027_26999482",
+   "reasons": [
+    "sede fuori criteri (Irving Texas United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "e86abbd52ec1",
+   "company": "Citi",
+   "title": "Technology, Application Development, Summer Analyst, Jacksonville - USA, 2027",
+   "location": "Jacksonville Florida United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jacksonville-Florida-United-States/Technology--Application-Development--Summer-Analyst--Jacksonville---USA--2027_261004418",
+   "reasons": [
+    "sede fuori criteri (Jacksonville Florida United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "7b7e4c9f4ba8",
+   "company": "Citi",
+   "title": "Banking - Investment Banking, Summer Analyst, Chicago - US, 2028",
+   "location": "Chicago Illinois United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Chicago-Illinois-United-States/Banking---Investment-Banking--Summer-Analyst--Chicago---US--2028_261012451",
+   "reasons": [
+    "sede fuori criteri (Chicago Illinois United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "95e471066a9e",
+   "company": "Citi",
+   "title": "Banking - Investment Banking, Summer Analyst, Toronto - CAN, 2028",
+   "location": "Toronto - Canada",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Toronto---Canada/Banking---Investment-Banking--Summer-Analyst--Toronto---CAN--2028_261012374",
+   "reasons": [
+    "sede fuori criteri (Toronto - Canada)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "af3fa209c7f5",
+   "company": "Citi",
+   "title": "Banking - Investment Banking, Summer Analyst, Houston - US, 2028",
+   "location": "Houston Texas United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Houston-Texas-United-States/Banking---Investment-Banking--Summer-Analyst--Houston---US--2028_261012454",
+   "reasons": [
+    "sede fuori criteri (Houston Texas United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "0daccf11954e",
+   "company": "Citi",
+   "title": "Banking - Commercial Banking, Summer Analyst, Hong Kong – APAC, 2027",
+   "location": "Kowloon  Hong Kong",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Kowloon--Hong-Kong/Banking---Commercial-Banking--Summer-Analyst--Hong-Kong---APAC--2027_26985455",
+   "reasons": [
+    "sede fuori criteri (Kowloon  Hong Kong)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "a0f496b91a4f",
+   "company": "Citi",
+   "title": "Banking, Commercial Banking, Summer Analyst, Amsterdam - The Netherlands 2027",
+   "location": "Amsterdam  Netherlands",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Amsterdam--Netherlands/Banking--Commercial-Banking--Summer-Analyst--Amsterdam---The-Netherlands-2027_26993571",
+   "reasons": [
+    "sede fuori criteri (Amsterdam  Netherlands)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "1274cf503758",
+   "company": "Citi",
+   "title": "U.S. Consumer Cards Summer Analyst, New York - USA 2027",
+   "location": "New York New York United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/US-Consumer-Cards-Summer-Analyst--New-York---USA-2027_261006875",
+   "reasons": [
+    "sede fuori criteri (New York New York United States)"
+   ],
+   "origin": "auto"
   },
   {
    "id": "27f3eab3fc77",
@@ -748,134 +1012,127 @@
    "origin": "auto"
   },
   {
-   "id": "86bf5907ff60",
+   "id": "55dbd0fbe33e",
    "company": "Intesa Sanpaolo",
-   "title": "English (United States)",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/search/?q=stage&locale=en_US",
+   "title": "Affari Legali Contenzioso e Contrattualistica - Stage Extracurriculare",
+   "location": "Milano",
+   "url": "https://jobs.intesasanpaolo.com/job/Milano-Affari-Legali-Contenzioso-e-Contrattualistica-Stage-Extracurriculare/1449952033/",
    "reasons": [
-    "non è uno stage"
+    "durata presunta (tipica della fonte): 6 mesi"
    ],
    "origin": "auto"
   },
   {
-   "id": "0f2daadb585e",
+   "id": "c3ea600804d0",
    "company": "Intesa Sanpaolo",
-   "title": "Hrvatski (Republika Hrvatska)",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/search/?q=stage&locale=hr_HR",
+   "title": "Supervisory Analytics - Stage extra curriculare",
+   "location": "Milano",
+   "url": "https://jobs.intesasanpaolo.com/job/Milano-Supervisory-Analytics-Stage-extra-curriculare/1457502933/",
    "reasons": [
-    "non è uno stage"
+    "durata presunta (tipica della fonte): 6 mesi"
    ],
    "origin": "auto"
   },
   {
-   "id": "58513e7d9fd7",
+   "id": "baac2387b955",
    "company": "Intesa Sanpaolo",
-   "title": "Magyar (Magyarország)",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/search/?q=stage&locale=hu_HU",
+   "title": "Data Engineering - Stage extra curriculare",
+   "location": "Bergamo",
+   "url": "https://jobs.intesasanpaolo.com/job/Bergamo-Data-Engineering-Stage-extra-curriculare/1454362233/",
    "reasons": [
-    "non è uno stage"
+    "sede fuori criteri (Bergamo)",
+    "durata presunta (tipica della fonte): 6 mesi"
    ],
    "origin": "auto"
   },
   {
-   "id": "e9d992772d65",
+   "id": "b0b5a0508fa1",
    "company": "Intesa Sanpaolo",
-   "title": "Italiano (Italia)",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/search/?q=stage&locale=it_IT",
+   "title": "Cyber and Infrastructure Security Audit - Stage extra curriculare",
+   "location": "MilanoTorino",
+   "url": "https://jobs.intesasanpaolo.com/job/MilanoTorino-Cyber-and-Infrastructure-Security-Audit-Stage-extra-curriculare/1449836733/",
    "reasons": [
-    "non è uno stage"
+    "sede fuori criteri (MilanoTorino)",
+    "durata presunta (tipica della fonte): 6 mesi"
    ],
    "origin": "auto"
   },
   {
-   "id": "1589bc33324b",
+   "id": "527a14c537e1",
    "company": "Intesa Sanpaolo",
-   "title": "Limba Română (România/Moldova)",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/search/?q=stage&locale=ro_RO",
+   "title": "Financial Sanctions - Stage extra curriculare",
+   "location": "Milano,",
+   "url": "https://jobs.intesasanpaolo.com/job/Milano%2C-Torino-Financial-Sanctions-Stage-extra-curriculare/1460564733/",
    "reasons": [
-    "non è uno stage"
+    "durata presunta (tipica della fonte): 6 mesi"
    ],
    "origin": "auto"
   },
   {
-   "id": "85374947dcb8",
+   "id": "c6acdb94d7b8",
    "company": "Intesa Sanpaolo",
-   "title": "Slovenčina (Slovensko)",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/search/?q=stage&locale=sk_SK",
+   "title": "Rendicontazione ALM - Stage extra curricolare",
+   "location": "Milano",
+   "url": "https://jobs.intesasanpaolo.com/job/Milano-Rendicontazione-ALM-Stage-extra-curricolare/1462123033/",
    "reasons": [
-    "non è uno stage"
+    "durata presunta (tipica della fonte): 6 mesi"
    ],
    "origin": "auto"
   },
   {
-   "id": "2fc358802b52",
+   "id": "264109791485",
    "company": "Intesa Sanpaolo",
-   "title": "Slovenščina (Slovenija)",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/search/?q=stage&locale=sl_SI",
+   "title": "Audit AI, Digital Innovation & Training - Stage extra curriculare",
+   "location": "MilanoTorinoBresciaBologna",
+   "url": "https://jobs.intesasanpaolo.com/job/MilanoTorinoBresciaBologna-Audit-AI%2C-Digital-Innovation-&-Training-Stage-extra-curriculare/1434986533/",
    "reasons": [
-    "non è uno stage"
+    "sede fuori criteri (MilanoTorinoBresciaBologna)",
+    "durata presunta (tipica della fonte): 6 mesi"
    ],
    "origin": "auto"
   },
   {
-   "id": "43239d903e0c",
+   "id": "32b006403dbb",
    "company": "Intesa Sanpaolo",
-   "title": "Srpski (Republika Srbija)",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/search/?q=stage&locale=sr_RS",
+   "title": "AI Prompt Engineer - Stage extra curriculare",
+   "location": "Milano",
+   "url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Prompt-Engineer-Stage-extra-curriculare/1452140033/",
    "reasons": [
-    "non è uno stage"
+    "durata presunta (tipica della fonte): 6 mesi"
    ],
    "origin": "auto"
   },
   {
-   "id": "555eb17ebc67",
+   "id": "26542fab85cb",
    "company": "Intesa Sanpaolo",
-   "title": "Titolo",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/search/?q=stage&sortColumn=sort_title&sortDirection=desc#hdrTitleButton",
+   "title": "AI-Augmented Developer - Stage extra curriculare",
+   "location": "Milano",
+   "url": "https://jobs.intesasanpaolo.com/job/Milano-Torino-AI-Augmented-Developer-Stage-extra-curriculare/1452139233/",
    "reasons": [
-    "non è uno stage"
+    "durata presunta (tipica della fonte): 6 mesi"
    ],
    "origin": "auto"
   },
   {
-   "id": "29c1d9d75f99",
+   "id": "dc7742e252f5",
    "company": "Intesa Sanpaolo",
-   "title": "Luogo",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/search/?q=stage&sortColumn=sort_location&sortDirection=desc#hdrLocationButton",
+   "title": "Anti Financial Crime - Stage extracurricolare",
+   "location": "Torino",
+   "url": "https://jobs.intesasanpaolo.com/job/Torino-Anti-Financial-Crime-Stage-extracurricolare/1462134133/",
    "reasons": [
-    "non è uno stage"
+    "sede fuori criteri (Torino)",
+    "durata presunta (tipica della fonte): 6 mesi"
    ],
    "origin": "auto"
   },
   {
-   "id": "da894e7567a8",
+   "id": "1537e4a7fbc2",
    "company": "Intesa Sanpaolo",
-   "title": "Job Family",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/search/?q=stage&sortColumn=sort_department&sortDirection=desc#hdrDepartmentButton",
+   "title": "Industry Business Analyst - Stage extracurriculare",
+   "location": "Milano",
+   "url": "https://jobs.intesasanpaolo.com/job/Milano-Industry-Business-Analyst-Stage-extracurriculare/1457577333/",
    "reasons": [
-    "non è uno stage"
-   ],
-   "origin": "auto"
-  },
-  {
-   "id": "19a626b96152",
-   "company": "Intesa Sanpaolo",
-   "title": "Azzera",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/search/?q=stage#reset",
-   "reasons": [
-    "non è uno stage"
+    "durata presunta (tipica della fonte): 6 mesi"
    ],
    "origin": "auto"
   },
@@ -1353,6 +1610,365 @@
     "sede fuori criteri (Remote - Europe Timezone)"
    ],
    "origin": "auto"
+  },
+  {
+   "id": "0fa09df9a969",
+   "company": "Swissquote",
+   "title": "Business Control & Risk Manager – Global Trading",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000165277565",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "e0b3aab4af26",
+   "company": "Swissquote",
+   "title": "Market Surveillance Associate",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000165256314",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "cff7cd940dcd",
+   "company": "Swissquote",
+   "title": "Employer Brand Manager",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000165248361",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "bd3f67897a06",
+   "company": "Swissquote",
+   "title": "Client Service Representative (6 mois)",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000164839749",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ca8dbfb4974f",
+   "company": "Swissquote",
+   "title": "Search & AI Visibility Specialist",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000164766949",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "73d0821a42cd",
+   "company": "Swissquote",
+   "title": "Compliance Data & Automation Engineer",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000164352789",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "358e7a94887f",
+   "company": "Swissquote",
+   "title": "KYC & AML Officer",
+   "location": "Luxembourg, Luxembourg, Luxembourg",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000164332294",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "57620b3724e6",
+   "company": "Swissquote",
+   "title": "Java Backend Software Engineer - Booking team",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000164039392",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "f742759c1d73",
+   "company": "Swissquote",
+   "title": "Software Engineer Java Backend - Institutional Trading",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000164037481",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ef8dbf8592be",
+   "company": "Swissquote",
+   "title": "Compliance Officer – Onboarding, Reviews and Advisory Team",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000163989331",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "f28847b5c466",
+   "company": "Swissquote",
+   "title": "Java Software Engineer",
+   "location": "București, București, Romania",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000163445939",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (București, București, Romania)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "b40983531873",
+   "company": "Swissquote",
+   "title": "Quality Control & Remediations Manager",
+   "location": "Zürich, ZH, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000162767529",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "98a04ce84205",
+   "company": "Swissquote",
+   "title": "Fraud Solutions Engineer",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000162540779",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "e99f3b63c0a2",
+   "company": "Swissquote",
+   "title": "Institutional Client Support Executive",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000162342121",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "0f8ca1a017b1",
+   "company": "Swissquote",
+   "title": "Site Reliability Engineer - eFX/ Crypto",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000158518816",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "625c79b81fa4",
+   "company": "Swissquote",
+   "title": "HNWI Lifecyle Integrity Manager – Associate Director",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000158493269",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "e0b580e87ef7",
+   "company": "Swissquote",
+   "title": "Payment and Settlement Officer",
+   "location": "St Julian's STJ, Pendergardens, Malta",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000158035859",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (St Julian's STJ, Pendergardens, Malta)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "3acc7dc4bde6",
+   "company": "Swissquote",
+   "title": "Head Client Lifecycle Integrity – Director – Member of Senior Management",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000155682899",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "885640c5e56f",
+   "company": "Swissquote",
+   "title": "Head Trader eFX Spot – Associate-Director",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000155428239",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "fcfdcfac1cea",
+   "company": "Swissquote",
+   "title": "Client Service Representative",
+   "location": "Luxembourg, Luxembourg, Luxembourg",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000154990414",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Luxembourg, Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "10e40b92a732",
+   "company": "Swissquote",
+   "title": "Private Sales Manager",
+   "location": "Zürich, ZH, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000154953415",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "5f6fe94c304e",
+   "company": "Swissquote",
+   "title": "Customer Care Representative",
+   "location": "Dübendorf, ZH, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000153489345",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "461d357503c2",
+   "company": "Swissquote",
+   "title": "Kundenberater/in Customer Care 80 % - 100 %",
+   "location": "Dübendorf, ZH, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000153489616",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2e2c32153029",
+   "company": "Swissquote",
+   "title": "Software Engineer – Python/PHP & PostgreSQL",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000152634359",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "4c9fecffb972",
+   "company": "Swissquote",
+   "title": "Head of Controlling & Risk - Director",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000151299399",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "6adcdf22a993",
+   "company": "Swissquote",
+   "title": "FX/Execution Trader",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000150127569",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "0d9379190fc6",
+   "company": "Swissquote",
+   "title": "Compliance Officer - Sanctions",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "5ba0ad61c6c4",
+   "company": "Swissquote",
+   "title": "Apprenti/e Informaticien/ne Exploitation et Réseau",
+   "location": "Gland, Vaud, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000147256652",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "53e48e0d6f79",
+   "company": "Swissquote",
+   "title": "Financial Accountant",
+   "location": "Gland, VD, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000144750569",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "4f348915f19d",
+   "company": "Swissquote",
+   "title": "Sales Associate - Institutional Clients",
+   "location": "Singapore, , Singapore",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000137619405",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Singapore, , Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "be634238818e",
+   "company": "Swissquote",
+   "title": "Institutional Relationship Manager",
+   "location": "London, London, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000115870499",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (London, London, United Kingdom)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "3dde5091d7dc",
+   "company": "Swissquote",
+   "title": "Client Relationship Manager - Italian Speaker",
+   "location": "Emerald House, Limassol, Cyprus",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000105890693",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Emerald House, Limassol, Cyprus)"
+   ],
+   "origin": "auto"
   }
  ],
  "closed": [
@@ -1410,7 +2026,7 @@
    "summary": "Group Regulations & Organisational Framework - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in…",
    "description": "Group Regulations & Organisational Framework - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUS",
    "confidence": "",
-   "checked_on": "2026-11-02",
+   "checked_on": "2026-11-08",
    "location_class": "sconosciuta",
    "duration_months": [],
    "duration_ok": null,
@@ -1422,9 +2038,9 @@
     "durata non indicata o ambigua",
     "periodo non indicato"
    ],
-   "first_seen": "2026-10-31",
-   "last_seen": "2026-11-02",
-   "closed_on": "2026-11-03"
+   "first_seen": "2026-11-07",
+   "last_seen": "2026-11-08",
+   "closed_on": "2026-11-09"
   },
   {
    "id": "e3d984c03cc8",
@@ -1497,41 +2113,6 @@
    "closed_on": "2026-11-07"
   },
   {
-   "id": "bf6c22e52053",
-   "source_id": "intesa-sanpaolo",
-   "origin": "auto",
-   "company": "Intesa Sanpaolo",
-   "category": "banca",
-   "title": "Group Regulations & Organisational Framework - Stage extra curriculare",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/job/Milano-Group-Regulations-&-Organisational-Framework-Stage-extra-curriculare/1445183033/",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "Group Regulations & Organisational Framework - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in…",
-   "description": "Group Regulations & Organisational Framework - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUS",
-   "confidence": "",
-   "checked_on": "2026-11-08",
-   "location_class": "sconosciuta",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "media",
-   "verdict": "check",
-   "reasons": [
-    "sede da verificare",
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-11-08",
-   "closed_on": "2026-11-09"
-  },
-  {
    "id": "b0b5a0508fa1",
    "source_id": "intesa-sanpaolo",
    "origin": "auto",
@@ -1550,7 +2131,7 @@
    "summary": "Cyber and Infrastructure Security Audit - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai…",
    "description": "Cyber and Infrastructure Security Audit - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS",
    "confidence": "",
-   "checked_on": "2026-11-09",
+   "checked_on": "2026-11-21",
    "location_class": "sconosciuta",
    "duration_months": [],
    "duration_ok": null,
@@ -1562,9 +2143,9 @@
     "durata non indicata o ambigua",
     "periodo non indicato"
    ],
-   "first_seen": "2026-11-09",
-   "last_seen": "2026-11-09",
-   "closed_on": "2026-11-10"
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-11-21",
+   "closed_on": "2026-11-22"
   },
   {
    "id": "5efb23f0cbde",
@@ -1620,7 +2201,7 @@
    "summary": "Data Engineering - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e…",
    "description": "Data Engineering - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSI",
    "confidence": "",
-   "checked_on": "2026-11-11",
+   "checked_on": "2026-11-22",
    "location_class": "sconosciuta",
    "duration_months": [],
    "duration_ok": null,
@@ -1632,9 +2213,9 @@
     "durata non indicata o ambigua",
     "periodo non indicato"
    ],
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-11-11",
-   "closed_on": "2026-11-12"
+   "first_seen": "2026-11-22",
+   "last_seen": "2026-11-22",
+   "closed_on": "2026-11-23"
   },
   {
    "id": "32b49684c053",
@@ -1811,41 +2392,6 @@
    "closed_on": "2026-11-20"
   },
   {
-   "id": "b0b5a0508fa1",
-   "source_id": "intesa-sanpaolo",
-   "origin": "auto",
-   "company": "Intesa Sanpaolo",
-   "category": "banca",
-   "title": "Cyber and Infrastructure Security Audit - Stage extra curriculare",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/job/MilanoTorino-Cyber-and-Infrastructure-Security-Audit-Stage-extra-curriculare/1449836733/",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "Cyber and Infrastructure Security Audit - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai…",
-   "description": "Cyber and Infrastructure Security Audit - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS",
-   "confidence": "",
-   "checked_on": "2026-11-19",
-   "location_class": "sconosciuta",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "media",
-   "verdict": "check",
-   "reasons": [
-    "sede da verificare",
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-11-19",
-   "closed_on": "2026-11-20"
-  },
-  {
    "id": "b6a8126eabb7",
    "source_id": "intesa-sanpaolo",
    "origin": "auto",
@@ -1879,76 +2425,6 @@
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-20",
    "closed_on": "2026-11-21"
-  },
-  {
-   "id": "b0b5a0508fa1",
-   "source_id": "intesa-sanpaolo",
-   "origin": "auto",
-   "company": "Intesa Sanpaolo",
-   "category": "banca",
-   "title": "Cyber and Infrastructure Security Audit - Stage extra curriculare",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/job/MilanoTorino-Cyber-and-Infrastructure-Security-Audit-Stage-extra-curriculare/1449836733/",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "Cyber and Infrastructure Security Audit - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai…",
-   "description": "Cyber and Infrastructure Security Audit - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS",
-   "confidence": "",
-   "checked_on": "2026-11-21",
-   "location_class": "sconosciuta",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "media",
-   "verdict": "check",
-   "reasons": [
-    "sede da verificare",
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-11-21",
-   "closed_on": "2026-11-22"
-  },
-  {
-   "id": "baac2387b955",
-   "source_id": "intesa-sanpaolo",
-   "origin": "auto",
-   "company": "Intesa Sanpaolo",
-   "category": "banca",
-   "title": "Data Engineering - Stage extra curriculare",
-   "location": "",
-   "url": "https://jobs.intesasanpaolo.com/job/Bergamo-Data-Engineering-Stage-extra-curriculare/1454362233/",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "Data Engineering - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group Questo sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e…",
-   "description": "Data Engineering - Stage extra curriculare Dettagli lavoro | Intesa Sanpaolo Group\nQuesto sito utilizza cookies tecnici e, con il tuo consenso, cookies utili a migliorare le prestazioni del sito Web e farti visualizzare contenuti personalizzati in base ai tuoi interessi, e consente anche l'utilizzo di cookies di terze parti (impostati da un sito web diverso da quello che stai visitando). Chiudendo il banner cliccando sul pulsante [Rifiuta], non acconsenti all'utilizzo dei cookies funzionali (LinkedIn). Non potremo, perciò, garantirti l'utilizzo della funzionalità di \"Apply with LinkedIn\", né offrirti servizi in linea con le tue preferenze o i tuoi comportamenti online.\nÈ possibile decidere liberamente se accettare o rinunciare ai cookies non essenziali, la tua scelta verrà salvata su questo browser e avrà la durata di 1 anno. Dopo aver espresso la tua preferenza, sarà possibile modificare la decisione in qualsiasi momento, utilizzando il link Gestione consenso ai cookies nel footer.\n(Privacy&Cookies Policy)\n Modifica preferenze cookies\n Rifiuta\n Accetta tutti i cookies\n Salta al contenuto generale\n POSIZIONI GLOBAL - STUDENTS & GRADUATES \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSINESS - Retail Banking\n POSIZIONI GLOBAL - EXPERIENCED \nDIGITAL, TECH & DATA MANAGEMENT\nAUDIT, RISK, COMPLIANCE & LEGAL\nLENDING, FINANCE, ACCOUNTING & CONTROLLING\nHR, ORGANIZATION & FACILITY MANAGEMENT\nMARKETING & COMMUNICATION\nBUSINESS - Asset Management\nBUSINESS - Corporate & Investment Banking\nBUSINESS - Insurance\nBUSINESS - Private Banking\nBUSI",
-   "confidence": "",
-   "checked_on": "2026-11-22",
-   "location_class": "sconosciuta",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "media",
-   "verdict": "check",
-   "reasons": [
-    "sede da verificare",
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-11-22",
-   "closed_on": "2026-11-23"
   },
   {
    "id": "1f5171a05650",
@@ -2068,7 +2544,7 @@
    "opens_hint": null,
    "count": 10,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "ok"
   },
   {
@@ -2083,7 +2559,7 @@
    "opens_hint": null,
    "count": 8,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "ok"
   },
   {
@@ -2098,7 +2574,7 @@
    "opens_hint": null,
    "count": 15,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "ok"
   },
   {
@@ -2111,9 +2587,9 @@
    "verified": true,
    "note": "Pagina HTML leggibile. Si leggono solo i link agli annunci (/job/...), non quelli di lingua e ordinamento. Gli stage sono di norma extracurriculari da 6 mesi: se l'annuncio non indica la durata viene scartato come 'durata presunta 6 mesi' (visibile in Scartate).",
    "opens_hint": null,
-   "count": 23,
+   "count": 11,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "ok"
   },
   {
@@ -2128,7 +2604,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "ok"
   },
   {
@@ -2143,7 +2619,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "ok"
   },
   {
@@ -2158,7 +2634,7 @@
    "opens_hint": "Stage estivi di circa 10 settimane con partenza a luglio; candidature fino a fine marzo (dalla pagina ufficiale).",
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "errore"
   },
   {
@@ -2173,7 +2649,7 @@
    "opens_hint": null,
    "count": 23,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "ok"
   },
   {
@@ -2187,9 +2663,9 @@
    "note": "Programmi 2027 inseriti come lead manuali. Portale senza API pubblica. Collegamento Workday sperimentale aggiunto il 5 dicembre 2026: se in Fonti compare un errore, la fonte va controllata a mano.",
    "opens_hint": null,
    "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "checked_at": "2026-12-05T14:13:44Z",
-   "run": "errore"
+   "error": "",
+   "checked_at": "2026-12-05T14:15:08Z",
+   "run": "ok"
   },
   {
    "id": "goldman-sachs",
@@ -2203,7 +2679,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2218,7 +2694,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2233,7 +2709,7 @@
    "opens_hint": "Candidature per le partenze di luglio e settembre: tra gennaio e marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2248,7 +2724,7 @@
    "opens_hint": "Recruiting a marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2263,7 +2739,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2278,7 +2754,7 @@
    "opens_hint": "Candidature dal 5 al 15 novembre 2026 (per la partenza di marzo).",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2293,7 +2769,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2308,7 +2784,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2323,7 +2799,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2338,7 +2814,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2353,7 +2829,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2368,7 +2844,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2383,7 +2859,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2398,7 +2874,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2413,7 +2889,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2428,7 +2904,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "errore"
   },
   {
@@ -2443,7 +2919,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2456,10 +2932,10 @@
    "verified": false,
    "note": "Esistono annunci Summer Analyst 2027 a Zurigo e Ginevra (anche 10 settimane a Ginevra), ma le pagine non erano apribili dallo scraper: controllare a mano. Collegamento Workday sperimentale aggiunto il 5 dicembre 2026: se in Fonti compare un errore, la fonte va controllata a mano.",
    "opens_hint": null,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "checked_at": "2026-12-05T14:13:44Z",
-   "run": "errore"
+   "count": 42,
+   "error": "",
+   "checked_at": "2026-12-05T14:15:08Z",
+   "run": "ok"
   },
   {
    "id": "azimut",
@@ -2473,7 +2949,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2488,7 +2964,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2503,7 +2979,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2518,7 +2994,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2533,7 +3009,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2548,7 +3024,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2563,7 +3039,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2578,7 +3054,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2593,7 +3069,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2608,7 +3084,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2623,7 +3099,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2638,7 +3114,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2651,10 +3127,10 @@
    "verified": false,
    "note": "API pubblica SmartRecruiters (la pagina carriere ufficiale è su SmartRecruiters). Collegamento aggiunto il 5 dicembre 2026, da confermare alla prima esecuzione.",
    "opens_hint": null,
-   "count": 0,
-   "error": "tipo di fonte sconosciuto: smartrecruiters",
-   "checked_at": "2026-12-05T14:13:44Z",
-   "run": "errore"
+   "count": 36,
+   "error": "",
+   "checked_at": "2026-12-05T14:15:08Z",
+   "run": "ok"
   },
   {
    "id": "usi-careergate",
@@ -2668,7 +3144,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2683,7 +3159,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2698,7 +3174,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2713,7 +3189,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2728,7 +3204,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2743,7 +3219,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2758,7 +3234,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2773,7 +3249,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2788,7 +3264,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   },
   {
@@ -2803,18 +3279,174 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:13:44Z",
+   "checked_at": "2026-12-05T14:15:08Z",
    "run": "manuale"
   }
  ],
- "new_ids": [
-  "b0b5a0508fa1",
-  "527a14c537e1",
-  "c6acdb94d7b8",
+ "new_ids": [],
+ "seen_ids": [
+  "00c2b605c218",
+  "01039fae1d5c",
+  "02b1cb4b8996",
+  "0465b0099256",
+  "0d9379190fc6",
+  "0daccf11954e",
+  "0ee07d14789b",
+  "0f6e47d80172",
+  "0f8ca1a017b1",
+  "0fa09df9a969",
+  "10e40b92a732",
+  "1274cf503758",
+  "1537e4a7fbc2",
+  "169530ef5867",
+  "1814542c41a2",
+  "184d74f7e0ab",
+  "1f5171a05650",
+  "1fead6665d91",
+  "21d58cdfc7f2",
+  "21ff830d6a70",
+  "243296b9f853",
+  "2472426c415b",
+  "2537128e66d7",
   "264109791485",
-  "32b006403dbb",
   "26542fab85cb",
+  "26d743b1456f",
+  "2701f64d4723",
+  "274bfa648180",
+  "27a14e801e8c",
+  "27f3eab3fc77",
+  "291ce4a720e1",
+  "297ef88f5f9f",
+  "2ca2759f0920",
+  "2cfcbd136b25",
+  "2d9c959fb3ac",
+  "2e2c32153029",
+  "2efb140f6ad5",
+  "2f4d2cd05052",
+  "315412a42cb6",
+  "31c21416f3cc",
+  "32b006403dbb",
+  "32b49684c053",
+  "3305d963892f",
+  "358e7a94887f",
+  "3acc7dc4bde6",
+  "3cf28d84298c",
+  "3dde5091d7dc",
+  "3f58ced71e05",
+  "4016ec3851d5",
+  "42f8f1c3dc09",
+  "461d357503c2",
+  "478010dbd9f9",
+  "4a10f71a14e6",
+  "4b3f21c6ad86",
+  "4c9fecffb972",
+  "4f348915f19d",
+  "51f1191e8746",
+  "51fd5c7b1db6",
+  "527a14c537e1",
+  "53a6f533c4ea",
+  "53e48e0d6f79",
+  "55dbd0fbe33e",
+  "57620b3724e6",
+  "5ba0ad61c6c4",
+  "5efb23f0cbde",
+  "5f6fe94c304e",
+  "615e6306ca29",
+  "625c79b81fa4",
+  "663651f388b0",
+  "663dca63086f",
+  "6669e843e727",
+  "681a8fd23f1f",
+  "6adcdf22a993",
+  "6b111d179f2e",
+  "6e998206d3c4",
+  "73d0821a42cd",
+  "7b7e4c9f4ba8",
+  "7f18f2903e9c",
+  "82db9412b0f2",
+  "83cee2876acc",
+  "83d9be213195",
+  "885640c5e56f",
+  "89f227819f48",
+  "922007acd910",
+  "95e471066a9e",
+  "9746c881998c",
+  "98a04ce84205",
+  "98e0742d72f7",
+  "9936a6907cd1",
+  "9ed1add51954",
+  "9f6a0eab8c99",
+  "9f735815d14d",
+  "a0f496b91a4f",
+  "a3e04d5a29d3",
+  "a7e23097e4e3",
+  "a8b64ad01f10",
+  "a97b8ebd228c",
+  "ac7afe8ada26",
+  "af3fa209c7f5",
+  "b0b5a0508fa1",
+  "b0f0837fb328",
+  "b1a55e329e61",
+  "b2bf819868ac",
+  "b2f0ef465cd9",
+  "b312b0a24c9a",
+  "b40983531873",
+  "b40f07bcd54b",
+  "b571ff4460db",
+  "b6a8126eabb7",
+  "b9d15186ca84",
+  "ba151e1e554d",
+  "baac2387b955",
+  "babbc74495a0",
+  "bb72657dd92b",
+  "bd3f67897a06",
+  "be634238818e",
+  "be9bfb27b980",
+  "bf6c22e52053",
+  "c373c8598492",
+  "c3ea600804d0",
+  "c6163cef8a83",
+  "c6acdb94d7b8",
+  "c7ecc7101bc5",
+  "c9150de33291",
+  "c9d2f2c54765",
+  "ca053810e6c4",
+  "ca8dbfb4974f",
+  "ce194f44885f",
+  "ce37978cc083",
+  "ce80c33bea2e",
+  "cff7cd940dcd",
+  "d29043107803",
+  "d2e745dce4f9",
+  "d6efbc075bcf",
+  "da8b6a1dee32",
+  "db07ec54cc90",
+  "db162d2da329",
+  "dbb357591020",
+  "dbe6ed1007ca",
+  "dc1f989c18d5",
+  "dc3fd288a5f4",
   "dc7742e252f5",
-  "1537e4a7fbc2"
+  "e0b3aab4af26",
+  "e0b580e87ef7",
+  "e1b9b4c39c29",
+  "e3d984c03cc8",
+  "e86abbd52ec1",
+  "e99f3b63c0a2",
+  "ead80ffbaeb9",
+  "eb59b7a17f8f",
+  "ef8dbf8592be",
+  "f02f75cd9f77",
+  "f28847b5c466",
+  "f2ee33e8f0e4",
+  "f5e2d537b45d",
+  "f742759c1d73",
+  "f7e68241c70a",
+  "fa87eaaa9375",
+  "fb63de897ff0",
+  "fb722335c1dd",
+  "fc586ea55eae",
+  "fcfdcfac1cea",
+  "fd007d288e40"
  ]
 }
