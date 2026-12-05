@@ -310,7 +310,7 @@ def http_get(url: str, timeout: int = 25, data: bytes | None = None, headers: di
             if e.code not in (429, 502, 503, 504) or attempt == retries:
                 raise
             wait = e.headers.get("Retry-After", "")
-            time.sleep(min(int(wait), 60) if wait.isdigit() else 10 * (attempt + 1))
+            time.sleep(min(int(wait), 90) if wait.isdigit() else min(15 * 2 ** attempt, 90))
     raise RuntimeError("non raggiungibile")  # non si arriva mai qui
 
 
@@ -463,14 +463,16 @@ def fetch_workday(src: dict) -> list[dict]:
     p = src["params"]
     host, tenant, site = p["host"], p["tenant"], p["site"]
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
-    jh = {"Content-Type": "application/json", "Accept": "application/json"}
+    # Workday limita le richieste (429) dagli indirizzi condivisi di GitHub: più tentativi, pause più lunghe
+    jh = {"Content-Type": "application/json", "Accept": "application/json",
+          "Origin": f"https://{host}", "Referer": f"https://{host}/en-US/{site}"}
     out, seen = [], set()
     # la ricerca Workday è "sfumata": "intern" restituisce anche ruoli normali; si filtra dopo
     for term in p.get("searches") or [p.get("search", "intern")]:
         offset = 0
         for _ in range(5):
             body = json.dumps({"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term})
-            data = json.loads(http_get(api, data=body.encode(), headers=jh))
+            data = json.loads(http_get(api, data=body.encode(), headers=jh, retries=4))
             posts = data.get("jobPostings", [])
             for j in posts:
                 path = j.get("externalPath", "")
@@ -488,14 +490,14 @@ def fetch_workday(src: dict) -> list[dict]:
             offset += 20
             if not posts or offset >= data.get("total", 0):
                 break
-            time.sleep(1)
+            time.sleep(2)
     # dettaglio solo per gli annunci che sembrano stage: descrizione completa, sede, data di pubblicazione
     for item in out:
         if not INTERN_RE.search(item["title"]):
             continue
         try:
-            time.sleep(1)
-            info = json.loads(http_get(f"https://{host}/wday/cxs/{tenant}/{site}{item['ext_id']}", headers={"Accept": "application/json"}))
+            time.sleep(2)
+            info = json.loads(http_get(f"https://{host}/wday/cxs/{tenant}/{site}{item['ext_id']}", headers={k: v for k, v in jh.items() if k != "Content-Type"}))
             info = info.get("jobPostingInfo") or {}
             item["description"] = html_to_text(info.get("jobDescription") or "") or item["description"]
             extra = [info.get("location", "")] + list(info.get("additionalLocations") or [])
@@ -541,6 +543,46 @@ def fetch_smartrecruiters(src: dict) -> list[dict]:
             item["description"] = html_to_text("\n".join(s.get("text", "") for s in sections if isinstance(s, dict)))
         except Exception:
             pass
+    return out
+
+
+def fetch_workable(src: dict) -> list[dict]:
+    account = src["params"]["account"]
+    data = json.loads(http_get(f"https://apply.workable.com/api/v1/widget/accounts/{account}?details=true"))
+    out = []
+    for j in data.get("jobs", []):
+        locs = j.get("locations") or []
+        loc = ", ".join(filter(None, [j.get("city"), j.get("country")])) or "; ".join(
+            ", ".join(filter(None, [l.get("city"), l.get("country")])) for l in locs)
+        out.append({
+            "title": j.get("title", ""),
+            "commitment": j.get("employment_type", ""),
+            "location": loc,
+            "url": j.get("url") or j.get("shortlink") or f"https://apply.workable.com/{account}/j/{j.get('shortcode', '')}/",
+            "published": (j.get("published_on") or j.get("created_at") or "")[:10],
+            "description": html_to_text(j.get("description") or ""),
+            "ext_id": str(j.get("shortcode") or j.get("code") or j.get("url", "")),
+        })
+    return out
+
+
+def fetch_ashby(src: dict) -> list[dict]:
+    board = src["params"]["board"]
+    data = json.loads(http_get(f"https://api.ashbyhq.com/posting-api/job-board/{board}"))
+    out = []
+    for j in data.get("jobs", []):
+        if j.get("isListed") is False:
+            continue
+        locs = [j.get("location", "")] + [l.get("location", "") for l in j.get("secondaryLocations") or []]
+        out.append({
+            "title": j.get("title", ""),
+            "commitment": j.get("employmentType", ""),
+            "location": "; ".join(x for x in locs if x),
+            "url": j.get("jobUrl", ""),
+            "published": (j.get("publishedAt") or "")[:10],
+            "description": j.get("descriptionPlain") or html_to_text(j.get("descriptionHtml") or ""),
+            "ext_id": str(j.get("id", "")),
+        })
     return out
 
 
@@ -617,6 +659,8 @@ ADAPTERS = {
     "recruitee": fetch_recruitee,
     "workday": fetch_workday,
     "smartrecruiters": fetch_smartrecruiters,
+    "workable": fetch_workable,
+    "ashby": fetch_ashby,
     "html_links": fetch_html_links,
 }
 
@@ -706,7 +750,7 @@ def run(offline: bool, today: str | None = None) -> dict:
             except Exception as e:  # una fonte rotta non deve fermare le altre
                 status["run"] = "errore"
                 status["error"] = f"{type(e).__name__}: {e}"[:300]
-            time.sleep(0.5)
+            time.sleep(5 if src["type"] == "workday" else 0.5)
         statuses.append(status)
 
     src_by_id = {s["id"]: s for s in sources}
