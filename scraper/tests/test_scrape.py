@@ -111,6 +111,50 @@ class ClassifyTests(unittest.TestCase):
         self.assertEqual(scrape.relevance("Office Assistant", "tea coffee"), "bassa")
 
 
+SF_LIST = """<html><body>
+<a href="/search/?q=stage&locale=en_US">English (United States)</a>
+<a href="/search/?q=stage&sortColumn=sort_title&sortDirection=desc#h">Titolo</a>
+<a href="/job/Milano-Thematic-Equity-Stage-Extracurriculare/111/">Thematic Equity - Stage Extracurriculare</a>
+<a href="/job/Bergamo-Data-Engineering-Stage-extra-curriculare/222/">Data Engineering - Stage extra curriculare</a>
+</body></html>"""
+
+
+class HtmlLinksTests(unittest.TestCase):
+    def setUp(self):
+        self.old = (scrape.http_get, scrape.allowed_by_robots, scrape.time.sleep)
+        scrape.time.sleep = lambda s: None
+        scrape.allowed_by_robots = lambda url: True
+
+    def tearDown(self):
+        scrape.http_get, scrape.allowed_by_robots, scrape.time.sleep = self.old
+
+    def test_navigation_links_ignored_and_city_from_url(self):
+        def fake(url, **kw):
+            if "/job/" in url:
+                raise OSError("pagina non leggibile")
+            return SF_LIST
+        scrape.http_get = fake
+        src = {"id": "isp", "params": {"url": "https://jobs.example.com/search/?q=stage"}}
+        items = scrape.fetch_html_links(src)
+        self.assertEqual([i["title"] for i in items],
+                         ["Thematic Equity - Stage Extracurriculare", "Data Engineering - Stage extra curriculare"])
+        self.assertEqual([i["location"] for i in items], ["Milano", "Bergamo"])
+        self.assertTrue(all(i.get("detail_error") for i in items))
+
+    def test_assumed_duration_excludes(self):
+        scrape.http_get = lambda url, **kw: SF_LIST if "search" in url else "<p>Bella opportunità.</p>"
+        src = {"id": "isp", "name": "ISP", "category": "banca",
+               "params": {"url": "https://jobs.example.com/search/?q=stage", "assume_months": 6}}
+        offers = [scrape.build_offer(r, src, "auto", "2026-12-05") for r in scrape.fetch_html_links(src)]
+        milano = offers[0]
+        self.assertEqual(milano["verdict"], "excluded")
+        self.assertTrue(any("presunta" in r for r in milano["reasons"]))
+        # se l'annuncio indica una durata compatibile, la presunzione non si applica
+        r = scrape.classify({"title": "Stage", "location": "Milano", "assume_months": 6,
+                             "description": "Stage estivo di 10 settimane, giugno 2027."})
+        self.assertEqual(r["verdict"], "match")
+
+
 class PipelineTests(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
@@ -183,7 +227,9 @@ class PipelineTests(unittest.TestCase):
         res = scrape.run(offline=False, today="2026-10-22")
         new_titles = {o["title"] for o in res["offers"] if o["id"] in res["new_ids"]}
         self.assertEqual(new_titles, {"Summer Intern Equity Research 2027"})
-        self.assertEqual([c["title"] for c in res["closed"]], ["Finance Summer Intern 2027"])
+        # sparita da un giorno: resta in elenco (tolleranza contro gli elenchi parziali)
+        self.assertEqual(res["closed"], [])
+        self.assertIn("Finance Summer Intern 2027", {o["title"] for o in res["offers"]})
         first_seen = {o["title"]: o["first_seen"] for o in res["offers"]}
         self.assertEqual(first_seen["Quant Intern"], "2026-10-21")
         note = self.tmp / "note.md"
@@ -191,6 +237,33 @@ class PipelineTests(unittest.TestCase):
         body = note.read_text()
         self.assertIn("@carlo", body)
         self.assertIn("Equity Research", body)
+        # dopo CLOSE_AFTER_DAYS giorni di assenza viene chiusa
+        self.out.write_text(json.dumps(res))
+        res3 = scrape.run(offline=False, today="2026-10-25")
+        self.assertEqual([c["title"] for c in res3["closed"]], ["Finance Summer Intern 2027"])
+        # se ricompare non è "nuova" e mantiene la data di prima apparizione
+        self.out.write_text(json.dumps(res3))
+        scrape.http_get = prev
+        res4 = scrape.run(offline=False, today="2026-10-26")
+        self.assertEqual(res4["new_ids"], [])
+        back = {o["title"]: o for o in res4["offers"]}["Finance Summer Intern 2027"]
+        self.assertEqual(back["first_seen"], "2026-10-21")
+        self.assertNotIn("Finance Summer Intern 2027", [c["title"] for c in res4["closed"]])
+
+    def test_notification_skips_unknown_checks(self):
+        base = {"company": "X", "location": "", "deadline": None, "url": "u", "relevance": "media"}
+        res = {"new_ids": ["a", "b"], "offers": [
+            {**base, "id": "a", "title": "Stage ignoto", "verdict": "check", "location_class": "sconosciuta",
+             "summer_ok": None, "reasons": ["sede da verificare"]},
+            {**base, "id": "b", "title": "Summer Intern", "location": "Lugano", "verdict": "check",
+             "location_class": "lugano", "summer_ok": True, "reasons": ["durata non indicata o ambigua"]}]}
+        note = self.tmp / "n.md"
+        self.assertTrue(scrape.write_notification(res, note, "", ""))
+        body = note.read_text()
+        self.assertIn("Summer Intern", body)
+        self.assertNotIn("Stage ignoto", body)
+        res["new_ids"] = ["a"]
+        self.assertFalse(scrape.write_notification(res, note, "", ""))
 
     def test_failed_source_does_not_close_offers(self):
         first = scrape.run(offline=False, today="2026-10-21")
