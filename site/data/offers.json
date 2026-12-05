@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T14:46:47Z",
+ "generated_at": "2026-12-05T15:17:58Z",
  "offers": [
   {
    "id": "dbe6ed1007ca",
@@ -171,6 +171,38 @@
    "title": "Banking, Commercial Banking, Summer Analyst, Milan - Italy 2027",
    "location": "Milan Milano Italy",
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Milan-Milano-Italy/Banking--Commercial-Banking--Summer-Analyst--Milan---Italy-2027_26993595",
+   "published": "2026-10-14",
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "You’re the brains behind our work. Citi’s Commercial Bank (“CCB”) is looking for Summer Analysts to join our team. Our Commercial Banking division works with businesses with annual sales ranging from $10 million to more than $3 billion. Our Commercial Banking Team works to find…",
+   "description": "You’re the brains behind our work.\nCiti’s Commercial Bank (“CCB”) is looking for Summer Analysts to join our team. Our Commercial Banking division works with businesses with annual sales ranging from $10 million to more than $3 billion. Our Commercial Banking Team works to find ways for our clients to maximize their growth while taking full advantage of Citi’s banking products. That means knowing all about our deposit and lending, as well as our cash management, trade, FX (foreign exchange) and capital markets solutions. The Summer Analyst Program strives to bring in the best and brightest talent and support them as they develop into the next generation of commercial banking leaders globally.\nYour time here will look something like this...\nThe 10-week Summer Analyst Program starts in June 2027 and begins with in-depth training. People learn differently, so we combine formal training with a complete hands-on experience to help you quickly ramp up and adapt to your role and the culture at Citi. There will be ongoing sales, credit, product, technology, and professional skills training throughout the program along with a robust junior and senior mentorship structure to help you develop professionally.\nBy the conclusion of the Program, you can expect to have thorough experience with and a strong understanding of:\nThe CCB target market, value proposition, and client coverage model\nHow bankers interact with clients and identify their needs\nThe various credit product types and how these solutions best fit client needs\nThe commercial loan underwriting process, including loan structuring and documentation\nThe end-to-end credit process including new origination of credit and the monitoring of a credit portfolio\nEngaging with clients, prospects, and centres of influence\nCiti credit",
+   "confidence": "",
+   "checked_on": "2026-12-05",
+   "location_class": "milano",
+   "duration_months": [
+    2.3
+   ],
+   "duration_ok": true,
+   "summer_ok": true,
+   "relevance": "alta",
+   "verdict": "match",
+   "reasons": [],
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "id": "0040240531ee",
+   "source_id": "deutsche-bank",
+   "origin": "auto",
+   "company": "Deutsche Bank",
+   "category": "banca",
+   "title": "Internship Regional Management, Corporate Strategy e Sustainability (f/m/x)",
+   "location": "Milano Bicocca Calendario 1",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Bicocca-Calendario-1/Internship-Regional-Management--Corporate-Strategy-e-Sustainability--f-m-x-_R0450450",
    "published": null,
    "deadline": null,
    "deadline_note": "",
@@ -178,18 +210,85 @@
    "period_text": "",
    "process_text": "",
    "requirements": "",
-   "summary": "26993595",
-   "description": "26993595",
+   "summary": "R0450450",
+   "description": "R0450450",
    "confidence": "",
    "checked_on": "2026-12-05",
    "location_class": "milano",
    "duration_months": [],
    "duration_ok": null,
-   "summer_ok": true,
+   "summer_ok": null,
+   "relevance": "bassa",
+   "verdict": "check",
+   "reasons": [
+    "durata non indicata o ambigua",
+    "periodo non indicato"
+   ],
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "id": "269b9a0f05e8",
+   "source_id": "deutsche-bank",
+   "origin": "auto",
+   "company": "Deutsche Bank",
+   "category": "banca",
+   "title": "Internship Private Equity, Club Deal Team (f/m/x)",
+   "location": "Milano Via Turati 25-27",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship-Private-Equity--Club-Deal--Team--f-m-x-_R0435115",
+   "published": null,
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "R0435115",
+   "description": "R0435115",
+   "confidence": "",
+   "checked_on": "2026-12-05",
+   "location_class": "milano",
+   "duration_months": [],
+   "duration_ok": null,
+   "summer_ok": null,
    "relevance": "alta",
    "verdict": "check",
    "reasons": [
-    "durata non indicata o ambigua"
+    "durata non indicata o ambigua",
+    "periodo non indicato"
+   ],
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "id": "f972b443b9cb",
+   "source_id": "deutsche-bank",
+   "origin": "auto",
+   "company": "Deutsche Bank",
+   "category": "banca",
+   "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
+   "location": "Milano Via Turati 25-27",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455361",
+   "published": null,
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "R0455361",
+   "description": "R0455361",
+   "confidence": "",
+   "checked_on": "2026-12-05",
+   "location_class": "milano",
+   "duration_months": [],
+   "duration_ok": null,
+   "summer_ok": null,
+   "relevance": "alta",
+   "verdict": "check",
+   "reasons": [
+    "durata non indicata o ambigua",
+    "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
@@ -255,6 +354,39 @@
    "verdict": "check",
    "reasons": [
     "durata non indicata o ambigua"
+   ],
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "id": "3231f3853c50",
+   "source_id": "deutsche-bank",
+   "origin": "auto",
+   "company": "Deutsche Bank",
+   "category": "banca",
+   "title": "Internship – Fixed Income Sales and Trading (f/m/x)",
+   "location": "Zürich Uraniastrasse 9",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Zrich-Uraniastrasse-9/Internship---Fixed-Income-Sales-and-Trading--f-m-x-_R0457690",
+   "published": null,
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "R0457690",
+   "description": "R0457690",
+   "confidence": "",
+   "checked_on": "2026-12-05",
+   "location_class": "svizzera",
+   "duration_months": [],
+   "duration_ok": null,
+   "summer_ok": null,
+   "relevance": "alta",
+   "verdict": "check",
+   "reasons": [
+    "durata non indicata o ambigua",
+    "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
@@ -403,6 +535,447 @@
     "sede fuori criteri (Londra, Regno Unito)"
    ],
    "origin": "manuale"
+  },
+  {
+   "id": "9ed1add51954",
+   "company": "Citi",
+   "title": "Credit Analysis & Valuation – Officer",
+   "location": "Mumbai Maharashtra India",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Credit-Analysis---Valuation---Officer_26981658-1",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Mumbai Maharashtra India)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "51fd5c7b1db6",
+   "company": "Citi",
+   "title": "Banking, Corporate Banking, Placement Analyst, Milan, Italy 2027 - January/February Start",
+   "location": "Milan Milano Italy",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Milan-Milano-Italy/Banking--Corporate-Banking--Placement-Analyst--Milan--Italy-2027---January-February-Start_261007566",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ead80ffbaeb9",
+   "company": "Citi",
+   "title": "Internal Audit - Summer Analyst, Warsaw, 2027",
+   "location": "Warsaw  Poland",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Warsaw--Poland/Internal-Audit---Summer-Analyst--Warsaw--2027_26991713",
+   "reasons": [
+    "sede fuori criteri (Warsaw  Poland)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2537128e66d7",
+   "company": "Citi",
+   "title": "Functions - Risk, Summer Analyst - Warsaw, 2027",
+   "location": "Warsaw  Poland",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Warsaw--Poland/Risk---Summer-Analyst--Warsaw--2027_26995422",
+   "reasons": [
+    "sede fuori criteri (Warsaw  Poland)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "c6163cef8a83",
+   "company": "Citi",
+   "title": "Wealth - Citigold, Summer Analyst, Singapore, 2027",
+   "location": "Singapore  Singapore",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Wealth---Citigold--Summer-Analyst--Singapore--2027_26988476",
+   "reasons": [
+    "sede fuori criteri (Singapore  Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "f02f75cd9f77",
+   "company": "Citi",
+   "title": "Services - Summer Analyst, Ireland - Dublin, 2027",
+   "location": "Dublin  Ireland",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dublin--Ireland/Services---Summer-Analyst--Ireland---Dublin--2027_26996271",
+   "reasons": [
+    "sede fuori criteri (Dublin  Ireland)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "82db9412b0f2",
+   "company": "Citi",
+   "title": "Enterprise Operations & Technology  Summer Analyst (Internship), Philippines",
+   "location": "Taguig  Philippines",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Enterprise-Operations---Technology--Summer-Analyst--Internship---Philippines_25855095-1",
+   "reasons": [
+    "sede fuori criteri (Taguig  Philippines)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ce194f44885f",
+   "company": "Citi",
+   "title": "Functions - Internal Audit, Summer Analyst - London, 2027",
+   "location": "London  United Kingdom",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Functions---Internal-Audit--Summer-Analyst---London--2027_261002816",
+   "reasons": [
+    "sede fuori criteri (London  United Kingdom)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "4a10f71a14e6",
+   "company": "Citi",
+   "title": "Wealth - Citigold, Summer Analyst, Hong Kong, 2027",
+   "location": "Hong Kong  Hong Kong",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Hong-Kong--Hong-Kong/Wealth---Citigold--Summer-Analyst--Hong-Kong--2027_26988474",
+   "reasons": [
+    "sede fuori criteri (Hong Kong  Hong Kong)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "27a14e801e8c",
+   "company": "Citi",
+   "title": "Wealth - Private Bank, Summer Analyst,  Singapore, 2027",
+   "location": "Singapore  Singapore",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Wealth---Private-Bank--Summer-Analyst---Singapore--2027_26988484",
+   "reasons": [
+    "sede fuori criteri (Singapore  Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "4b3f21c6ad86",
+   "company": "Citi",
+   "title": "Technology - Infrastructure, Summer Analyst (Internship), Philippines, 2027",
+   "location": "Taguig  Philippines",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Technology---Infrastructure--Summer-Analyst--Internship---Philippines--2027_261002885",
+   "reasons": [
+    "sede fuori criteri (Taguig  Philippines)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "c9d2f2c54765",
+   "company": "Citi",
+   "title": "Technology- Application Development, Summer Analyst, Singapore 2027",
+   "location": "Singapore  Singapore",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Technology--Application-Development--Summer-Analyst--Singapore-2027--_261005873",
+   "reasons": [
+    "sede fuori criteri (Singapore  Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "9f6a0eab8c99",
+   "company": "Citi",
+   "title": "Technology - Infrastructure, Summer Analyst, Hungary - Budapest, 2027",
+   "location": "Budapest  Hungary",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Budapest--Hungary/Technology---Infrastructure--Summer-Analyst--Hungary---Budapest--2027_261006351",
+   "reasons": [
+    "sede fuori criteri (Budapest  Hungary)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "a7e23097e4e3",
+   "company": "Citi",
+   "title": "Technology - Cybersecurity, Summer Analyst, Hungary - Budapest, 2027",
+   "location": "Budapest  Hungary",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Budapest--Hungary/Technology---Cybersecurity--Summer-Analyst--Hungary---Budapest--2027_261006458",
+   "reasons": [
+    "sede fuori criteri (Budapest  Hungary)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "243296b9f853",
+   "company": "Citi",
+   "title": "Technology - Application Development, Summer Analyst, Bahrain 2027",
+   "location": "Seef  Bahrain",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Seef--Bahrain/Technology---Application-Development--Summer-Analyst--Bahrain-2027_261005063",
+   "reasons": [
+    "sede fuori criteri (Seef  Bahrain)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ce80c33bea2e",
+   "company": "Citi",
+   "title": "Technology - Application Development, Summer Analyst, Warsaw 2027",
+   "location": "Warsaw  Poland",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Warsaw--Poland/Technology---Application-Development--Summer-Analyst--Warsaw-2027_261011726",
+   "reasons": [
+    "sede fuori criteri (Warsaw  Poland)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "fb722335c1dd",
+   "company": "Citi",
+   "title": "Banking, Commercial Banking, Summer Analyst, Stockholm - Sweden 2027",
+   "location": "Stockholm  Sweden",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Stockholm--Sweden/Banking--Commercial-Banking--Summer-Analyst--Stockholm---Sweden-2027_26993619",
+   "reasons": [
+    "sede fuori criteri (Stockholm  Sweden)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "e1b9b4c39c29",
+   "company": "Citi",
+   "title": "Chief Operating Office - Summer Analyst, UK - Belfast, 2027",
+   "location": "Belfast  United Kingdom",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Chief-Operating-Office---Summer-Analyst--UK---Belfast--2027_26997955",
+   "reasons": [
+    "sede fuori criteri (Belfast  United Kingdom)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "dc1f989c18d5",
+   "company": "Citi",
+   "title": "Human Resources - Summer Analyst, United Kingdom - Belfast, 2027",
+   "location": "Belfast  United Kingdom",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Human-Resources---Summer-Analyst--United-Kingdom---Belfast--2027_261006361",
+   "reasons": [
+    "sede fuori criteri (Belfast  United Kingdom)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "21d58cdfc7f2",
+   "company": "Citi",
+   "title": "Functions - Internal Audit, Summer Analyst - Mississauga, ON 2027",
+   "location": "Mississauga Ontario Canada",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Functions---Internal-Audit--Summer-Analyst---Mississauga--ON-2027_26951380",
+   "reasons": [
+    "sede fuori criteri (Mississauga Ontario Canada)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2472426c415b",
+   "company": "Citi",
+   "title": "Functions - Internal Audit, Summer Analyst, Dallas - USA, 2027",
+   "location": "Irving Texas United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Functions---Internal-Audit--Summer-Analyst--Dallas---USA--2027_26951372",
+   "reasons": [
+    "sede fuori criteri (Irving Texas United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ac7afe8ada26",
+   "company": "Citi",
+   "title": "Banking - Commercial Banking, Summer Analyst, Singapore – APAC, 2027",
+   "location": "Singapore  Singapore",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Banking---Commercial-Banking--Summer-Analyst--Singapore---APAC--2027_26985457",
+   "reasons": [
+    "sede fuori criteri (Singapore  Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2d9c959fb3ac",
+   "company": "Citi",
+   "title": "Banking, Commercial Banking, Summer Analyst, Frankfurt - Germany 2027",
+   "location": "TAURUS",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/TAURUS/Banking--Commercial-Banking--Summer-Analyst--Frankfurt---Germany-2027_26993561",
+   "reasons": [
+    "sede fuori criteri (TAURUS)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "b2bf819868ac",
+   "company": "Citi",
+   "title": "Wealth - Private Bank, Summer Analyst, Hong Kong, 2027",
+   "location": "Hong Kong  Hong Kong",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Hong-Kong--Hong-Kong/Wealth---Private-Bank--Summer-Analyst--Hong-Kong--2027_26988478",
+   "reasons": [
+    "sede fuori criteri (Hong Kong  Hong Kong)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "0f6e47d80172",
+   "company": "Citi",
+   "title": "Technology,  Production Support, Summer Analyst, Mississauga, Canada, 2027",
+   "location": "Mississauga Ontario Canada",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Technology---Production-Support--Summer-Analyst--Mississauga--Canada--2027_261003289",
+   "reasons": [
+    "sede fuori criteri (Mississauga Ontario Canada)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "184d74f7e0ab",
+   "company": "Citi",
+   "title": "Banking, Financing, Summer Analyst, London - United Kingdom 2027",
+   "location": "London  United Kingdom",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Financing--Summer-Analyst--London---United-Kingdom-2027_26993182",
+   "reasons": [
+    "sede fuori criteri (London  United Kingdom)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "83cee2876acc",
+   "company": "Citi",
+   "title": "Technology- Cyber Security, Summer Analyst (Internship), Philippines 2027",
+   "location": "Taguig  Philippines",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Technology--Cyber-Security--Summer-Analyst--Internship---Philippines-2027_261002901",
+   "reasons": [
+    "sede fuori criteri (Taguig  Philippines)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "26d743b1456f",
+   "company": "Citi",
+   "title": "Banking, Corporate Banking, Summer Analyst, Dublin - Ireland, 2027",
+   "location": "Dublin  Ireland",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dublin--Ireland/Banking--Corporate-Banking--Summer-Analyst--Dublin---Ireland--2027_26994909",
+   "reasons": [
+    "sede fuori criteri (Dublin  Ireland)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ba151e1e554d",
+   "company": "Citi",
+   "title": "Technology, Application Development, Summer Analyst, Mississauga, Canada, 2027",
+   "location": "Mississauga Ontario Canada",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Technology--Application-Development--Summer-Analyst--Mississauga--Canada--2027_261003301",
+   "reasons": [
+    "sede fuori criteri (Mississauga Ontario Canada)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2cfcbd136b25",
+   "company": "Citi",
+   "title": "Technology, Application Development, Summer Analyst, Irving - USA, 2027",
+   "location": "Irving Texas United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Technology--Application-Development--Summer-Analyst--Irving---USA--2027_261003288",
+   "reasons": [
+    "sede fuori criteri (Irving Texas United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "d6efbc075bcf",
+   "company": "Citi",
+   "title": "Technology, Application Development, Summer Analyst, Tampa - USA, 2027",
+   "location": "Tampa Florida United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Technology--Application-Development--Summer-Analyst--Tampa---USA--2027_261004395",
+   "reasons": [
+    "sede fuori criteri (Tampa Florida United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "fc586ea55eae",
+   "company": "Citi",
+   "title": "Technology, Production Support, Summer Analyst, Tampa - USA, 2027",
+   "location": "Tampa Florida United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Technology--Production-Support--Summer-Analyst--Tampa---USA--2027_261003298",
+   "reasons": [
+    "sede fuori criteri (Tampa Florida United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "db07ec54cc90",
+   "company": "Citi",
+   "title": "Technology, Cyber Security, Summer Analyst, Irving - USA, 2027",
+   "location": "Irving Texas United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Technology--Cyber-Security--Summer-Analyst--Irving---USA--2027_26999482",
+   "reasons": [
+    "sede fuori criteri (Irving Texas United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "e86abbd52ec1",
+   "company": "Citi",
+   "title": "Technology, Application Development, Summer Analyst, Jacksonville - USA, 2027",
+   "location": "Jacksonville Florida United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jacksonville-Florida-United-States/Technology--Application-Development--Summer-Analyst--Jacksonville---USA--2027_261004418",
+   "reasons": [
+    "sede fuori criteri (Jacksonville Florida United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "7b7e4c9f4ba8",
+   "company": "Citi",
+   "title": "Banking - Investment Banking, Summer Analyst, Chicago - US, 2028",
+   "location": "Chicago Illinois United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Chicago-Illinois-United-States/Banking---Investment-Banking--Summer-Analyst--Chicago---US--2028_261012451",
+   "reasons": [
+    "sede fuori criteri (Chicago Illinois United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "95e471066a9e",
+   "company": "Citi",
+   "title": "Banking - Investment Banking, Summer Analyst, Toronto - CAN, 2028",
+   "location": "Toronto - Canada",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Toronto---Canada/Banking---Investment-Banking--Summer-Analyst--Toronto---CAN--2028_261012374",
+   "reasons": [
+    "sede fuori criteri (Toronto - Canada)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "af3fa209c7f5",
+   "company": "Citi",
+   "title": "Banking - Investment Banking, Summer Analyst, Houston - US, 2028",
+   "location": "Houston Texas United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Houston-Texas-United-States/Banking---Investment-Banking--Summer-Analyst--Houston---US--2028_261012454",
+   "reasons": [
+    "sede fuori criteri (Houston Texas United States)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "0daccf11954e",
+   "company": "Citi",
+   "title": "Banking - Commercial Banking, Summer Analyst, Hong Kong – APAC, 2027",
+   "location": "Kowloon  Hong Kong",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Kowloon--Hong-Kong/Banking---Commercial-Banking--Summer-Analyst--Hong-Kong---APAC--2027_26985455",
+   "reasons": [
+    "sede fuori criteri (Kowloon  Hong Kong)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "a0f496b91a4f",
+   "company": "Citi",
+   "title": "Banking, Commercial Banking, Summer Analyst, Amsterdam - The Netherlands 2027",
+   "location": "Amsterdam  Netherlands",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Amsterdam--Netherlands/Banking--Commercial-Banking--Summer-Analyst--Amsterdam---The-Netherlands-2027_26993571",
+   "reasons": [
+    "sede fuori criteri (Amsterdam  Netherlands)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "1274cf503758",
+   "company": "Citi",
+   "title": "U.S. Consumer Cards Summer Analyst, New York - USA 2027",
+   "location": "New York New York United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/US-Consumer-Cards-Summer-Analyst--New-York---USA-2027_261006875",
+   "reasons": [
+    "sede fuori criteri (New York New York United States)"
+   ],
+   "origin": "auto"
   },
   {
    "id": "27f3eab3fc77",
@@ -570,6 +1143,121 @@
    "origin": "auto"
   },
   {
+   "id": "b58fd3624817",
+   "company": "Deutsche Bank",
+   "title": "Swiss Graduate Programme 2027_Private Bank (BLIS)",
+   "location": "Zürich Prime Tower",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Zrich-Prime-Tower/Swiss-Graduate-Programme-2027-Private-Bank--BLIS-_R0450493",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "76265bc261d6",
+   "company": "Deutsche Bank",
+   "title": "Switzerland IBCM Graduate 2027 (f/m/x)",
+   "location": "Zürich Uraniastrasse 9",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Zrich-Uraniastrasse-9/Switzerland-IBCM-Graduate-2027--f-m-x-_R0449975",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "c4583fdda050",
+   "company": "Deutsche Bank",
+   "title": "2027 Graduate Programme - DCM & Syndicate Analyst (f/m/x)",
+   "location": "Zürich Uraniastrasse 9",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Zrich-Uraniastrasse-9/XMLNAME-2027-Graduate-Programme---DCM---Syndicate-Analyst--f-m-x-_R0453097",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "9124c9738269",
+   "company": "Deutsche Bank",
+   "title": "Internship Trade Finance & International Lending Sales - Corporate Bank - Milan (f/m/x)",
+   "location": "Milano Bicocca Calendario 3",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Bicocca-Calendario-3/Internship-Trade-Finance---International-Lending-Sales---Corporate-Bank---Milan--f-m-x-_R0459373",
+   "reasons": [
+    "durata oltre i 3 mesi: 6 mesi",
+    "partenza non estiva"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "3f6c92b5fdd3",
+   "company": "Deutsche Bank",
+   "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
+   "location": "Milano Via Turati 25-27",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455356",
+   "reasons": [
+    "durata oltre i 3 mesi: 6/6 mesi"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "7d7044323dec",
+   "company": "Deutsche Bank",
+   "title": "2027 Summer Internship - Client Coverage (Xtrackers + Private Wealth Sales) - Hong Kong SAR",
+   "location": "Hong Kong, Intl Commerce Ctr",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Hong-Kong-Intl-Commerce-Ctr/XMLNAME-2027-Summer-Internship---Client-Coverage--Xtrackers---Private-Wealth-Sales----Hong-Kong-SAR_R0445556-1",
+   "reasons": [
+    "sede fuori criteri (Hong Kong, Intl Commerce Ctr)",
+    "durata oltre i 3 mesi: 12 mesi"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "300ed970fc6b",
+   "company": "Deutsche Bank",
+   "title": "Accounting Control Senior Analyst, AS",
+   "location": "(do not use) Mumbai Nirlon Know. Pk B7",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/do-not-use-Mumbai-Nirlon-Know-Pk-B7/Senior-Requirements-Engineer-for-Web-Based-Commission-Reporting--AS_R0448189",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri ((do not use) Mumbai Nirlon Know. Pk B7)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "136cfac12ffd",
+   "company": "Deutsche Bank",
+   "title": "Junior Relationship Manager",
+   "location": "New York, 1 Columbus Circle",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/New-York-1-Columbus-Circle/Junior-Relationship-Manager_R0449306",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (New York, 1 Columbus Circle)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "e34991c11681",
+   "company": "Deutsche Bank",
+   "title": "Director, Relationship Manager Geneva (CE)",
+   "location": "Geneva Place des Bergues 3",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Geneva-Place-des-Bergues-3/Director--Relationship-Manager-Geneva--CE-_R0426863-1",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "8b42f1ae5118",
+   "company": "Deutsche Bank",
+   "title": "Corporate Banking Coverage (CBC), Industrials, Infrastructure & Energy",
+   "location": "New York, 1 Columbus Circle",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/New-York-1-Columbus-Circle/Corporate-Banking-Coverage--CBC---Industrials--Infrastructure---Energy_R0450662",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (New York, 1 Columbus Circle)"
+   ],
+   "origin": "auto"
+  },
+  {
    "id": "55dbd0fbe33e",
    "company": "Intesa Sanpaolo",
    "title": "Affari Legali Contenzioso e Contrattualistica - Stage Extracurriculare",
@@ -691,6 +1379,467 @@
    "url": "https://jobs.intesasanpaolo.com/job/Milano-Industry-Business-Analyst-Stage-extracurriculare/1457577333/",
    "reasons": [
     "durata presunta (tipica della fonte): 6 mesi"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "22b262f97380",
+   "company": "Julius Baer",
+   "title": "Intern – DCFO P&BS 100% - [Fixed-Term Contract of 5-6 months / Julius Baer’s Intern Programme] (f/m/d)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Intern---DCFO-P-BS-100-----Fixed-Term-Contract-of-5-6-months---Julius-Baer-s-Intern-Programme---f-m-d-_r-20015-1",
+   "reasons": [
+    "durata oltre i 3 mesi: 5/6/5/6 mesi"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ac946031d702",
+   "company": "Julius Baer",
+   "title": "Strategic Pricing - Product Management Intern 100% (f/m/d) - [Fixed-Term Contract of 6-12 months]",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Strategic-Pricing---Product-Management-Intern-100---f-m-d-----Fixed-Term-Contract-of-6-12-months-_r-20118",
+   "reasons": [
+    "durata oltre i 3 mesi: 6/12 mesi",
+    "partenza non estiva"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "1b483746d10b",
+   "company": "Julius Baer",
+   "title": "Strategic Recruiter (Relationship Manager) & Talent Acquisition Specialist",
+   "location": "London",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/London/Strategic-Recruiter--Relationship-Manager----Talent-Acquisition-Specialist_r-20349-1",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (London)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "cf4cd8128a72",
+   "company": "Julius Baer",
+   "title": "Non-Financial Risk Expert",
+   "location": "Singapore",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Non-Financial-Risk-Expert_r-19549",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "9ed6ae9f976d",
+   "company": "Julius Baer",
+   "title": "Client Master Data, Investigation & E-Channel Administration Generalist 100% (fixed-term maternity coverage from 11 January until 29 October 2027) (f/m/d)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Client-Master-Data--Investigation---E-Channel-Administration-Generalist-100---f-m-d-_r-20293",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "d185ab68d4f1",
+   "company": "Julius Baer",
+   "title": "(Junior) Credit Recovery Manager 100% (f/m/d)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Credit-Recovery-Manager-100---f-m-d-_r-19224-2",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "aab179f73ced",
+   "company": "Julius Baer",
+   "title": "Application Integration Engineer 100% (f/m/d)",
+   "location": "Madrid",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Madrid/Application-Integration-Engineer---Internal--f-m-d-_r-19134-1",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Madrid)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "6193fb854fc3",
+   "company": "Julius Baer",
+   "title": "Global Mobility Specialist (w,m,d) - 100% - 12 months",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Global-Mobility-Specialist_r-19664",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2c889c8af564",
+   "company": "Julius Baer",
+   "title": "Credit Officer - Mortgages 100% (f/m/d)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Credit-Officer---Mortgages-100---f-m-d-_r-20288",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "394dcde46e1a",
+   "company": "Julius Baer",
+   "title": "Legal Counsel Financial Products & Institutionals 80-100%",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Legal-Counsel-Financial-Products---Institutionals-80-100-_r-20467-1",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "a8810886e045",
+   "company": "Julius Baer",
+   "title": "Stagiaire Compliance / Risk Management (m/f/d)",
+   "location": "Monaco",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Monaco/Stagiaire-Compliance---Risk-Management--m-f-d-_r-20240-1",
+   "reasons": [
+    "sede fuori criteri (Monaco)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "4a7e3d0aa7c8",
+   "company": "Julius Baer",
+   "title": "Deferred Compensation Specialist (f,m,d) - 100%",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Deferred-Compensation-Specialist--f-m-d----100-_r-19188",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "bbbe88665f0b",
+   "company": "Julius Baer",
+   "title": "University Graduate - Business Management, Guernsey 100% (f/m/d)",
+   "location": "St Peter Port",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/St-Peter-Port/University-Graduate---Business-Management--Guernsey-100---f-m-d-_r-19755-1",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (St Peter Port)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "83cac1c889e9",
+   "company": "Julius Baer",
+   "title": "University Graduate – Credit Risk Management 100% (f/m/d)",
+   "location": "St Peter Port",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/St-Peter-Port/University-Graduate---Credit-Risk-Management-100---f-m-d-_r-19734-2",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (St Peter Port)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "02839fc86f9d",
+   "company": "Julius Baer",
+   "title": "Application Integration Engineer 100% (f/m/d)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Application-Integration-Engineer-100-_r-18646-2",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "706a268cd0dc",
+   "company": "Julius Baer",
+   "title": "Mail Services Zurich Order & Parcel 100% (f/m/d)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Mail-Services-Zurich-Order---Parcel-100---f-m-d-_r-20375",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "c16b9ad43ee5",
+   "company": "Julius Baer",
+   "title": "Associate Relationship Manager for Intermediaries Market SGP",
+   "location": "Singapore",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Associate-Relationship-Manager-for-Intermediaries-Market-SGP_r-16820",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "cc3f967f64bc",
+   "company": "Julius Baer",
+   "title": "Operations Specialist - Post Trade Processing & Settlement 100% (f/m/d) - (Contract through our external payroll partner with immediate start until 31.12.2027 with possible extension)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Operations-Specialist---Post-Trade-Processing---Settlement-100---f-m-d-----Contract-through-our-external-payroll-partner-with-immediate-start-until-31122027-with-possible-extension-_r-20552-2",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "5de26a17c3e1",
+   "company": "Julius Baer",
+   "title": "Platform Engineer 100% (f/m/d)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Platform-Engineer_r-20212-1",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "6432c9ee0867",
+   "company": "Julius Baer",
+   "title": "Regulatory Trade Reporting Specialist – Global Products & Solutions (GPS) 80% - 100% (f/m/d)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Regulatory-Trade-Reporting-Specialist---Global-Products---Solutions--GPS--80----100---f-m-d-_r-19796-1",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "b12dd2dd9ff5",
+   "company": "Julius Baer",
+   "title": "Senior Executive Assistant 80% - 100%, Geneva, (f/m/d)",
+   "location": "Geneva",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Geneva/Senior-Executive-Assistant-100---Zrich---f-m-d-_r-18875-2",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "eaec50783116",
+   "company": "Julius Baer",
+   "title": "IT Service Owner - 100% (f/m/d)",
+   "location": "Madrid",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Madrid/IT-Service-Owner---100---f-m-d-_r-20233-2",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Madrid)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "53b6755280ec",
+   "company": "Julius Baer",
+   "title": "IT Service Owner 100% (f/m/d)",
+   "location": "Madrid",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Madrid/IT-Service-Owner-100---f-m-d-_r-20361-2",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Madrid)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ff2e265a204c",
+   "company": "Julius Baer",
+   "title": "Oracle Database Engineer 100% (f/m/d)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Oracle-Database-Engineer-100---f-m-d-_r-20378-1",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "162875c1bffd",
+   "company": "Julius Baer",
+   "title": "Compliance Officer – Employee related Conflicts 100% (f/m/d)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Junior-Compliance-Officer---Employee-related-Conflicts-100---f-m-d-_r-20060-2",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ac2154593a1c",
+   "company": "Julius Baer",
+   "title": "SDN Private Cloud Engineer (SME) 100% (f/m/d)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/SDN-Private-Cloud-Engineer--SME--100---f-m-d-_r-20086-1",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "80e771e93d37",
+   "company": "Julius Baer",
+   "title": "SDN Private Cloud Engineer 80% (f/m/d)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/SDN-Private-Cloud-Engineer-80---f-m-d-_r-20425",
+   "reasons": [
+    "non è uno stage"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "766234b7d9ce",
+   "company": "Julius Baer",
+   "title": "Cash Management Specialist",
+   "location": "Singapore",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Cash-Management-Specialist_r-20341-1",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "7f1aa6530b73",
+   "company": "Julius Baer",
+   "title": "Solution Developer 100% (f/m/d)",
+   "location": "Madrid",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Madrid/Solution-Developer-100---f-m-d-_r-20039-1",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Madrid)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ce27d9304d1a",
+   "company": "Julius Baer",
+   "title": "Process Excellence Specialist",
+   "location": "Singapore",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Process-Excellence-Specialist_r-18514-1",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "2e66b579387d",
+   "company": "Julius Baer",
+   "title": "Process Excellence Specialist",
+   "location": "Singapore",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Process-Excellence-Specialist_r-18515-1",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "c2970e26b26b",
+   "company": "Julius Baer",
+   "title": "KYC Uplift Specialist 100% - (Contract through our external payroll partner with immediate start for 12 months with possible extension)",
+   "location": "Singapore",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/KYC-Uplift-Specialist-100-----Contract-through-our-external-payroll-partner-with-immediate-start-for-12-months-with-possible-extension-_r-19973",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "e6f7304b8ee2",
+   "company": "Julius Baer",
+   "title": "KYC Advisor",
+   "location": "Singapore",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/KYC-Advisor_r-20323-2",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "01a68cda755c",
+   "company": "Julius Baer",
+   "title": "KYC Advisor",
+   "location": "Hong Kong",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Hong-Kong/KYC-Advisor_r-20314-2",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Hong Kong)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "4043d3af37d8",
+   "company": "Julius Baer",
+   "title": "Portfolio Manager",
+   "location": "Singapore",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Portfolio-Manager_r-19797-1",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "ea2966471d6d",
+   "company": "Julius Baer",
+   "title": "Senior KYC Advisor",
+   "location": "Singapore",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Senior-KYC-Advisor_r-20326-2",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "c4110d0ecccb",
+   "company": "Julius Baer",
+   "title": "Corporate Actions Specialist",
+   "location": "Singapore",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Corporate-Actions-Specialist_r-20042-1",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "91da7a2cbefa",
+   "company": "Julius Baer",
+   "title": "Securities Transfer Specialist",
+   "location": "Singapore",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Securities-Transfer-Specialist_r-20053-1",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Singapore)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "b84a01a9059a",
+   "company": "Julius Baer",
+   "title": "AML Transaction Monitoring - 100% (f/m/d)",
+   "location": "Madrid",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Madrid/AML-Transaction-Monitoring---100---f-m-d-_r-20226-1",
+   "reasons": [
+    "non è uno stage",
+    "sede fuori criteri (Madrid)"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "9a085b4045a5",
+   "company": "Julius Baer",
+   "title": "Investment Advisor – Focus on Russian Clients, Zürich based, 100% (f/m/d)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Investment-Advisor---Focus-on-Russian-Clients--Zrich-based--100---f-m-d-_r-20347-1",
+   "reasons": [
+    "non è uno stage"
    ],
    "origin": "auto"
   },
@@ -2102,7 +3251,7 @@
    "opens_hint": null,
    "count": 10,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "ok"
   },
   {
@@ -2117,7 +3266,7 @@
    "opens_hint": null,
    "count": 8,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "ok"
   },
   {
@@ -2132,7 +3281,7 @@
    "opens_hint": null,
    "count": 15,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "ok"
   },
   {
@@ -2147,7 +3296,7 @@
    "opens_hint": null,
    "count": 11,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "ok"
   },
   {
@@ -2162,7 +3311,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "ok"
   },
   {
@@ -2177,7 +3326,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "ok"
   },
   {
@@ -2190,10 +3339,10 @@
    "verified": false,
    "note": "Collegamento Workday sperimentale. Il 5 dicembre rispondeva 429 (troppe richieste): ora lo scraper riprova con attese crescenti.",
    "opens_hint": "Stage estivi di circa 10 settimane con partenza a luglio; candidature fino a fine marzo (dalla pagina ufficiale).",
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "checked_at": "2026-12-05T14:46:47Z",
-   "run": "errore"
+   "count": 40,
+   "error": "",
+   "checked_at": "2026-12-05T15:17:58Z",
+   "run": "ok"
   },
   {
    "id": "lgt",
@@ -2207,7 +3356,7 @@
    "opens_hint": null,
    "count": 23,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "ok"
   },
   {
@@ -2221,9 +3370,9 @@
    "note": "Programmi 2027 inseriti come lead manuali. Portale senza API pubblica. Collegamento Workday sperimentale aggiunto il 5 dicembre 2026: se in Fonti compare un errore, la fonte va controllata a mano.",
    "opens_hint": null,
    "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "checked_at": "2026-12-05T14:46:47Z",
-   "run": "errore"
+   "error": "",
+   "checked_at": "2026-12-05T15:17:58Z",
+   "run": "ok"
   },
   {
    "id": "goldman-sachs",
@@ -2237,7 +3386,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2252,7 +3401,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2267,7 +3416,7 @@
    "opens_hint": "Candidature per le partenze di luglio e settembre: tra gennaio e marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2282,7 +3431,7 @@
    "opens_hint": "Recruiting a marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2297,7 +3446,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2312,7 +3461,7 @@
    "opens_hint": "Candidature dal 5 al 15 novembre 2026 (per la partenza di marzo).",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2327,7 +3476,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2342,7 +3491,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2357,7 +3506,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2372,7 +3521,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2387,7 +3536,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2402,7 +3551,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2417,7 +3566,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2432,7 +3581,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2447,7 +3596,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2460,10 +3609,10 @@
    "verified": false,
    "note": "Candidature su careers.db.com/students-graduates/search-programmes (dinamico). Collegamento Workday sperimentale aggiunto il 5 dicembre 2026: se in Fonti compare un errore, la fonte va controllata a mano.",
    "opens_hint": null,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "checked_at": "2026-12-05T14:46:47Z",
-   "run": "errore"
+   "count": 14,
+   "error": "",
+   "checked_at": "2026-12-05T15:17:58Z",
+   "run": "ok"
   },
   {
    "id": "morgan-stanley",
@@ -2477,7 +3626,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2490,10 +3639,10 @@
    "verified": false,
    "note": "Esistono annunci Summer Analyst 2027 a Zurigo e Ginevra (anche 10 settimane a Ginevra), ma le pagine non erano apribili dallo scraper: controllare a mano. Collegamento Workday sperimentale aggiunto il 5 dicembre 2026: se in Fonti compare un errore, la fonte va controllata a mano.",
    "opens_hint": null,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "checked_at": "2026-12-05T14:46:47Z",
-   "run": "errore"
+   "count": 42,
+   "error": "",
+   "checked_at": "2026-12-05T15:17:58Z",
+   "run": "ok"
   },
   {
    "id": "azimut",
@@ -2507,7 +3656,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2522,7 +3671,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2537,7 +3686,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2552,7 +3701,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2567,7 +3716,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2582,7 +3731,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2597,7 +3746,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2612,7 +3761,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2627,7 +3776,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2642,7 +3791,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2657,7 +3806,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2672,7 +3821,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2687,7 +3836,7 @@
    "opens_hint": null,
    "count": 36,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "ok"
   },
   {
@@ -2702,7 +3851,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2717,7 +3866,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2732,7 +3881,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2747,7 +3896,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2762,7 +3911,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2777,7 +3926,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2792,7 +3941,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2807,7 +3956,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2822,7 +3971,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   },
   {
@@ -2837,14 +3986,17 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T14:46:47Z",
+   "checked_at": "2026-12-05T15:17:58Z",
    "run": "manuale"
   }
  ],
  "new_ids": [],
  "seen_ids": [
+  "0040240531ee",
   "00c2b605c218",
   "01039fae1d5c",
+  "01a68cda755c",
+  "02839fc86f9d",
   "02b1cb4b8996",
   "0465b0099256",
   "0d9379190fc6",
@@ -2855,19 +4007,24 @@
   "0fa09df9a969",
   "10e40b92a732",
   "1274cf503758",
+  "136cfac12ffd",
   "1537e4a7fbc2",
+  "162875c1bffd",
   "169530ef5867",
   "1814542c41a2",
   "184d74f7e0ab",
+  "1b483746d10b",
   "1f5171a05650",
   "1fead6665d91",
   "21d58cdfc7f2",
   "21ff830d6a70",
+  "22b262f97380",
   "243296b9f853",
   "2472426c415b",
   "2537128e66d7",
   "264109791485",
   "26542fab85cb",
+  "269b9a0f05e8",
   "26d743b1456f",
   "2701f64d4723",
   "274bfa648180",
@@ -2875,27 +4032,35 @@
   "27f3eab3fc77",
   "291ce4a720e1",
   "297ef88f5f9f",
+  "2c889c8af564",
   "2ca2759f0920",
   "2cfcbd136b25",
   "2d9c959fb3ac",
   "2e2c32153029",
+  "2e66b579387d",
   "2efb140f6ad5",
   "2f4d2cd05052",
+  "300ed970fc6b",
   "315412a42cb6",
   "31c21416f3cc",
+  "3231f3853c50",
   "32b006403dbb",
   "32b49684c053",
   "3305d963892f",
   "358e7a94887f",
+  "394dcde46e1a",
   "3acc7dc4bde6",
   "3cf28d84298c",
   "3dde5091d7dc",
   "3f58ced71e05",
+  "3f6c92b5fdd3",
   "4016ec3851d5",
+  "4043d3af37d8",
   "42f8f1c3dc09",
   "461d357503c2",
   "478010dbd9f9",
   "4a10f71a14e6",
+  "4a7e3d0aa7c8",
   "4b3f21c6ad86",
   "4c9fecffb972",
   "4f348915f19d",
@@ -2903,14 +4068,18 @@
   "51fd5c7b1db6",
   "527a14c537e1",
   "53a6f533c4ea",
+  "53b6755280ec",
   "53e48e0d6f79",
   "55dbd0fbe33e",
   "57620b3724e6",
   "5ba0ad61c6c4",
+  "5de26a17c3e1",
   "5efb23f0cbde",
   "5f6fe94c304e",
   "615e6306ca29",
+  "6193fb854fc3",
   "625c79b81fa4",
+  "6432c9ee0867",
   "663651f388b0",
   "663dca63086f",
   "6669e843e727",
@@ -2918,32 +4087,49 @@
   "6adcdf22a993",
   "6b111d179f2e",
   "6e998206d3c4",
+  "706a268cd0dc",
   "73d0821a42cd",
+  "76265bc261d6",
+  "766234b7d9ce",
   "7b7e4c9f4ba8",
+  "7d7044323dec",
   "7f18f2903e9c",
+  "7f1aa6530b73",
+  "80e771e93d37",
   "82db9412b0f2",
+  "83cac1c889e9",
   "83cee2876acc",
   "83d9be213195",
   "885640c5e56f",
   "89f227819f48",
+  "8b42f1ae5118",
+  "9124c9738269",
+  "91da7a2cbefa",
   "922007acd910",
   "95e471066a9e",
   "9746c881998c",
   "98a04ce84205",
   "98e0742d72f7",
   "9936a6907cd1",
+  "9a085b4045a5",
   "9ed1add51954",
+  "9ed6ae9f976d",
   "9f6a0eab8c99",
   "9f735815d14d",
   "a0f496b91a4f",
   "a3e04d5a29d3",
   "a7e23097e4e3",
+  "a8810886e045",
   "a8b64ad01f10",
   "a97b8ebd228c",
+  "aab179f73ced",
+  "ac2154593a1c",
   "ac7afe8ada26",
+  "ac946031d702",
   "af3fa209c7f5",
   "b0b5a0508fa1",
   "b0f0837fb328",
+  "b12dd2dd9ff5",
   "b1a55e329e61",
   "b2bf819868ac",
   "b2f0ef465cd9",
@@ -2951,18 +4137,25 @@
   "b40983531873",
   "b40f07bcd54b",
   "b571ff4460db",
+  "b58fd3624817",
   "b6a8126eabb7",
+  "b84a01a9059a",
   "b9d15186ca84",
   "ba151e1e554d",
   "baac2387b955",
   "babbc74495a0",
   "bb72657dd92b",
+  "bbbe88665f0b",
   "bd3f67897a06",
   "be634238818e",
   "be9bfb27b980",
   "bf6c22e52053",
+  "c16b9ad43ee5",
+  "c2970e26b26b",
   "c373c8598492",
   "c3ea600804d0",
+  "c4110d0ecccb",
+  "c4583fdda050",
   "c6163cef8a83",
   "c6acdb94d7b8",
   "c7ecc7101bc5",
@@ -2970,10 +4163,14 @@
   "c9d2f2c54765",
   "ca053810e6c4",
   "ca8dbfb4974f",
+  "cc3f967f64bc",
   "ce194f44885f",
+  "ce27d9304d1a",
   "ce37978cc083",
   "ce80c33bea2e",
+  "cf4cd8128a72",
   "cff7cd940dcd",
+  "d185ab68d4f1",
   "d29043107803",
   "d2e745dce4f9",
   "d6efbc075bcf",
@@ -2988,10 +4185,14 @@
   "e0b3aab4af26",
   "e0b580e87ef7",
   "e1b9b4c39c29",
+  "e34991c11681",
   "e3d984c03cc8",
+  "e6f7304b8ee2",
   "e86abbd52ec1",
   "e99f3b63c0a2",
+  "ea2966471d6d",
   "ead80ffbaeb9",
+  "eaec50783116",
   "eb59b7a17f8f",
   "ef8dbf8592be",
   "f02f75cd9f77",
@@ -3000,11 +4201,13 @@
   "f5e2d537b45d",
   "f742759c1d73",
   "f7e68241c70a",
+  "f972b443b9cb",
   "fa87eaaa9375",
   "fb63de897ff0",
   "fb722335c1dd",
   "fc586ea55eae",
   "fcfdcfac1cea",
-  "fd007d288e40"
+  "fd007d288e40",
+  "ff2e265a204c"
  ]
 }
