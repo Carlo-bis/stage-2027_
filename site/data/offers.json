@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T15:42:23Z",
+ "generated_at": "2026-12-06T10:08:27Z",
  "offers": [
   {
    "id": "dbe6ed1007ca",
@@ -32,7 +32,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "21ff830d6a70",
@@ -64,7 +64,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "4016ec3851d5",
@@ -96,7 +96,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "b571ff4460db",
@@ -128,7 +128,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "c9150de33291",
@@ -160,7 +160,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "3cf28d84298c",
@@ -171,28 +171,28 @@
    "title": "Banking, Commercial Banking, Summer Analyst, Milan - Italy 2027",
    "location": "Milan Milano Italy",
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Milan-Milano-Italy/Banking--Commercial-Banking--Summer-Analyst--Milan---Italy-2027_26993595",
-   "published": "2026-10-14",
+   "published": null,
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
    "period_text": "",
    "process_text": "",
    "requirements": "",
-   "summary": "You’re the brains behind our work. Citi’s Commercial Bank (“CCB”) is looking for Summer Analysts to join our team. Our Commercial Banking division works with businesses with annual sales ranging from $10 million to more than $3 billion. Our Commercial Banking Team works to find…",
-   "description": "You’re the brains behind our work.\nCiti’s Commercial Bank (“CCB”) is looking for Summer Analysts to join our team. Our Commercial Banking division works with businesses with annual sales ranging from $10 million to more than $3 billion. Our Commercial Banking Team works to find ways for our clients to maximize their growth while taking full advantage of Citi’s banking products. That means knowing all about our deposit and lending, as well as our cash management, trade, FX (foreign exchange) and capital markets solutions. The Summer Analyst Program strives to bring in the best and brightest talent and support them as they develop into the next generation of commercial banking leaders globally.\nYour time here will look something like this...\nThe 10-week Summer Analyst Program starts in June 2027 and begins with in-depth training. People learn differently, so we combine formal training with a complete hands-on experience to help you quickly ramp up and adapt to your role and the culture at Citi. There will be ongoing sales, credit, product, technology, and professional skills training throughout the program along with a robust junior and senior mentorship structure to help you develop professionally.\nBy the conclusion of the Program, you can expect to have thorough experience with and a strong understanding of:\nThe CCB target market, value proposition, and client coverage model\nHow bankers interact with clients and identify their needs\nThe various credit product types and how these solutions best fit client needs\nThe commercial loan underwriting process, including loan structuring and documentation\nThe end-to-end credit process including new origination of credit and the monitoring of a credit portfolio\nEngaging with clients, prospects, and centres of influence\nCiti credit",
+   "summary": "26993595",
+   "description": "26993595",
    "confidence": "",
-   "checked_on": "2026-12-05",
+   "checked_on": "2026-12-06",
    "location_class": "milano",
-   "duration_months": [
-    2.3
-   ],
-   "duration_ok": true,
+   "duration_months": [],
+   "duration_ok": null,
    "summer_ok": true,
    "relevance": "alta",
-   "verdict": "match",
-   "reasons": [],
+   "verdict": "check",
+   "reasons": [
+    "durata non indicata o ambigua"
+   ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "9124c9738269",
@@ -213,7 +213,7 @@
    "summary": "R0459373",
    "description": "R0459373",
    "confidence": "",
-   "checked_on": "2026-12-05",
+   "checked_on": "2026-12-06",
    "location_class": "milano",
    "duration_months": [],
    "duration_ok": null,
@@ -225,7 +225,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "0040240531ee",
@@ -246,7 +246,7 @@
    "summary": "R0450450",
    "description": "R0450450",
    "confidence": "",
-   "checked_on": "2026-12-05",
+   "checked_on": "2026-12-06",
    "location_class": "milano",
    "duration_months": [],
    "duration_ok": null,
@@ -258,7 +258,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "269b9a0f05e8",
@@ -279,7 +279,7 @@
    "summary": "R0435115",
    "description": "R0435115",
    "confidence": "",
-   "checked_on": "2026-12-05",
+   "checked_on": "2026-12-06",
    "location_class": "milano",
    "duration_months": [],
    "duration_ok": null,
@@ -291,7 +291,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "f972b443b9cb",
@@ -312,7 +312,7 @@
    "summary": "R0455361",
    "description": "R0455361",
    "confidence": "",
-   "checked_on": "2026-12-05",
+   "checked_on": "2026-12-06",
    "location_class": "milano",
    "duration_months": [],
    "duration_ok": null,
@@ -324,7 +324,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "3f6c92b5fdd3",
@@ -345,7 +345,7 @@
    "summary": "R0455356",
    "description": "R0455356",
    "confidence": "",
-   "checked_on": "2026-12-05",
+   "checked_on": "2026-12-06",
    "location_class": "milano",
    "duration_months": [],
    "duration_ok": null,
@@ -357,7 +357,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "9f735815d14d",
@@ -390,7 +390,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "81705d56b601",
@@ -411,7 +411,7 @@
    "summary": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits,…",
    "description": "About us\n\nTraditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance.\n\nThat means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close.\n\nWe follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world.\n\nIf you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And together, you'll build something worth being proud of.\n\n\n\nWhat you'll be doing\n\nAs our People Experience & Development Intern, you'll play a hands-on role in building an engaging, continuous-learning work environment and nurturing our company culture in a fast-paced European scale-up. Here's what that looks like in practice:\n\n - Coordinate Learning & Development programs - Organize training sessions, prepare learning materials, schedule workshops, and manage logistics for technical, soft-skill, and leadership development initiatives.\n\n - Assist the performance management process - Provide end-to-end support for performance review rollouts in Lattice (from platform architecture and cycle rollout to data analytics), guide employees on daily tool use, and explore emerging AI tools to foster continuous feedback.\n\n - Cross-functional collaboration - Partner closely with People Operations, Talent Acquisition, and Internal Communication on ad-hoc culture and employer-branding projects.\n\n\n\nWho we're looking for\n\nThis role needs someone genuinely curious about workplace culture and mode",
    "confidence": "",
-   "checked_on": "2026-12-05",
+   "checked_on": "2026-12-06",
    "location_class": "milano",
    "duration_months": [],
    "duration_ok": null,
@@ -423,7 +423,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "978803422bfb",
@@ -444,7 +444,7 @@
    "summary": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits,…",
    "description": "About us\n\nTraditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance.\n\nThat means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close.\n\nWe follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world.\n\nIf you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And together, you'll build something worth being proud of.\n\n\n\nWhat you'll be doing\n\nAs our Revenue Operations Intern, you'll step directly into the operational engine room of Satispay’s commercial organisation. Sitting at the crossroads of Sales, Operations, Marketing, Data, and CRM, you'll work side-by-side with our Revenue Operations Managers in a hands-on, fast-paced role combining commercial analytics, structured problem-solving, and tech rollout execution.\n\nYour scope will split between Core Revenue Operations & Commercial Analytics (~70%) and New LMS Go-Live & Sales Enablement (~30%). Here's what that looks like in practice:\n\n - Funnel & lead operations: Monitor lead routing, operational queues, and pipeline health to spot bottlenecks and keep our commercial teams moving fast.\n\n - Data analysis & CRM hygiene: Run structured analyses on commercial KPIs, conversion rates, and sales performance using CRM data, keeping our data foundations clean and reliable.\n\n - Process building & documentation: Partner with RevOps and CRM Managers to design, build, and document end-to-end comme",
    "confidence": "",
-   "checked_on": "2026-12-05",
+   "checked_on": "2026-12-06",
    "location_class": "milano",
    "duration_months": [],
    "duration_ok": null,
@@ -456,7 +456,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "fb63de897ff0",
@@ -477,7 +477,7 @@
    "summary": "You're the brain behind our work. You're ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it's honing your skills or building your network, we know that success can't come without growth. Our programs equip you with…",
    "description": "You're the brain behind our work.\nYou're ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it's honing your skills or building your network, we know that success can't come without growth. Our programs equip you with the knowledge and training you need to play a valuable role in your team and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.\nCiti is looking for a Summer Analyst to join the Corporate Banking team in Zurich. The start date will be June 2027. \nCorporate Bankers are relationship-focused finance professionals responsible for understanding the wide range of complex financial issues facing our clients around the world. As a Corporate Banker, you will drive the client dialogue on capital structure, liability management, liquidity and funding strategies, risk management, and investment solutions.\nUnique to Citi, Corporate Bankers are also responsible for deciding where to invest the firm's capital and executing on those investments. Corporate Bankers work in partnership with various Citi groups across the firm including Risk Management, Investment Banking, and Capital Markets Origination. If none of these terms make sense right now, that's ok! Our Summer Analyst program is designed to help you increase your knowledge, so whatever your degree is in we will give you the training and support you need to excel.\nWe provide you with the knowledge and skills you need to succeed.\nWe're committed to teaching you the ropes. The 10 week Summer Analyst program starts in June. You will be placed with the Corporate Banking team in Zurich to work with for the duration of the program. Successful Summer Analysts will be considered for a full t",
    "confidence": "",
-   "checked_on": "2026-12-05",
+   "checked_on": "2026-12-06",
    "location_class": "svizzera",
    "duration_months": [
     2.3
@@ -488,7 +488,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "3231f3853c50",
@@ -499,19 +499,22 @@
    "title": "Internship – Fixed Income Sales and Trading (f/m/x)",
    "location": "Zürich Uraniastrasse 9",
    "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Zrich-Uraniastrasse-9/Internship---Fixed-Income-Sales-and-Trading--f-m-x-_R0457690",
-   "published": null,
+   "published": "2026-11-18",
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
    "period_text": "",
-   "process_text": "",
+   "process_text": "You'll find a wealth of helpful tools and information on our Employability Hub that will support you with your application, prepare for the assessment processes and adapt to a new working environment.",
    "requirements": "",
-   "summary": "R0457690",
-   "description": "R0457690",
+   "summary": "Job Description: For over 150 years, our dedication to being the Global Hausbank for our clients has been driven by our people – in around 60 countries and across more than 150 nationalities. Their deep understanding, insights, expertise, and passion help our clients navigate an…",
+   "description": "Job Description:\nFor over 150 years, our dedication to being the Global Hausbank for our clients has been driven by our people – in around 60 countries and across more than 150 nationalities.\nTheir deep understanding, insights, expertise, and passion help our clients navigate an increasingly complex world – be it in our Corporate Bank, our Private Bank, our Investment Bank or our Asset Management division.\nTogether we can make a great impact for our clients home and abroad, securing their lasting success and financial security. \nDeutsche Bank is a leading global investment bank with a strong European network. Our Corporate Finance business provides the full range of advisory and financing products and services of a leading global investment bank. Our clients include large-cap and mid-cap corporates, financial institutions, governments, government agencies and financial sponsors. We recognize that selecting the right investment banking partner can be the key to a company’s success. Our relationships are enhanced by industry sector, country, and regional expertise, closely aligned to high-quality client solutions. We offer both buyside and sell side advisory services for mergers and acquisitions, restructuring advisory, debt and equity capital raising services and structured equity transactions. We can advise on innovative cross-border and regional transactions in the US, Europe, and Asia Pacific.\nAbout the Desk\nOur Fixed Income Trading Desk is one of the leading market makers in CHF bonds. We operate at the center of institutional flow trading, providing liquidity across the full spectrum from SSA/sub‑sovereigns to covered and corporate bonds. Also, the desk has the mandate for market making in Scandinavian Government bonds. Join us as an intern for a duration of 3-6 mon",
    "confidence": "",
-   "checked_on": "2026-12-05",
+   "checked_on": "2026-12-06",
    "location_class": "svizzera",
-   "duration_months": [],
+   "duration_months": [
+    3.0,
+    6.0
+   ],
    "duration_ok": null,
    "summer_ok": null,
    "relevance": "alta",
@@ -521,40 +524,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
-  },
-  {
-   "id": "3231f3853c50",
-   "source_id": "deutsche-bank",
-   "origin": "auto",
-   "company": "Deutsche Bank",
-   "category": "banca",
-   "title": "Internship – Fixed Income Sales and Trading (f/m/x)",
-   "location": "Zürich Uraniastrasse 9",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Zrich-Uraniastrasse-9/Internship---Fixed-Income-Sales-and-Trading--f-m-x-_R0457690",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "R0457690",
-   "description": "R0457690",
-   "confidence": "",
-   "checked_on": "2026-12-05",
-   "location_class": "svizzera",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "alta",
-   "verdict": "check",
-   "reasons": [
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "9936a6907cd1",
@@ -575,7 +545,7 @@
    "summary": "At Swissquote, we’re all in. All in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful. We’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building…",
    "description": "At Swissquote, we’re all in.\nAll in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful.\nWe’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building real financial solutions for over a million clients worldwide. From trading and investing to everyday banking, we cover the full picture. We move fast, but we build things we’re genuinely proud of. Have a look behind the scenes by checking Humans of Swissquote on Instagram.\nGrowing fast creates room. Room to try things, own things, and grow at a pace most places can’t offer. Whether you like the spotlight or prefer to just put your head down and do great work, there’s space for both here.\nWe’ve ditched the dress code — but never the chance to celebrate. Big win or small, we make it count. The kind of place where the atmosphere takes care of itself.\nAs an equal opportunity employer, we welcome candidates from all backgrounds, experiences and perspectives to join our team and contribute to our shared success.\nFeeling it? It’s a good start. Apply.\nJob Description\nAs a Brand Marketing Intern, you will be fully immersed in the dynamic environment of a Brand Team within the finance sector. Working closely with the social media and brand management team, you will contribute to the development of impactful marketing initiatives while gaining hands-on experience in client engagement, campaign coordination, and strategic analysis. This internship offers a unique opportunity to sharpen your creativity, analytical thinking, and project management skills in an international and fast-paced setting. \nIn this role, you will: \nFor the Social Media part:\nManage the Swissquote social media community: reply to comme",
    "confidence": "",
-   "checked_on": "2026-12-05",
+   "checked_on": "2026-12-06",
    "location_class": "svizzera",
    "duration_months": [],
    "duration_ok": null,
@@ -587,7 +557,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "ce37978cc083",
@@ -608,7 +578,7 @@
    "summary": "At Swissquote, we’re all in. All in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful. We’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building…",
    "description": "At Swissquote, we’re all in.\nAll in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful.\nWe’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building real financial solutions for over a million clients worldwide. From trading and investing to everyday banking, we cover the full picture. We move fast, but we build things we’re genuinely proud of. Have a look behind the scenes by checking Humans of Swissquote on Instagram.\nGrowing fast creates room. Room to try things, own things, and grow at a pace most places can’t offer. Whether you like the spotlight or prefer to just put your head down and do great work, there’s space for both here.\nWe’ve ditched the dress code — but never the chance to celebrate. Big win or small, we make it count. The kind of place where the atmosphere takes care of itself.\nAs an equal opportunity employer, we welcome candidates from all backgrounds, experiences and perspectives to join our team and contribute to our shared success.\nFeeling it? It’s a good start. Apply.\nUI/UX Design & Prototyping: Create intuitive and engaging digital experiences using Figma, from initial wireframes to high-fidelity designs and interactive prototypes.\nDigital & Visual Design: Design creative assets for the Swissquote website, email campaigns, social media, and other digital communication channels.\nAI-Powered Creativity: Explore and experiment with generative AI tools (such as Adobe Firefly, ChatGPT, Midjourney, or similar) to support brainstorming, visual creation, image editing, and creative workflows.\nAI Skills & Innovation: Develop effective prompting techniques, discover how AI can enhance design processes, and stay curious about emer",
    "confidence": "",
-   "checked_on": "2026-12-05",
+   "checked_on": "2026-12-06",
    "location_class": "svizzera",
    "duration_months": [],
    "duration_ok": null,
@@ -620,7 +590,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "478010dbd9f9",
@@ -641,7 +611,7 @@
    "summary": "At Swissquote, we’re all in. All in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful. We’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building…",
    "description": "At Swissquote, we’re all in.\nAll in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful.\nWe’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building real financial solutions for over a million clients worldwide. From trading and investing to everyday banking, we cover the full picture. We move fast, but we build things we’re genuinely proud of. Have a look behind the scenes by checking Humans of Swissquote on Instagram.\nGrowing fast creates room. Room to try things, own things, and grow at a pace most places can’t offer. Whether you like the spotlight or prefer to just put your head down and do great work, there’s space for both here.\nWe’ve ditched the dress code — but never the chance to celebrate. Big win or small, we make it count. The kind of place where the atmosphere takes care of itself.\nAs an equal opportunity employer, we welcome candidates from all backgrounds, experiences and perspectives to join our team and contribute to our shared success.\nFeeling it? It’s a good start. Apply.\nThe AI Research & Solutions department at Swissquote is looking for an MLOps Intern to help bring AI applications from experimentation to reliable, scalable production.\nYou will gain hands-on experience across the AI lifecycle, with a strong focus on the infrastructure and tooling behind LLM applications and AI agents, alongside traditional machine learning models.\nDuring your internship, you will:\nImprove monitoring and evaluation: Help automate the evaluation and monitoring of deployed AI applications. Develop observability for LLM responses, agent workflows and tool interactions, tracking quality, reliability, latency and cost.\nBuild deployment tooling:",
    "confidence": "",
-   "checked_on": "2026-12-05",
+   "checked_on": "2026-12-06",
    "location_class": "svizzera",
    "duration_months": [],
    "duration_ok": null,
@@ -653,7 +623,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "id": "b1a55e329e61",
@@ -674,7 +644,7 @@
    "summary": "Bei Swissquote sind wir ALL IN. All in, um Gewohntes zu hinterfragen. All in, um die Bank zu bauen, die Menschen wirklich nutzen möchten. All in, um Finanzdienstleistungen weniger langweilig und deutlich leistungsfähiger zu machen. Als führende Digitalbank der Schweiz…",
    "description": "Bei Swissquote sind wir ALL IN.\nAll in, um Gewohntes zu hinterfragen. All in, um die Bank zu bauen, die Menschen wirklich nutzen möchten. All in, um Finanzdienstleistungen weniger langweilig und deutlich leistungsfähiger zu machen.\nAls führende Digitalbank der Schweiz beschäftigen wir über 1'500 Mitarbeitende in Europa, dem Nahen Osten und Asien und entwickeln innovative Finanzlösungen für mehr als eine Million Kundinnen und Kunden weltweit. Von Trading und Investments bis zum täglichen Banking bieten wir ein umfassendes digitales Finanzangebot. Wir arbeiten schnell und entwickeln Lösungen, auf die wir stolz sind. Einen Blick hinter die Kulissen erhalten Sie bei Humans of Swissquote auf Instagram.\nUnser Wachstum schafft Raum – Raum, Neues auszuprobieren, Verantwortung zu übernehmen und sich persönlich weiterzuentwickeln. Ob Sie gerne im Mittelpunkt stehen oder lieber im Hintergrund Grossartiges leisten: Bei uns finden beide ihren Platz.\nWir verzichten auf einen Dresscode, nicht aber darauf, Erfolge gemeinsam zu feiern. Ob grosse oder kleine Meilensteine – wir nehmen uns die Zeit, sie gemeinsam zu würdigen. So schaffen wir eine Unternehmenskultur, in der sich Menschen mit unterschiedlichen Hintergründen, Erfahrungen und Perspektiven willkommen fühlen.\nAre you ALL IN? Don't be shy, apply!\nWerden Sie Teil unseres engagierten Customer Care Teams mit über 70 Mitarbeitenden in unserem modernen Customer Care Center in Dübendorf.\nAls Praktikant/in im Bereich Client Service unterstützen Sie unser Team während eines auf 12 Monate befristeten Praktikums. Sie sind die erste Ansprechperson für unsere Kundinnen und Kunden und tragen zu einem erstklassigen Kundenerlebnis im digitalen Banking bei. Mit einem umfassenden Onboarding und gezielten Schulungen bereiten wir Sie optimal auf Ih",
    "confidence": "",
-   "checked_on": "2026-12-05",
+   "checked_on": "2026-12-06",
    "location_class": "svizzera",
    "duration_months": [],
    "duration_ok": null,
@@ -686,7 +656,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   }
  ],
  "excluded": [
@@ -1422,6 +1392,17 @@
    "origin": "auto"
   },
   {
+   "id": "527a14c537e1",
+   "company": "Intesa Sanpaolo",
+   "title": "Financial Sanctions - Stage extra curriculare",
+   "location": "Milano,",
+   "url": "https://jobs.intesasanpaolo.com/job/Milano%2C-Torino-Financial-Sanctions-Stage-extra-curriculare/1460564733/",
+   "reasons": [
+    "durata presunta (tipica della fonte): 6 mesi"
+   ],
+   "origin": "auto"
+  },
+  {
    "id": "baac2387b955",
    "company": "Intesa Sanpaolo",
    "title": "Data Engineering - Stage extra curriculare",
@@ -1441,17 +1422,6 @@
    "url": "https://jobs.intesasanpaolo.com/job/MilanoTorino-Cyber-and-Infrastructure-Security-Audit-Stage-extra-curriculare/1449836733/",
    "reasons": [
     "sede fuori criteri (MilanoTorino)",
-    "durata presunta (tipica della fonte): 6 mesi"
-   ],
-   "origin": "auto"
-  },
-  {
-   "id": "527a14c537e1",
-   "company": "Intesa Sanpaolo",
-   "title": "Financial Sanctions - Stage extra curriculare",
-   "location": "Milano,",
-   "url": "https://jobs.intesasanpaolo.com/job/Milano%2C-Torino-Financial-Sanctions-Stage-extra-curriculare/1460564733/",
-   "reasons": [
     "durata presunta (tipica della fonte): 6 mesi"
    ],
    "origin": "auto"
@@ -4402,7 +4372,7 @@
    "opens_hint": null,
    "count": 10,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "ok"
   },
   {
@@ -4417,7 +4387,7 @@
    "opens_hint": null,
    "count": 8,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "ok"
   },
   {
@@ -4432,7 +4402,7 @@
    "opens_hint": null,
    "count": 15,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "ok"
   },
   {
@@ -4447,7 +4417,7 @@
    "opens_hint": null,
    "count": 11,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "ok"
   },
   {
@@ -4462,7 +4432,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "ok"
   },
   {
@@ -4477,7 +4447,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "ok"
   },
   {
@@ -4492,7 +4462,7 @@
    "opens_hint": "Stage estivi di circa 10 settimane con partenza a luglio; candidature fino a fine marzo (dalla pagina ufficiale).",
    "count": 40,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "ok"
   },
   {
@@ -4507,7 +4477,7 @@
    "opens_hint": null,
    "count": 23,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "ok"
   },
   {
@@ -4522,7 +4492,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "ok"
   },
   {
@@ -4537,7 +4507,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4552,7 +4522,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4567,7 +4537,7 @@
    "opens_hint": "Candidature per le partenze di luglio e settembre: tra gennaio e marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4582,7 +4552,7 @@
    "opens_hint": "Recruiting a marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4597,7 +4567,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4612,7 +4582,7 @@
    "opens_hint": "Candidature dal 5 al 15 novembre 2026 (per la partenza di marzo).",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4627,7 +4597,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4642,7 +4612,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4657,7 +4627,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4672,7 +4642,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4687,7 +4657,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4702,7 +4672,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4717,7 +4687,7 @@
    "opens_hint": null,
    "count": 16,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "ok"
   },
   {
@@ -4732,7 +4702,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4747,7 +4717,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4762,7 +4732,7 @@
    "opens_hint": null,
    "count": 14,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "ok"
   },
   {
@@ -4777,7 +4747,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4792,7 +4762,7 @@
    "opens_hint": null,
    "count": 42,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "ok"
   },
   {
@@ -4807,7 +4777,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4822,7 +4792,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4837,7 +4807,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4852,7 +4822,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4867,7 +4837,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4882,7 +4852,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4897,7 +4867,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4912,7 +4882,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4927,7 +4897,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4942,7 +4912,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4957,7 +4927,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4972,7 +4942,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -4987,7 +4957,7 @@
    "opens_hint": null,
    "count": 36,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "ok"
   },
   {
@@ -5002,7 +4972,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -5017,7 +4987,7 @@
    "opens_hint": null,
    "count": 79,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "ok"
   },
   {
@@ -5032,7 +5002,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -5047,7 +5017,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -5062,7 +5032,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -5077,7 +5047,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -5092,7 +5062,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -5107,7 +5077,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -5122,7 +5092,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   },
   {
@@ -5137,7 +5107,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-05T15:42:23Z",
+   "checked_at": "2026-12-06T10:08:27Z",
    "run": "manuale"
   }
  ],
