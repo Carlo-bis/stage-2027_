@@ -261,9 +261,10 @@
 
     html += '<div class="excl-filters">' +
       '<details class="menu" id="reasonMenu"><summary class="menu-btn" id="reasonSummary"></summary><div class="menu-panel" role="group" aria-label="Motivi di scarto">' +
+      '<p class="menu-head">Filtra per motivo</p>' +
       Object.keys(reasonCount).sort().map(function (k) {
-        return '<div class="menu-row"><span class="menu-lbl">' + esc(k) + ' <span class="muted">(' + reasonCount[k] + ')</span></span>' +
-          '<button type="button" class="pick" data-reason="' + esc(k) + '" aria-pressed="false">Seleziona</button></div>';
+        return '<button type="button" class="menu-opt pick" data-reason="' + esc(k) + '" aria-pressed="false"><span class="box" aria-hidden="true"></span>' +
+          '<span class="lbl-txt">' + esc(k) + '</span><span class="count">' + reasonCount[k] + "</span></button>";
       }).join("") +
       '<div class="menu-foot"><button type="button" class="btn ghost small" id="reasonClear">Azzera la selezione</button></div></div></details>' +
       '<label><span class="lbl" style="display:none">Azienda</span><select id="exCompany" aria-label="Filtra per azienda"><option value="">Tutte le aziende</option>' +
@@ -280,10 +281,8 @@
       $$("#reasonMenu .pick").forEach(function (b) {
         var on = F.reasons.indexOf(b.getAttribute("data-reason")) !== -1;
         b.setAttribute("aria-pressed", on ? "true" : "false");
-        b.textContent = on ? "Selezionato" : "Seleziona";
-        b.classList.toggle("on", on);
       });
-      $("#reasonSummary").textContent = F.reasons.length ? "Motivi: " + plural(F.reasons.length, "selezionato", "selezionati") : "Tutti i motivi";
+      $("#reasonSummary").innerHTML = F.reasons.length ? 'Motivi selezionati<span class="menu-badge">' + F.reasons.length + "</span>" : "Tutti i motivi";
       var list = excl.filter(function (e) {
         if (F.company && e.company !== F.company) return false;
         if (F.role && roleType(e.title) !== F.role) return false;
@@ -427,14 +426,14 @@
       ["Dati", esc(o.confidence || (o.origin === "auto" ? "letti dallo scraper" : "")) + (o.checked_on ? '<br><span class="muted small">controllati il ' + esc(fmtDate(o.checked_on)) + "</span>" : "")],
     ];
     if (o.verdict === "check") facts.push(["Da verificare", esc((o.reasons || []).join(", "))]);
-    var h = '<div class="drawer-head"><div><p class="co">' + esc(o.company) + " · " + esc(CATEGORIES[o.category] || "") + "</p><h2>" + esc(o.title) + '</h2></div><button type="button" class="close" data-close>Chiudi</button></div>' +
+    var h = '<div class="drawer-head"><div><p class="co">' + esc(o.company) + " · " + esc(CATEGORIES[o.category] || "") + "</p><h2>" + esc(o.title) + '</h2></div><button type="button" class="close" data-close aria-label="Chiudi il dettaglio"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Chiudi</button></div>' +
       '<dl class="facts">' + facts.map(function (f) { return "<dt>" + f[0] + "</dt><dd>" + f[1] + "</dd>"; }).join("") + "</dl>" +
       '<div class="block"><h3>Passaggi di selezione</h3><p>' + (o.process_text ? esc(o.process_text) : '<span class="muted">Non indicati nell\'annuncio.</span>') + "</p></div>";
     if (o.requirements) h += '<div class="block"><h3>Requisiti</h3><p>' + esc(o.requirements) + "</p></div>";
     if (o.summary || o.description) {
       h += '<div class="block"><h3>Descrizione</h3><p class="desc">' + esc(o.description && o.description.length > (o.summary || "").length ? o.description : o.summary) + "</p></div>";
     }
-    h += '<p style="margin-bottom:20px"><a class="btn" href="' + esc(safeUrl(o.url)) + '" target="_blank" rel="noopener">Apri l\'annuncio</a></p>';
+    h += '<p style="margin-bottom:20px"><a class="btn ext" href="' + esc(safeUrl(o.url)) + '" target="_blank" rel="noopener">Apri l\'annuncio</a></p>';
 
     h += '<section class="panel" aria-labelledby="trk"><h3 id="trk">La tua candidatura</h3><div class="form-grid">' +
       '<div><label class="lbl" for="aStatus">Stato</label><select id="aStatus" data-field="status"><option value="">Non ancora</option>' +
@@ -556,16 +555,16 @@
         return "<li><strong>" + esc(s.name) + "</strong> (" + esc(s.city) + "): " + esc(s.opens_hint) + ' <a href="' + esc(safeUrl(s.careers_url)) + '" target="_blank" rel="noopener">pagina ufficiale</a></li>';
       }).join("") + "</ul></section>";
     }
-    html += '<section class="section" style="max-width:none"><h3>Lette ogni giorno</h3><table class="table"><thead><tr><th>Fonte</th><th>Sede</th><th>Ultimo controllo</th><th>Offerte lette</th><th>Note</th></tr></thead><tbody>' + auto.map(function (s) {
+    html += '<section class="section" style="max-width:none"><h3>Lette ogni giorno</h3><div class="table-card"><table class="table"><thead><tr><th>Fonte</th><th>Sede</th><th>Ultimo controllo</th><th>Offerte lette</th><th>Note</th></tr></thead><tbody>' + auto.map(function (s) {
       var ok = s.run === "ok";
       var state = s.run === "ok" ? '<span class="state-ok">riuscito</span>' : s.run === "non eseguita" ? "non ancora eseguito" : '<span class="state-bad">' + esc(s.run) + "</span>";
       return '<tr><td><a href="' + esc(safeUrl(s.careers_url)) + '" target="_blank" rel="noopener">' + esc(s.name) + "</a></td><td>" + esc(s.city) + "</td><td>" + state + "</td><td>" + (ok ? s.count : "–") + "</td><td>" + esc(s.error || s.note || "") + "</td></tr>";
-    }).join("") + "</tbody></table></section>";
-    html += '<section class="section" style="max-width:none"><h3>Da controllare a mano</h3><table class="table"><thead><tr><th>Fonte</th><th>Sede</th><th>Cosa dice la pagina</th><th>Controllata</th></tr></thead><tbody>' + manual.map(function (s) {
+    }).join("") + "</tbody></table></div></section>";
+    html += '<section class="section" style="max-width:none"><h3>Da controllare a mano</h3><div class="table-card"><table class="table"><thead><tr><th>Fonte</th><th>Sede</th><th>Cosa dice la pagina</th><th>Controllata</th></tr></thead><tbody>' + manual.map(function (s) {
       var c = S.checks[s.id];
       return '<tr><td><a href="' + esc(safeUrl(s.careers_url)) + '" target="_blank" rel="noopener">' + esc(s.name) + "</a>" + (s.verified ? "" : '<br><span class="muted small">link non verificato</span>') + "</td><td>" + esc(s.city) + "</td><td>" + esc(s.note || "") + "</td><td>" +
         (c ? esc(fmtShort(c)) + " " : "") + '<button type="button" class="btn ghost small" data-act="check-source" data-id="' + esc(s.id) + '">Segna oggi</button></td></tr>';
-    }).join("") + "</tbody></table></section>";
+    }).join("") + "</tbody></table></div></section>";
     v.innerHTML = html;
   }
 
@@ -644,6 +643,129 @@
       render();
     });
   }
+
+  /* ------------------------------------------------------------ menu a tendina personalizzati
+     Ogni <select> resta nella pagina (nascosto) e continua a ricevere gli eventi "change": il codice
+     esistente non cambia. Sopra viene disegnato un pulsante con un elenco accessibile da tastiera. */
+  var CHEV = '<svg class="dd-chev" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var ddSeq = 0, ddOpen = null;
+
+  function enhanceSelect(sel) {
+    if (sel.getAttribute("data-dd")) return;
+    sel.setAttribute("data-dd", "1");
+    var id = "dd" + (++ddSeq);
+    var wrap = document.createElement("div");
+    wrap.className = "dd" + (sel.closest(".form-grid") ? " block" : "");
+    sel.parentNode.insertBefore(wrap, sel);
+    wrap.appendChild(sel);
+    sel.classList.add("dd-native");
+    sel.tabIndex = -1;
+    sel.setAttribute("aria-hidden", "true");
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "dd-btn";
+    btn.id = id + "-btn";
+    btn.setAttribute("aria-haspopup", "listbox");
+    btn.setAttribute("aria-expanded", "false");
+    var lab = sel.id && document.querySelector('label[for="' + sel.id + '"]');
+    if (lab) { lab.setAttribute("for", btn.id); if (!lab.id) lab.id = id + "-lbl"; btn.setAttribute("aria-labelledby", lab.id + " " + btn.id); }
+    else if (sel.getAttribute("aria-label")) btn.setAttribute("aria-label", sel.getAttribute("aria-label"));
+    var list = document.createElement("ul");
+    list.className = "dd-list";
+    list.id = id + "-list";
+    list.setAttribute("role", "listbox");
+    list.tabIndex = -1;
+    list.hidden = true;
+    btn.setAttribute("aria-controls", list.id);
+    wrap.appendChild(btn);
+    wrap.appendChild(list);
+
+    function sync() {
+      var o = sel.options[sel.selectedIndex];
+      btn.innerHTML = '<span class="dd-val' + (o && o.value === "" ? " placeholder" : "") + '">' + esc(o ? o.text : "") + "</span>" + CHEV;
+    }
+    function build() {
+      list.innerHTML = Array.prototype.map.call(sel.options, function (o, i) {
+        return '<li class="dd-opt" role="option" id="' + id + "-o" + i + '" data-i="' + i + '" aria-selected="' + (i === sel.selectedIndex) + '">' + esc(o.text) + "</li>";
+      }).join("");
+    }
+    function setActive(i) {
+      var opts = $$(".dd-opt", list);
+      if (!opts.length) return;
+      i = Math.max(0, Math.min(opts.length - 1, i));
+      opts.forEach(function (el, k) { el.classList.toggle("active", k === i); });
+      list.setAttribute("aria-activedescendant", opts[i].id);
+      list.setAttribute("data-active", i);
+      var el = opts[i];
+      if (el.offsetTop < list.scrollTop) list.scrollTop = el.offsetTop - 4;
+      else if (el.offsetTop + el.offsetHeight > list.scrollTop + list.clientHeight) list.scrollTop = el.offsetTop + el.offsetHeight - list.clientHeight + 4;
+    }
+    function open() {
+      if (ddOpen && ddOpen !== close) ddOpen();
+      build();
+      list.hidden = false;
+      btn.setAttribute("aria-expanded", "true");
+      var r = btn.getBoundingClientRect();
+      wrap.classList.toggle("up", window.innerHeight - r.bottom < 260 && r.top > 300);
+      setActive(sel.selectedIndex);
+      list.focus({ preventScroll: true });
+      ddOpen = close;
+    }
+    function close(refocus) {
+      if (list.hidden) return;
+      list.hidden = true;
+      btn.setAttribute("aria-expanded", "false");
+      if (ddOpen === close) ddOpen = null;
+      if (refocus) btn.focus();
+    }
+    function choose(i) {
+      if (i !== sel.selectedIndex) {
+        sel.selectedIndex = i;
+        sel.dispatchEvent(new Event("change", { bubbles: true }));
+      }
+      sync();
+      close(true);
+    }
+    var typed = "", typedT;
+    function typeahead(ch) {
+      typed += ch.toLowerCase();
+      clearTimeout(typedT);
+      typedT = setTimeout(function () { typed = ""; }, 600);
+      for (var i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].text.toLowerCase().indexOf(typed) === 0) { setActive(i); return; }
+      }
+    }
+    btn.addEventListener("click", function () { if (list.hidden) open(); else close(true); });
+    btn.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowDown" || e.key === "ArrowUp" || e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
+    });
+    list.addEventListener("keydown", function (e) {
+      var cur = +list.getAttribute("data-active") || 0;
+      if (e.key === "ArrowDown") { e.preventDefault(); setActive(cur + 1); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); setActive(cur - 1); }
+      else if (e.key === "Home") { e.preventDefault(); setActive(0); }
+      else if (e.key === "End") { e.preventDefault(); setActive(sel.options.length - 1); }
+      else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); choose(cur); }
+      else if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(true); }
+      else if (e.key === "Tab") close(false);
+      else if (e.key.length === 1) typeahead(e.key);
+    });
+    list.addEventListener("mousemove", function (e) {
+      var li = e.target.closest(".dd-opt");
+      if (li) setActive(+li.getAttribute("data-i"));
+    });
+    list.addEventListener("click", function (e) {
+      var li = e.target.closest(".dd-opt");
+      if (li) choose(+li.getAttribute("data-i"));
+    });
+    sel.addEventListener("change", sync);
+    sync();
+  }
+  function enhanceAll(root) { $$("select:not([data-dd])", root).forEach(enhanceSelect); }
+  document.addEventListener("mousedown", function (e) {
+    if (ddOpen && !e.target.closest(".dd")) ddOpen(false);
+  });
+  new MutationObserver(function () { enhanceAll(document); }).observe(document.body, { childList: true, subtree: true });
 
   /* ------------------------------------------------------------ routing e avvio */
   function render() {
