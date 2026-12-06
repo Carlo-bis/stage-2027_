@@ -2,35 +2,54 @@ name: Aggiornamento giornaliero e sito
 
 on:
   schedule:
-    - cron: "17 4 * * *"   # ogni giorno alle 04:17 UTC (circa le 6 in Italia)
+    - cron: "17 4 * * *"   # ogni giorno alle 04:17 UTC (circa le 5-6 a Lugano); GitHub può partire in ritardo
   workflow_dispatch:        # permette di avviarlo a mano dalla scheda Actions
   push:
     branches: [main, master]
-
-permissions:
-  contents: write
-  pages: write
-  id-token: write
-  issues: write
 
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
-  update-and-deploy:
+  # 1) cerca le offerte (se serve) e prepara il pacchetto del sito
+  update:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    timeout-minutes: 60
+    permissions:
+      contents: write
+      issues: write
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 20
 
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
+      # Su un push lo scraping (circa 25 minuti) parte solo se cambiano lo scraper o le fonti:
+      # per una modifica alla grafica basta ripubblicare il sito.
+      - name: Decide se cercare le offerte
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          scrape=true
+          if [ "$EVENT" = "push" ]; then
+            if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+              changed=$(git diff --name-only "$BEFORE" "$AFTER")
+              echo "File cambiati:"; echo "$changed"
+              if ! echo "$changed" | grep -qE '^(scraper/|data/)'; then scrape=false; fi
+            fi
+          fi
+          echo "scrape=$scrape" >> "$GITHUB_OUTPUT"
+          echo "Scraping: $scrape"
+
       - name: Cerca nuove offerte
+        if: steps.plan.outputs.scrape == 'true'
         run: |
           mkdir -p build
           python3 scraper/scrape.py \
@@ -42,6 +61,7 @@ jobs:
         run: python3 -c "import json; json.load(open('site/data/offers.json', encoding='utf-8')); print('offers.json valido')"
 
       - name: Salva i dati aggiornati
+        if: steps.plan.outputs.scrape == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -50,13 +70,17 @@ jobs:
             echo "Nessuna modifica ai dati."
           else
             git commit -m "Aggiornamento offerte $(date -u +%F)"
-            git fetch origin
-            # in caso di conflitto vince il file appena generato
-            git rebase -X theirs origin/${{ github.ref_name }} || git rebase --abort || true
-            git push origin HEAD:${{ github.ref_name }} || echo "Push non riuscito (non blocca il sito)."
+            for i in 1 2 3; do
+              git fetch origin "${{ github.ref_name }}"
+              # in caso di conflitto vince il file appena generato
+              git rebase -X theirs "origin/${{ github.ref_name }}" || git rebase --abort || true
+              if git push origin "HEAD:${{ github.ref_name }}"; then break; fi
+              echo "Push non riuscito, riprovo tra 10 secondi"; sleep 10
+            done
           fi
 
       - name: Avvisa se ci sono nuove offerte
+        if: steps.plan.outputs.scrape == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -73,5 +97,18 @@ jobs:
         with:
           path: site
 
+  # 2) pubblica il sito in un job separato: così il pacchetto caricato al passo 1 è sicuramente
+  #    disponibile (nello stesso job capitava "No artifacts named github-pages were found")
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
