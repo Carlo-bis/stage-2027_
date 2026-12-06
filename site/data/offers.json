@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06T13:32:48Z",
+ "generated_at": "2026-12-06T17:02:09Z",
  "offers": [
   {
    "id": "dbe6ed1007ca",
@@ -171,38 +171,6 @@
    "title": "Banking, Commercial Banking, Summer Analyst, Milan - Italy 2027",
    "location": "Milan Milano Italy",
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Milan-Milano-Italy/Banking--Commercial-Banking--Summer-Analyst--Milan---Italy-2027_26993595",
-   "published": "2026-10-14",
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "You’re the brains behind our work. Citi’s Commercial Bank (“CCB”) is looking for Summer Analysts to join our team. Our Commercial Banking division works with businesses with annual sales ranging from $10 million to more than $3 billion. Our Commercial Banking Team works to find…",
-   "description": "You’re the brains behind our work.\nCiti’s Commercial Bank (“CCB”) is looking for Summer Analysts to join our team. Our Commercial Banking division works with businesses with annual sales ranging from $10 million to more than $3 billion. Our Commercial Banking Team works to find ways for our clients to maximize their growth while taking full advantage of Citi’s banking products. That means knowing all about our deposit and lending, as well as our cash management, trade, FX (foreign exchange) and capital markets solutions. The Summer Analyst Program strives to bring in the best and brightest talent and support them as they develop into the next generation of commercial banking leaders globally.\nYour time here will look something like this...\nThe 10-week Summer Analyst Program starts in June 2027 and begins with in-depth training. People learn differently, so we combine formal training with a complete hands-on experience to help you quickly ramp up and adapt to your role and the culture at Citi. There will be ongoing sales, credit, product, technology, and professional skills training throughout the program along with a robust junior and senior mentorship structure to help you develop professionally.\nBy the conclusion of the Program, you can expect to have thorough experience with and a strong understanding of:\nThe CCB target market, value proposition, and client coverage model\nHow bankers interact with clients and identify their needs\nThe various credit product types and how these solutions best fit client needs\nThe commercial loan underwriting process, including loan structuring and documentation\nThe end-to-end credit process including new origination of credit and the monitoring of a credit portfolio\nEngaging with clients, prospects, and centres of influence\nCiti credit",
-   "confidence": "",
-   "checked_on": "2026-12-06",
-   "location_class": "milano",
-   "duration_months": [
-    2.3
-   ],
-   "duration_ok": true,
-   "summer_ok": true,
-   "relevance": "alta",
-   "verdict": "match",
-   "reasons": [],
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06"
-  },
-  {
-   "id": "0040240531ee",
-   "source_id": "deutsche-bank",
-   "origin": "auto",
-   "company": "Deutsche Bank",
-   "category": "banca",
-   "title": "Internship Regional Management, Corporate Strategy e Sustainability (f/m/x)",
-   "location": "Milano Bicocca Calendario 1",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Bicocca-Calendario-1/Internship-Regional-Management--Corporate-Strategy-e-Sustainability--f-m-x-_R0450450",
    "published": null,
    "deadline": null,
    "deadline_note": "",
@@ -210,21 +178,53 @@
    "period_text": "",
    "process_text": "",
    "requirements": "",
-   "summary": "R0450450",
-   "description": "R0450450",
+   "summary": "26993595",
+   "description": "26993595",
+   "confidence": "",
+   "checked_on": "2026-12-06",
+   "location_class": "milano",
+   "duration_months": [],
+   "duration_ok": null,
+   "summer_ok": true,
+   "relevance": "alta",
+   "verdict": "check",
+   "reasons": [
+    "durata non indicata o ambigua"
+   ],
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "id": "9124c9738269",
+   "source_id": "deutsche-bank",
+   "origin": "auto",
+   "company": "Deutsche Bank",
+   "category": "banca",
+   "title": "Internship Trade Finance & International Lending Sales - Corporate Bank - Milan (f/m/x)",
+   "location": "Milano Bicocca Calendario 3",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Bicocca-Calendario-3/Internship-Trade-Finance---International-Lending-Sales---Corporate-Bank---Milan--f-m-x-_R0459373",
+   "published": null,
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "R0459373",
+   "description": "R0459373",
    "confidence": "",
    "checked_on": "2026-12-06",
    "location_class": "milano",
    "duration_months": [],
    "duration_ok": null,
    "summer_ok": null,
-   "relevance": "bassa",
+   "relevance": "alta",
    "verdict": "check",
    "reasons": [
     "durata non indicata o ambigua",
     "periodo non indicato"
    ],
-   "first_seen": "2026-12-05",
+   "first_seen": "2026-12-06",
    "last_seen": "2026-12-06"
   },
   {
@@ -245,72 +245,6 @@
    "requirements": "",
    "summary": "R0435115",
    "description": "R0435115",
-   "confidence": "",
-   "checked_on": "2026-12-06",
-   "location_class": "milano",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "alta",
-   "verdict": "check",
-   "reasons": [
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06"
-  },
-  {
-   "id": "f972b443b9cb",
-   "source_id": "deutsche-bank",
-   "origin": "auto",
-   "company": "Deutsche Bank",
-   "category": "banca",
-   "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
-   "location": "Milano Via Turati 25-27",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455361",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "R0455361",
-   "description": "R0455361",
-   "confidence": "",
-   "checked_on": "2026-12-06",
-   "location_class": "milano",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "alta",
-   "verdict": "check",
-   "reasons": [
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06"
-  },
-  {
-   "id": "3f6c92b5fdd3",
-   "source_id": "deutsche-bank",
-   "origin": "auto",
-   "company": "Deutsche Bank",
-   "category": "banca",
-   "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
-   "location": "Milano Via Turati 25-27",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455356",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "R0455356",
-   "description": "R0455356",
    "confidence": "",
    "checked_on": "2026-12-06",
    "location_class": "milano",
@@ -434,26 +368,26 @@
    "title": "Banking, Corporate Banking, Summer Analyst, Zurich - Switzerland, 2027",
    "location": "Zurich  Switzerland",
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Zurich--Switzerland/Banking--Corporate-Banking--Summer-Analyst--Zurich---Switzerland--2027_26994896",
-   "published": "2026-09-22",
+   "published": null,
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
    "period_text": "",
    "process_text": "",
    "requirements": "",
-   "summary": "You're the brain behind our work. You're ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it's honing your skills or building your network, we know that success can't come without growth. Our programs equip you with…",
-   "description": "You're the brain behind our work.\nYou're ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it's honing your skills or building your network, we know that success can't come without growth. Our programs equip you with the knowledge and training you need to play a valuable role in your team and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.\nCiti is looking for a Summer Analyst to join the Corporate Banking team in Zurich. The start date will be June 2027. \nCorporate Bankers are relationship-focused finance professionals responsible for understanding the wide range of complex financial issues facing our clients around the world. As a Corporate Banker, you will drive the client dialogue on capital structure, liability management, liquidity and funding strategies, risk management, and investment solutions.\nUnique to Citi, Corporate Bankers are also responsible for deciding where to invest the firm's capital and executing on those investments. Corporate Bankers work in partnership with various Citi groups across the firm including Risk Management, Investment Banking, and Capital Markets Origination. If none of these terms make sense right now, that's ok! Our Summer Analyst program is designed to help you increase your knowledge, so whatever your degree is in we will give you the training and support you need to excel.\nWe provide you with the knowledge and skills you need to succeed.\nWe're committed to teaching you the ropes. The 10 week Summer Analyst program starts in June. You will be placed with the Corporate Banking team in Zurich to work with for the duration of the program. Successful Summer Analysts will be considered for a full t",
+   "summary": "26994896",
+   "description": "26994896",
    "confidence": "",
    "checked_on": "2026-12-06",
    "location_class": "svizzera",
-   "duration_months": [
-    2.3
-   ],
-   "duration_ok": true,
+   "duration_months": [],
+   "duration_ok": null,
    "summer_ok": true,
    "relevance": "alta",
-   "verdict": "match",
-   "reasons": [],
+   "verdict": "check",
+   "reasons": [
+    "durata non indicata o ambigua"
+   ],
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-06"
   },
@@ -466,19 +400,22 @@
    "title": "Internship – Fixed Income Sales and Trading (f/m/x)",
    "location": "Zürich Uraniastrasse 9",
    "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Zrich-Uraniastrasse-9/Internship---Fixed-Income-Sales-and-Trading--f-m-x-_R0457690",
-   "published": null,
+   "published": "2026-11-18",
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
    "period_text": "",
-   "process_text": "",
+   "process_text": "You'll find a wealth of helpful tools and information on our Employability Hub that will support you with your application, prepare for the assessment processes and adapt to a new working environment.",
    "requirements": "",
-   "summary": "R0457690",
-   "description": "R0457690",
+   "summary": "Job Description: For over 150 years, our dedication to being the Global Hausbank for our clients has been driven by our people – in around 60 countries and across more than 150 nationalities. Their deep understanding, insights, expertise, and passion help our clients navigate an…",
+   "description": "Job Description:\nFor over 150 years, our dedication to being the Global Hausbank for our clients has been driven by our people – in around 60 countries and across more than 150 nationalities.\nTheir deep understanding, insights, expertise, and passion help our clients navigate an increasingly complex world – be it in our Corporate Bank, our Private Bank, our Investment Bank or our Asset Management division.\nTogether we can make a great impact for our clients home and abroad, securing their lasting success and financial security. \nDeutsche Bank is a leading global investment bank with a strong European network. Our Corporate Finance business provides the full range of advisory and financing products and services of a leading global investment bank. Our clients include large-cap and mid-cap corporates, financial institutions, governments, government agencies and financial sponsors. We recognize that selecting the right investment banking partner can be the key to a company’s success. Our relationships are enhanced by industry sector, country, and regional expertise, closely aligned to high-quality client solutions. We offer both buyside and sell side advisory services for mergers and acquisitions, restructuring advisory, debt and equity capital raising services and structured equity transactions. We can advise on innovative cross-border and regional transactions in the US, Europe, and Asia Pacific.\nAbout the Desk\nOur Fixed Income Trading Desk is one of the leading market makers in CHF bonds. We operate at the center of institutional flow trading, providing liquidity across the full spectrum from SSA/sub‑sovereigns to covered and corporate bonds. Also, the desk has the mandate for market making in Scandinavian Government bonds. Join us as an intern for a duration of 3-6 mon",
    "confidence": "",
    "checked_on": "2026-12-06",
    "location_class": "svizzera",
-   "duration_months": [],
+   "duration_months": [
+    3.0,
+    6.0
+   ],
    "duration_ok": null,
    "summer_ok": null,
    "relevance": "alta",
@@ -852,8 +789,7 @@
    "location": "Mississauga Ontario Canada",
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Functions---Internal-Audit--Summer-Analyst---Mississauga--ON-2027_26951380",
    "reasons": [
-    "sede fuori criteri (Mississauga Ontario Canada)",
-    "durata oltre i 3 mesi: 3.7 mesi"
+    "sede fuori criteri (Mississauga Ontario Canada)"
    ],
    "origin": "auto"
   },
@@ -1276,14 +1212,35 @@
    "origin": "auto"
   },
   {
-   "id": "9124c9738269",
+   "id": "0040240531ee",
    "company": "Deutsche Bank",
-   "title": "Internship Trade Finance & International Lending Sales - Corporate Bank - Milan (f/m/x)",
-   "location": "Milano Bicocca Calendario 3",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Bicocca-Calendario-3/Internship-Trade-Finance---International-Lending-Sales---Corporate-Bank---Milan--f-m-x-_R0459373",
+   "title": "Internship Regional Management, Corporate Strategy e Sustainability (f/m/x)",
+   "location": "Milano Bicocca Calendario 1",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Bicocca-Calendario-1/Internship-Regional-Management--Corporate-Strategy-e-Sustainability--f-m-x-_R0450450",
    "reasons": [
-    "durata oltre i 3 mesi: 6 mesi",
-    "partenza non estiva"
+    "durata oltre i 3 mesi: 6 mesi"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "f972b443b9cb",
+   "company": "Deutsche Bank",
+   "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
+   "location": "Milano Via Turati 25-27",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455361",
+   "reasons": [
+    "durata oltre i 3 mesi: 6/6 mesi"
+   ],
+   "origin": "auto"
+  },
+  {
+   "id": "3f6c92b5fdd3",
+   "company": "Deutsche Bank",
+   "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
+   "location": "Milano Via Turati 25-27",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455356",
+   "reasons": [
+    "durata oltre i 3 mesi: 6/6 mesi"
    ],
    "origin": "auto"
   },
@@ -1488,7 +1445,8 @@
    "location": "Zurich",
    "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Strategic-Pricing---Product-Management-Intern-100---f-m-d-----Fixed-Term-Contract-of-6-12-months-_r-20118",
    "reasons": [
-    "durata oltre i 3 mesi: 6/12 mesi"
+    "durata oltre i 3 mesi: 6/12 mesi",
+    "partenza non estiva"
    ],
    "origin": "auto"
   },
@@ -4348,7 +4306,7 @@
    "opens_hint": null,
    "count": 10,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "ok"
   },
   {
@@ -4363,7 +4321,7 @@
    "opens_hint": null,
    "count": 8,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "ok"
   },
   {
@@ -4378,7 +4336,7 @@
    "opens_hint": null,
    "count": 15,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "ok"
   },
   {
@@ -4393,7 +4351,7 @@
    "opens_hint": null,
    "count": 11,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "ok"
   },
   {
@@ -4408,7 +4366,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "ok"
   },
   {
@@ -4423,7 +4381,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "ok"
   },
   {
@@ -4438,7 +4396,7 @@
    "opens_hint": "Stage estivi di circa 10 settimane con partenza a luglio; candidature fino a fine marzo (dalla pagina ufficiale).",
    "count": 40,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "ok"
   },
   {
@@ -4453,7 +4411,7 @@
    "opens_hint": null,
    "count": 23,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "ok"
   },
   {
@@ -4468,7 +4426,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "ok"
   },
   {
@@ -4483,7 +4441,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4498,7 +4456,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4513,7 +4471,7 @@
    "opens_hint": "Candidature per le partenze di luglio e settembre: tra gennaio e marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4528,7 +4486,7 @@
    "opens_hint": "Recruiting a marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4543,7 +4501,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4558,7 +4516,7 @@
    "opens_hint": "Candidature dal 5 al 15 novembre 2026 (per la partenza di marzo).",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4573,7 +4531,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4588,7 +4546,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4603,7 +4561,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4618,7 +4576,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4633,7 +4591,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4648,7 +4606,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4663,7 +4621,7 @@
    "opens_hint": null,
    "count": 16,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "ok"
   },
   {
@@ -4678,7 +4636,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4693,7 +4651,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4708,7 +4666,7 @@
    "opens_hint": null,
    "count": 14,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "ok"
   },
   {
@@ -4723,7 +4681,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4738,7 +4696,7 @@
    "opens_hint": null,
    "count": 42,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "ok"
   },
   {
@@ -4753,7 +4711,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4768,7 +4726,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4783,7 +4741,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4798,7 +4756,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4813,7 +4771,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4828,7 +4786,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4843,7 +4801,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4858,7 +4816,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4873,7 +4831,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4888,7 +4846,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4903,7 +4861,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4918,7 +4876,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4933,7 +4891,7 @@
    "opens_hint": null,
    "count": 36,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "ok"
   },
   {
@@ -4948,7 +4906,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4963,7 +4921,7 @@
    "opens_hint": null,
    "count": 79,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "ok"
   },
   {
@@ -4978,7 +4936,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -4993,7 +4951,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -5008,7 +4966,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -5023,7 +4981,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -5038,7 +4996,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -5053,7 +5011,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -5068,7 +5026,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   },
   {
@@ -5083,7 +5041,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-06T13:32:48Z",
+   "checked_at": "2026-12-06T17:02:09Z",
    "run": "manuale"
   }
  ],
