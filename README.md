@@ -39,3 +39,4 @@ cd site && python3 -m http.server        # anteprima locale
 ```
 
 Le fonti sono in `data/sources.json`, le offerte trovate a mano in `data/manual_leads.json`. La libreria `docx` (MIT) è inclusa in `site/assets/vendor`.
+<!-- prova push di Claude 2026-12-06 -->
