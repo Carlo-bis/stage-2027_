@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T12:19:43Z",
+ "generated_at": "2026-12-07T15:26:07Z",
  "offers": [
   {
    "id": "dbe6ed1007ca",
@@ -383,27 +383,27 @@
    "title": "Banking, Commercial Banking, Summer Analyst, Milan - Italy 2027",
    "location": "Milan Milano Italy",
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Milan-Milano-Italy/Banking--Commercial-Banking--Summer-Analyst--Milan---Italy-2027_26993595",
-   "published": "2026-10-14",
+   "published": null,
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
    "period_text": "",
    "process_text": "",
    "requirements": "",
-   "summary": "You’re the brains behind our work. Citi’s Commercial Bank (“CCB”) is looking for Summer Analysts to join our team. Our Commercial Banking division works with businesses with annual sales ranging from $10 million to more than $3 billion. Our Commercial Banking Team works to find…",
-   "description": "You’re the brains behind our work.\nCiti’s Commercial Bank (“CCB”) is looking for Summer Analysts to join our team. Our Commercial Banking division works with businesses with annual sales ranging from $10 million to more than $3 billion. Our Commercial Banking Team works to find ways for our clients to maximize their growth while taking full advantage of Citi’s banking products. That means knowing all about our deposit and lending, as well as our cash management, trade, FX (foreign exchange) and capital markets solutions. The Summer Analyst Program strives to bring in the best and brightest talent and support them as they develop into the next generation of commercial banking leaders globally.\nYour time here will look something like this...\nThe 10-week Summer Analyst Program starts in June 2027 and begins with in-depth training. People learn differently, so we combine formal training with a complete hands-on experience to help you quickly ramp up and adapt to your role and the culture at Citi. There will be ongoing sales, credit, product, technology, and professional skills training throughout the program along with a robust junior and senior mentorship structure to help you develop professionally.\nBy the conclusion of the Program, you can expect to have thorough experience with and a strong understanding of:\nThe CCB target market, value proposition, and client coverage model\nHow bankers interact with clients and identify their needs\nThe various credit product types and how these solutions best fit client needs\nThe commercial loan underwriting process, including loan structuring and documentation\nThe end-to-end credit process including new origination of credit and the monitoring of a credit portfolio\nEngaging with clients, prospects, and centres of influence\nCiti credit",
+   "summary": "26993595",
+   "description": "26993595",
    "confidence": "",
    "checked_on": "2026-12-07",
    "kind": "stage",
    "location_class": "milano",
-   "duration_months": [
-    2.3
-   ],
-   "duration_ok": true,
+   "duration_months": [],
+   "duration_ok": null,
    "summer_ok": true,
    "relevance": "alta",
-   "verdict": "match",
-   "reasons": [],
+   "verdict": "check",
+   "reasons": [
+    "durata non indicata o ambigua"
+   ],
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-07"
   },
@@ -476,40 +476,6 @@
    "last_seen": "2026-12-07"
   },
   {
-   "id": "269b9a0f05e8",
-   "source_id": "deutsche-bank",
-   "origin": "auto",
-   "company": "Deutsche Bank",
-   "category": "banca",
-   "title": "Internship Private Equity, Club Deal Team (f/m/x)",
-   "location": "Milano Via Turati 25-27",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship-Private-Equity--Club-Deal--Team--f-m-x-_R0435115",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "R0435115",
-   "description": "R0435115",
-   "confidence": "",
-   "checked_on": "2026-12-07",
-   "kind": "stage",
-   "location_class": "milano",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "alta",
-   "verdict": "check",
-   "reasons": [
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07"
-  },
-  {
    "id": "f972b443b9cb",
    "source_id": "deutsche-bank",
    "origin": "auto",
@@ -527,40 +493,6 @@
    "requirements": "",
    "summary": "R0455361",
    "description": "R0455361",
-   "confidence": "",
-   "checked_on": "2026-12-07",
-   "kind": "stage",
-   "location_class": "milano",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "alta",
-   "verdict": "check",
-   "reasons": [
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07"
-  },
-  {
-   "id": "3f6c92b5fdd3",
-   "source_id": "deutsche-bank",
-   "origin": "auto",
-   "company": "Deutsche Bank",
-   "category": "banca",
-   "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
-   "location": "Milano Via Turati 25-27",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455356",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "R0455356",
-   "description": "R0455356",
    "confidence": "",
    "checked_on": "2026-12-07",
    "kind": "stage",
@@ -860,27 +792,27 @@
    "title": "Banking, Corporate Banking, Summer Analyst, Zurich - Switzerland, 2027",
    "location": "Zurich  Switzerland",
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Zurich--Switzerland/Banking--Corporate-Banking--Summer-Analyst--Zurich---Switzerland--2027_26994896",
-   "published": "2026-09-22",
+   "published": null,
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
    "period_text": "",
    "process_text": "",
    "requirements": "",
-   "summary": "You're the brain behind our work. You're ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it's honing your skills or building your network, we know that success can't come without growth. Our programs equip you with…",
-   "description": "You're the brain behind our work.\nYou're ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it's honing your skills or building your network, we know that success can't come without growth. Our programs equip you with the knowledge and training you need to play a valuable role in your team and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.\nCiti is looking for a Summer Analyst to join the Corporate Banking team in Zurich. The start date will be June 2027. \nCorporate Bankers are relationship-focused finance professionals responsible for understanding the wide range of complex financial issues facing our clients around the world. As a Corporate Banker, you will drive the client dialogue on capital structure, liability management, liquidity and funding strategies, risk management, and investment solutions.\nUnique to Citi, Corporate Bankers are also responsible for deciding where to invest the firm's capital and executing on those investments. Corporate Bankers work in partnership with various Citi groups across the firm including Risk Management, Investment Banking, and Capital Markets Origination. If none of these terms make sense right now, that's ok! Our Summer Analyst program is designed to help you increase your knowledge, so whatever your degree is in we will give you the training and support you need to excel.\nWe provide you with the knowledge and skills you need to succeed.\nWe're committed to teaching you the ropes. The 10 week Summer Analyst program starts in June. You will be placed with the Corporate Banking team in Zurich to work with for the duration of the program. Successful Summer Analysts will be considered for a full t",
+   "summary": "26994896",
+   "description": "26994896",
    "confidence": "",
    "checked_on": "2026-12-07",
    "kind": "stage",
    "location_class": "svizzera",
-   "duration_months": [
-    2.3
-   ],
-   "duration_ok": true,
+   "duration_months": [],
+   "duration_ok": null,
    "summer_ok": true,
    "relevance": "alta",
-   "verdict": "match",
-   "reasons": [],
+   "verdict": "check",
+   "reasons": [
+    "durata non indicata o ambigua"
+   ],
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-07"
   },
@@ -893,15 +825,15 @@
    "title": "Banking, Corporate Banking, Full Time Analyst, Zurich - Switzerland, 2027, January - April Start",
    "location": "Zurich  Switzerland",
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Zurich--Switzerland/Banking--Corporate-Banking--Full-Time-Analyst--Zurich---Switzerland--2027--applicable-for-2026-Citi-Summer-Interns-Only-_26991709",
-   "published": "2026-10-07",
+   "published": null,
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
    "period_text": "",
    "process_text": "",
    "requirements": "",
-   "summary": "You're the brains behind our work. You're ready to bring your knowledge from the classroom to the boardroom and Citi wants to help you get there. Whether it's honing your skills or building your network, we know that success can't come without growth. Our programs equip you with…",
-   "description": "You're the brains behind our work.\nYou're ready to bring your knowledge from the classroom to the boardroom and Citi wants to help you get there. Whether it's honing your skills or building your network, we know that success can't come without growth. Our programs equip you with the knowledge and training you need to play a valuable role on your team, and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.\nCiti's is looking for full-time Analysts to join the Corporate Banking team in Zurich. Corporate Bankers are relationship-focused finance professionals responsible for understanding the wide range of complex financial issues facing our clients around the world. As a Corporate Banker, you will drive the client dialogue on capital structure, liability management, liquidity and funding strategies, risk management and investment solutions.\nUnique to Citi, Corporate Bankers are also responsible for deciding where to invest the firm's capital and executing on those investments. Corporate Bankers work in partnership with various Citi groups across the firm including Risk Management, Investment Banking and the Capital Markets Origination. If none of these terms make sense right now, that's ok! As a Corporate Banking Analyst, you will join a training program in London, where you will receive an in-depth education on a variety of these topics to learn the fundamentals of the Analyst role and introduce you to Citi's culture. So, whatever your degree is in we will give you the training you need to excel.\nWe provide you with the knowledge and skills you need to succeed. \nWe’re committed to teaching you the ropes. The Analyst Program starts mid-July and begins with an in-depth training program before you join ",
+   "summary": "26991709",
+   "description": "26991709",
    "confidence": "",
    "checked_on": "2026-12-07",
    "kind": "graduate",
@@ -959,20 +891,23 @@
    "title": "Internship – Fixed Income Sales and Trading (f/m/x)",
    "location": "Zürich Uraniastrasse 9",
    "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Zrich-Uraniastrasse-9/Internship---Fixed-Income-Sales-and-Trading--f-m-x-_R0457690",
-   "published": null,
+   "published": "2026-11-18",
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
    "period_text": "",
-   "process_text": "",
+   "process_text": "You'll find a wealth of helpful tools and information on our Employability Hub that will support you with your application, prepare for the assessment processes and adapt to a new working environment.",
    "requirements": "",
-   "summary": "R0457690",
-   "description": "R0457690",
+   "summary": "Job Description: For over 150 years, our dedication to being the Global Hausbank for our clients has been driven by our people – in around 60 countries and across more than 150 nationalities. Their deep understanding, insights, expertise, and passion help our clients navigate an…",
+   "description": "Job Description:\nFor over 150 years, our dedication to being the Global Hausbank for our clients has been driven by our people – in around 60 countries and across more than 150 nationalities.\nTheir deep understanding, insights, expertise, and passion help our clients navigate an increasingly complex world – be it in our Corporate Bank, our Private Bank, our Investment Bank or our Asset Management division.\nTogether we can make a great impact for our clients home and abroad, securing their lasting success and financial security. \nDeutsche Bank is a leading global investment bank with a strong European network. Our Corporate Finance business provides the full range of advisory and financing products and services of a leading global investment bank. Our clients include large-cap and mid-cap corporates, financial institutions, governments, government agencies and financial sponsors. We recognize that selecting the right investment banking partner can be the key to a company’s success. Our relationships are enhanced by industry sector, country, and regional expertise, closely aligned to high-quality client solutions. We offer both buyside and sell side advisory services for mergers and acquisitions, restructuring advisory, debt and equity capital raising services and structured equity transactions. We can advise on innovative cross-border and regional transactions in the US, Europe, and Asia Pacific.\nAbout the Desk\nOur Fixed Income Trading Desk is one of the leading market makers in CHF bonds. We operate at the center of institutional flow trading, providing liquidity across the full spectrum from SSA/sub‑sovereigns to covered and corporate bonds. Also, the desk has the mandate for market making in Scandinavian Government bonds. Join us as an intern for a duration of 3-6 mon",
    "confidence": "",
    "checked_on": "2026-12-07",
    "kind": "stage",
    "location_class": "svizzera",
-   "duration_months": [],
+   "duration_months": [
+    3.0,
+    6.0
+   ],
    "duration_ok": null,
    "summer_ok": null,
    "relevance": "alta",
@@ -993,23 +928,28 @@
    "title": "Swiss Graduate Programme 2027_Private Bank (BLIS)",
    "location": "Zürich Prime Tower",
    "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Zrich-Prime-Tower/Swiss-Graduate-Programme-2027-Private-Bank--BLIS-_R0450493",
-   "published": null,
+   "published": "2026-10-22",
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
-   "period_text": "",
+   "period_text": "Partenza 2027",
    "process_text": "",
    "requirements": "",
-   "summary": "R0450493",
-   "description": "R0450493",
+   "summary": "Job Description: About the Programme: The Deutsche Bank Graduate Programme is a comprehensive programme designed to provide you with exposure to a range of fascinating projects and ongoing professional and technical trainings to develop the skills you need to grow your career.…",
+   "description": "Job Description:\nAbout the Programme:\nThe Deutsche Bank Graduate Programme is a comprehensive programme designed to provide you with exposure to a range of fascinating projects and ongoing professional and technical trainings to develop the skills you need to grow your career. You will feel supported by a network of mentors and peers.\nThroughout the 13-months Graduate Programme within Private Bank Business, Lending & Investment Solutions (PB BLIS), you will have the unique opportunity to learn about the Products of the business and contribute to their design and development thereby giving you a broad-based overview of all facets of the Private Bank. You will also have a chance to work alongside either Relationship or Investment Managers to have a better understanding of clients needs. By developing individual solutions, you can master your analytical, interpersonal and advisory skills and gain extensive experience in dealing with demanding clients, both internal and external. You will be trained by the best, evolve professionally and personally, as well as build a firm foundation for your career progression.\nYou already have a record of academic achievements, and you are eager to go on learning at the same intensive rate? You look forward working in a highly collaborative and diverse culture with some of the best minds in banking? Come and join us on this exciting journey!\nAbout the division: \nThe Private Bank combines Deutsche Bank’s private client’s business and its international business with private and commercial clients together with Wealth Management in a single division. In both the domestic German market and worldwide the Private Bank provides high-quality advice to over 20 million clients and a broad range of financial services in 19 countries – ranging from d",
    "confidence": "",
    "checked_on": "2026-12-07",
    "kind": "graduate",
    "location_class": "svizzera",
-   "duration_months": [],
+   "duration_months": [
+    12.0,
+    13.0
+   ],
    "duration_ok": null,
    "summer_ok": null,
-   "start_years": [],
+   "start_years": [
+    2027
+   ],
    "relevance": "alta",
    "verdict": "match",
    "reasons": [],
@@ -1025,24 +965,30 @@
    "title": "Switzerland IBCM Graduate 2027 (f/m/x)",
    "location": "Zürich Uraniastrasse 9",
    "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Zrich-Uraniastrasse-9/Switzerland-IBCM-Graduate-2027--f-m-x-_R0449975",
-   "published": null,
+   "published": "2026-11-11",
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
-   "period_text": "",
-   "process_text": "",
+   "period_text": "Partenza 2026 / 2027",
+   "process_text": "You'll find a wealth of helpful tools and information on our Employability Hub that will support you with your application, prepare for the assessment processes and adapt to a new working environment.",
    "requirements": "",
-   "summary": "R0449975",
-   "description": "R0449975",
+   "summary": "Job Description: About the programme Graduates are entry level, fulltime employees in the bank’s non-infrastructure divisions who join the bank’s Graduate Training programme. Employees are classified as graduates for a 12-24 month period post the start of the Graduate Training…",
+   "description": "Job Description:\nAbout the programme\nGraduates are entry level, fulltime employees in the bank’s non-infrastructure divisions who join the bank’s Graduate Training programme. Employees are classified as graduates for a 12-24 month period post the start of the Graduate Training programme. Graduates gain practical first-hand experience of the bank from experienced employees, developing skills in line with the bank's training program and learn about the inner workings of the bank and their specific divisions.\nThis is a rare opportunity to join Deutsche Bank’s Swiss Corporate Finance Team in Zurich as a full-time Investment Banking Analyst. As a career starter in Deutsche Bank’s Investment Bank (IB), you will be an important team member in the origination and execution of the bank’s corporate finance business.\nAbout the division\nOur Corporate Finance franchise provides the full range of integrated investment banking products and services for our clients across industries, including financial advisory in M&A, equity and debt capital markets transactions and leveraged buyouts.\nAs an Investment Banking Analyst in our Zurich office, you will contribute to the bank’s M&A execution and capital raising abilities while building our reputation in the Swiss market with the seamless execution of corporate finance transactions. As part of this role you will work with product and sector experts based across the globe, thereby gaining experience in a wide array of industries and products.\nYou will experience excellent financial and modelling training, gain hands-on learning experiences and develop skills in all major areas of investment banking with the aim of being able to execute large corporate transactions.\nWhat we look for\nUniversity degree (BSc or MSc), ideally in Banking, Finance,",
    "confidence": "",
    "checked_on": "2026-12-07",
    "kind": "graduate",
    "location_class": "svizzera",
-   "duration_months": [],
+   "duration_months": [
+    12.0,
+    24.0
+   ],
    "duration_ok": null,
    "summer_ok": null,
-   "start_years": [],
-   "relevance": "bassa",
+   "start_years": [
+    2026,
+    2027
+   ],
+   "relevance": "media",
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
@@ -1057,23 +1003,29 @@
    "title": "2027 Graduate Programme - DCM & Syndicate Analyst (f/m/x)",
    "location": "Zürich Uraniastrasse 9",
    "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Zrich-Uraniastrasse-9/XMLNAME-2027-Graduate-Programme---DCM---Syndicate-Analyst--f-m-x-_R0453097",
-   "published": null,
+   "published": "2026-12-03",
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
-   "period_text": "",
-   "process_text": "",
+   "period_text": "Partenza 2026 / 2027",
+   "process_text": "You'll find a wealth of helpful tools and information on our Employability Hub that will support you with your application, prepare for the assessment processes and adapt to a new working environment.",
    "requirements": "",
-   "summary": "R0453097",
-   "description": "R0453097",
+   "summary": "Job Description: About the programme Graduates are entry-level, full-time employees in the bank’s Investment Banking Division who join the bank’s Graduate Training programme. Employees are classified as graduates for a 12-24 month period post the start of the Graduate Training…",
+   "description": "Job Description:\nAbout the programme\nGraduates are entry-level, full-time employees in the bank’s Investment Banking Division who join the bank’s Graduate Training programme. Employees are classified as graduates for a 12-24 month period post the start of the Graduate Training programme. Graduates gain practical first-hand experience of the bank from experienced employees, developing skills in line with the bank’s training programme and learning about the inner workings of the bank and their specific divisions.\nThis is a rare opportunity to join Deutsche Bank’s growing Debt Capital Markets (DCM) and Swiss Franc Bond Syndicate team in Zurich as a full-time Analyst. As a graduate in Deutsche Bank’s Investment Bank (IB), you will be an important team member in the origination and execution of the IB’s Debt Capital Markets business.\nAbout the division\nOur Debt Capital Markets and Syndicate teams sit within Deutsche Bank’s Investment Bank, originating and executing a wide range of debt capital markets transactions (including bonds, loans and liability management products) for our corporate, financial institution and public sector clients.\nAs a DCM/Syndicate Analyst in our Zurich office, you will contribute to the origination and execution of capital raising transactions. You will help build our reputation in the Swiss market through the seamless execution of bond transactions. Working with local senior bankers, product experts and origination bankers around the globe will give you exposure to a wide range of markets and products.\nYou will receive excellent training and gain exposure to a variety of issuer types and a broad range of capital markets products. By supporting the team on numerous client pitches and fixed income transactions, you will develop hands-on experience a",
    "confidence": "",
    "checked_on": "2026-12-07",
    "kind": "graduate",
    "location_class": "svizzera",
-   "duration_months": [],
+   "duration_months": [
+    12.0,
+    24.0
+   ],
    "duration_ok": null,
    "summer_ok": null,
-   "start_years": [],
+   "start_years": [
+    2026,
+    2027
+   ],
    "relevance": "alta",
    "verdict": "match",
    "reasons": [],
@@ -1478,41 +1430,6 @@
    "duration_ok": null,
    "summer_ok": null,
    "relevance": "alta",
-   "verdict": "check",
-   "reasons": [
-    "sede da verificare",
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07"
-  },
-  {
-   "id": "83eea55cc5ec",
-   "source_id": "deutsche-bank",
-   "origin": "auto",
-   "company": "Deutsche Bank",
-   "category": "banca",
-   "title": "CFO Intern",
-   "location": "2 Locations",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/do-not-use-Mumbai-Nirlon-Knowledge-Pk-B1/CFO-Intern_R0415916",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "R0415916",
-   "description": "R0415916",
-   "confidence": "",
-   "checked_on": "2026-12-07",
-   "kind": "stage",
-   "location_class": "sconosciuta",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "bassa",
    "verdict": "check",
    "reasons": [
     "sede da verificare",
@@ -2216,18 +2133,6 @@
    "kind": "stage"
   },
   {
-   "id": "0f6e47d80172",
-   "company": "Citi",
-   "title": "Technology,  Production Support, Summer Analyst, Mississauga, Canada, 2027",
-   "location": "Mississauga Ontario Canada",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Technology---Production-Support--Summer-Analyst--Mississauga--Canada--2027_261003289",
-   "reasons": [
-    "sede fuori criteri (Mississauga Ontario Canada)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
    "id": "184d74f7e0ab",
    "company": "Citi",
    "title": "Banking, Financing, Summer Analyst, London - United Kingdom 2027",
@@ -2259,18 +2164,6 @@
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dublin--Ireland/Banking--Corporate-Banking--Summer-Analyst--Dublin---Ireland--2027_26994909",
    "reasons": [
     "sede fuori criteri (Dublin  Ireland)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "ba151e1e554d",
-   "company": "Citi",
-   "title": "Technology, Application Development, Summer Analyst, Mississauga, Canada, 2027",
-   "location": "Mississauga Ontario Canada",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Technology--Application-Development--Summer-Analyst--Mississauga--Canada--2027_261003301",
-   "reasons": [
-    "sede fuori criteri (Mississauga Ontario Canada)"
    ],
    "origin": "auto",
    "kind": "stage"
@@ -2403,6 +2296,30 @@
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/US-Consumer-Cards-Summer-Analyst--New-York---USA-2027_261006875",
    "reasons": [
     "sede fuori criteri (New York New York United States)"
+   ],
+   "origin": "auto",
+   "kind": "stage"
+  },
+  {
+   "id": "11c7aa1fcfd7",
+   "company": "Citi",
+   "title": "U.S. Consumer Cards Summer Analyst, Jacksonville, FL - USA 2027",
+   "location": "Jacksonville Florida United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jacksonville-Florida-United-States/US-Consumer-Cards-Summer-Analyst--Jacksonville--FL---USA-2027_261006881",
+   "reasons": [
+    "sede fuori criteri (Jacksonville Florida United States)"
+   ],
+   "origin": "auto",
+   "kind": "stage"
+  },
+  {
+   "id": "ee0a2e53ee62",
+   "company": "Citi",
+   "title": "U.S. Consumer Cards Summer Analyst, Wilmington, DE - USA 2026",
+   "location": "Wilmington Delaware United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Wilmington-Delaware-United-States/US-Consumer-Cards-Summer-Analyst--Wilmington--DE---USA-2026_261006863",
+   "reasons": [
+    "sede fuori criteri (Wilmington Delaware United States)"
    ],
    "origin": "auto",
    "kind": "stage"
@@ -3004,18 +2921,6 @@
    "kind": ""
   },
   {
-   "id": "11c7aa1fcfd7",
-   "company": "Citi",
-   "title": "U.S. Consumer Cards Summer Analyst, Jacksonville, FL - USA 2027",
-   "location": "Jacksonville Florida United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jacksonville-Florida-United-States/US-Consumer-Cards-Summer-Analyst--Jacksonville--FL---USA-2027_261006881",
-   "reasons": [
-    "sede fuori criteri (Jacksonville Florida United States)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
    "id": "c851921f4a69",
    "company": "Citi",
    "title": "U.S. Consumer Cards Summer Leadership Associate, New York, NY - USA 2027",
@@ -3027,18 +2932,6 @@
    ],
    "origin": "auto",
    "kind": ""
-  },
-  {
-   "id": "ee0a2e53ee62",
-   "company": "Citi",
-   "title": "U.S. Consumer Cards Summer Analyst, Wilmington, DE - USA 2026",
-   "location": "Wilmington Delaware United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Wilmington-Delaware-United-States/US-Consumer-Cards-Summer-Analyst--Wilmington--DE---USA-2026_261006863",
-   "reasons": [
-    "sede fuori criteri (Wilmington Delaware United States)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
   },
   {
    "id": "57dba23fc0ba",
@@ -3152,6 +3045,19 @@
    "reasons": [
     "non è uno stage né un graduate programme",
     "sede fuori criteri (Tucson Arizona United States)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
+   "id": "54d26e369b8a",
+   "company": "Citi",
+   "title": "Customer Service Advocate - Train On-Site Home Office Program - Salary up to $21/hour",
+   "location": "Jacksonville Florida United States",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jacksonville-Florida-United-States/Customer-Service-Advocate---Train-On-Site-Home-Office-Program---Salary-up-to--21-hour_261014963",
+   "reasons": [
+    "non è uno stage né un graduate programme",
+    "sede fuori criteri (Jacksonville Florida United States)"
    ],
    "origin": "auto",
    "kind": ""
@@ -3290,19 +3196,6 @@
    "title": "Officer - HR Benefits Analyst 1, Philippines (Hybrid)",
    "location": "Taguig  Philippines",
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Officer---HR-Benefits-Analyst-1--Philippines--Hybrid-_25821211",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Taguig  Philippines)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "b077e6a0c087",
-   "company": "Citi",
-   "title": "Officer - HR Benefits Analyst 1, Philippines (Hybrid)",
-   "location": "Taguig  Philippines",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Officer---HR-Benefits-Analyst-1--Philippines--Hybrid-_25821219",
    "reasons": [
     "non è uno stage né un graduate programme",
     "sede fuori criteri (Taguig  Philippines)"
@@ -3584,10 +3477,9 @@
    "id": "18e42ca644c4",
    "company": "Citi",
    "title": "Early Career Program Manager - Assistant Vice President",
-   "location": "Chennai Tamil Nadu India, Pune Maharashtra India",
+   "location": "2 Locations",
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Chennai-Tamil-Nadu-India/Early-Career-Program-Manager---Assistant-Vice-President_261011644",
    "reasons": [
-    "sede fuori criteri (Chennai Tamil Nadu India, Pune Maharashtra India)",
     "richiede esperienza: non è un programma per neolaureati"
    ],
    "origin": "auto",
@@ -3786,18 +3678,6 @@
    "kind": "graduate"
   },
   {
-   "id": "a1b9c1f4a563",
-   "company": "Citi",
-   "title": "Banking, Investment Banking, Full Time Analyst, Stockholm – Sweden 2027",
-   "location": "Stockholm  Sweden",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Stockholm--Sweden/Banking--Investment-Banking--Full-Time-Analyst--Stockholm---Sweden-2027_26993432",
-   "reasons": [
-    "sede fuori criteri (Stockholm  Sweden)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
    "id": "d7c2e81e042d",
    "company": "Citi",
    "title": "Markets – Sales and Trading, Full Time Analyst, Singapore - 2027",
@@ -3810,13 +3690,13 @@
    "kind": "graduate"
   },
   {
-   "id": "4230d8bd9cd8",
+   "id": "a1b9c1f4a563",
    "company": "Citi",
-   "title": "Technology, Application Development, Full Time Analyst, Mississauga, Canada, 2027",
-   "location": "Mississauga Ontario Canada",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Technology--Application-Development--Full-Time-Analyst--Mississauga--Canada--2027_261003395",
+   "title": "Banking, Investment Banking, Full Time Analyst, Stockholm – Sweden 2027",
+   "location": "Stockholm  Sweden",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Stockholm--Sweden/Banking--Investment-Banking--Full-Time-Analyst--Stockholm---Sweden-2027_26993432",
    "reasons": [
-    "sede fuori criteri (Mississauga Ontario Canada)"
+    "sede fuori criteri (Stockholm  Sweden)"
    ],
    "origin": "auto",
    "kind": "graduate"
@@ -3904,6 +3784,18 @@
    ],
    "origin": "auto",
    "kind": "stage"
+  },
+  {
+   "id": "acad7bc6ea49",
+   "company": "Citi",
+   "title": "国内新卒採用本選考 オペレーション部門（沖縄） フルタイム アナリスト (28卒) / Operations, Full-Time Analyst, Okinawa - Japan (Class of 2028)",
+   "location": "Naha-shi Tokyo Japan",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Naha-shi-Tokyo-Japan/-------28----Operations--Full-Time-Analyst--Okinawa---Japan--Class-of-2028-_261011586",
+   "reasons": [
+    "sede fuori criteri (Naha-shi Tokyo Japan)"
+   ],
+   "origin": "auto",
+   "kind": "graduate"
   },
   {
    "id": "27f3eab3fc77",
@@ -4086,6 +3978,30 @@
    "kind": ""
   },
   {
+   "id": "269b9a0f05e8",
+   "company": "Deutsche Bank",
+   "title": "Internship Private Equity, Club Deal Team (f/m/x)",
+   "location": "Milano Via Turati 25-27",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship-Private-Equity--Club-Deal--Team--f-m-x-_R0435115",
+   "reasons": [
+    "durata oltre i 3 mesi: 6 mesi"
+   ],
+   "origin": "auto",
+   "kind": "stage"
+  },
+  {
+   "id": "3f6c92b5fdd3",
+   "company": "Deutsche Bank",
+   "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
+   "location": "Milano Via Turati 25-27",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455356",
+   "reasons": [
+    "durata oltre i 3 mesi: 6/6 mesi"
+   ],
+   "origin": "auto",
+   "kind": "stage"
+  },
+  {
    "id": "7d7044323dec",
    "company": "Deutsche Bank",
    "title": "2027 Summer Internship - Client Coverage (Xtrackers + Private Wealth Sales) - Hong Kong SAR",
@@ -4207,6 +4123,18 @@
    ],
    "origin": "auto",
    "kind": ""
+  },
+  {
+   "id": "83eea55cc5ec",
+   "company": "Deutsche Bank",
+   "title": "CFO Intern",
+   "location": "(do not use) Mumbai Nirlon Knowledge Pk B1, Pune - Business Bay",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/do-not-use-Mumbai-Nirlon-Knowledge-Pk-B1/CFO-Intern_R0415916",
+   "reasons": [
+    "sede fuori criteri ((do not use) Mumbai Nirlon Knowledge Pk B1, Pune - Business Bay)"
+   ],
+   "origin": "auto",
+   "kind": "stage"
   },
   {
    "id": "e4dcfe19a19d",
@@ -5115,11 +5043,11 @@
    "kind": ""
   },
   {
-   "id": "75341a5179a2",
+   "id": "7a6089e6ba74",
    "company": "Deutsche Bank",
-   "title": "Trading Quantitative Strategist Senior Analyst",
+   "title": "Regulatory Reporting Data Management Lead – Assistant Vice President",
    "location": "New York, 1 Columbus Circle",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/New-York-1-Columbus-Circle/Trading-Quantitative-Strategist-Senior-Analyst_R0460556",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/New-York-1-Columbus-Circle/Data-Analyst---Data-Divisional-Office--Risk--Finance--Treasury----Assistant-Vice-President_R0427551-1",
    "reasons": [
     "non è uno stage né un graduate programme",
     "sede fuori criteri (New York, 1 Columbus Circle)"
@@ -5128,11 +5056,11 @@
    "kind": ""
   },
   {
-   "id": "7a6089e6ba74",
+   "id": "75341a5179a2",
    "company": "Deutsche Bank",
-   "title": "Regulatory Reporting Data Management Lead – Assistant Vice President",
+   "title": "Trading Quantitative Strategist Senior Analyst",
    "location": "New York, 1 Columbus Circle",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/New-York-1-Columbus-Circle/Data-Analyst---Data-Divisional-Office--Risk--Finance--Treasury----Assistant-Vice-President_R0427551-1",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/New-York-1-Columbus-Circle/Trading-Quantitative-Strategist-Senior-Analyst_R0460556",
    "reasons": [
     "non è uno stage né un graduate programme",
     "sede fuori criteri (New York, 1 Columbus Circle)"
@@ -5283,14 +5211,14 @@
    "kind": ""
   },
   {
-   "id": "752fe39e2c64",
+   "id": "74c85500d07a",
    "company": "Deutsche Bank",
-   "title": "Information Security Analyst (f/m/x)",
-   "location": "Bucharest, 6A Dimitrie Pompeiu Blvd",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Bucharest-6A-Dimitrie-Pompeiu-Blvd/Information-Security-Analyst--f-m-x-_R0409553",
+   "title": "Information Security Analyst - Assistant Vice President",
+   "location": "Jacksonville, 5201 Gate Parkway",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Jacksonville-5201-Gate-Parkway/Information-Security-Analyst---Assistant-Vice-President_R0460061",
    "reasons": [
     "non è uno stage né un graduate programme",
-    "sede fuori criteri (Bucharest, 6A Dimitrie Pompeiu Blvd)"
+    "sede fuori criteri (Jacksonville, 5201 Gate Parkway)"
    ],
    "origin": "auto",
    "kind": ""
@@ -5322,6 +5250,19 @@
    "kind": ""
   },
   {
+   "id": "752fe39e2c64",
+   "company": "Deutsche Bank",
+   "title": "Information Security Analyst (f/m/x)",
+   "location": "Bucharest, 6A Dimitrie Pompeiu Blvd",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Bucharest-6A-Dimitrie-Pompeiu-Blvd/Information-Security-Analyst--f-m-x-_R0409553",
+   "reasons": [
+    "non è uno stage né un graduate programme",
+    "sede fuori criteri (Bucharest, 6A Dimitrie Pompeiu Blvd)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
    "id": "d8094bdcb5ce",
    "company": "Deutsche Bank",
    "title": "Operations Analyst, NCT",
@@ -5343,19 +5284,6 @@
    "reasons": [
     "non è uno stage né un graduate programme",
     "sede fuori criteri (Pune - Margarpatta)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "c3f169fabdc9",
-   "company": "Deutsche Bank",
-   "title": "Operations Analyst, NCT",
-   "location": "Jaipur",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Jaipur/Operations-Analyst--NCT_R0454055",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Jaipur)"
    ],
    "origin": "auto",
    "kind": ""
@@ -5993,7 +5921,8 @@
    "location": "Zurich",
    "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Strategic-Pricing---Product-Management-Intern-100---f-m-d-----Fixed-Term-Contract-of-6-12-months-_r-20118",
    "reasons": [
-    "durata oltre i 3 mesi: 6/12 mesi"
+    "durata oltre i 3 mesi: 6/12 mesi",
+    "partenza non estiva"
    ],
    "origin": "auto",
    "kind": "stage"
@@ -6776,18 +6705,6 @@
    "kind": ""
   },
   {
-   "id": "db20d3fa1370",
-   "company": "Julius Baer",
-   "title": "Senior Sourcing Lead - Information Technology & Telecom 80-100% (Zurich) (f/m/d)",
-   "location": "Zurich",
-   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Senior-Sourcing-Lead---Information-Technology---Telecom-80-100---Zurich---f-m-d-_r-20368",
-   "reasons": [
-    "non è uno stage né un graduate programme"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
    "id": "3c81c90e6bc0",
    "company": "Julius Baer",
    "title": "Lawyer with a focus on wealth planning, LATAM, Zürich, 100% (f/m/d)",
@@ -6805,6 +6722,18 @@
    "title": "Senior Onboarding & Client Lifecycle Management Specialist - Institutional Clients 100% (f/m/d)",
    "location": "Zurich",
    "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Senior-Onboarding---Client-Lifecycle-Management-Specialist---Institutional-Clients-100---f-m-d-_r-20468-2",
+   "reasons": [
+    "non è uno stage né un graduate programme"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
+   "id": "db20d3fa1370",
+   "company": "Julius Baer",
+   "title": "Senior Sourcing Lead - Information Technology & Telecom 80-100% (Zurich) (f/m/d)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Senior-Sourcing-Lead---Information-Technology---Telecom-80-100---Zurich---f-m-d-_r-20368",
    "reasons": [
     "non è uno stage né un graduate programme"
    ],
@@ -9898,7 +9827,7 @@
    "opens_hint": null,
    "count": 10,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "ok"
   },
   {
@@ -9913,7 +9842,7 @@
    "opens_hint": null,
    "count": 8,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "ok"
   },
   {
@@ -9928,7 +9857,7 @@
    "opens_hint": null,
    "count": 15,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "ok"
   },
   {
@@ -9943,7 +9872,7 @@
    "opens_hint": null,
    "count": 14,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "ok"
   },
   {
@@ -9958,7 +9887,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "ok"
   },
   {
@@ -9973,7 +9902,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "ok"
   },
   {
@@ -9988,7 +9917,7 @@
    "opens_hint": "Stage estivi di circa 10 settimane con partenza a luglio; candidature fino a fine marzo (dalla pagina ufficiale).",
    "count": 108,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "ok"
   },
   {
@@ -10003,7 +9932,7 @@
    "opens_hint": null,
    "count": 23,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "ok"
   },
   {
@@ -10018,7 +9947,7 @@
    "opens_hint": null,
    "count": 31,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "ok"
   },
   {
@@ -10033,7 +9962,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10048,7 +9977,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10063,7 +9992,7 @@
    "opens_hint": "Candidature per le partenze di luglio e settembre: tra gennaio e marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10078,7 +10007,7 @@
    "opens_hint": "Recruiting a marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10093,7 +10022,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10108,7 +10037,7 @@
    "opens_hint": "Candidature dal 5 al 15 novembre 2026 (per la partenza di marzo).",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10123,7 +10052,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10138,7 +10067,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10153,7 +10082,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10168,7 +10097,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10183,7 +10112,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10198,7 +10127,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10213,7 +10142,7 @@
    "opens_hint": null,
    "count": 15,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "ok"
   },
   {
@@ -10228,7 +10157,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10243,7 +10172,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10258,7 +10187,7 @@
    "opens_hint": null,
    "count": 147,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "ok"
   },
   {
@@ -10273,7 +10202,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10286,9 +10215,9 @@
    "verified": false,
    "note": "Esistono annunci Summer Analyst 2027 a Zurigo e Ginevra (anche 10 settimane a Ginevra), ma le pagine non erano apribili dallo scraper: controllare a mano. Collegamento Workday sperimentale aggiunto il 5 dicembre 2026: se in Fonti compare un errore, la fonte va controllata a mano.",
    "opens_hint": null,
-   "count": 163,
+   "count": 161,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "ok"
   },
   {
@@ -10303,7 +10232,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10318,7 +10247,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10333,7 +10262,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10348,7 +10277,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10363,7 +10292,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10378,7 +10307,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10393,7 +10322,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10408,7 +10337,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10423,7 +10352,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10438,7 +10367,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10453,7 +10382,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10468,7 +10397,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10483,7 +10412,7 @@
    "opens_hint": null,
    "count": 35,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "ok"
   },
   {
@@ -10498,7 +10427,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10513,7 +10442,7 @@
    "opens_hint": null,
    "count": 79,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "ok"
   },
   {
@@ -10528,7 +10457,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10543,7 +10472,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10558,7 +10487,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10573,7 +10502,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10588,7 +10517,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10603,7 +10532,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10618,7 +10547,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   },
   {
@@ -10633,7 +10562,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-07T12:19:43Z",
+   "checked_at": "2026-12-07T15:26:07Z",
    "run": "manuale"
   }
  ],
@@ -10866,6 +10795,7 @@
   "53e48e0d6f79",
   "54510947065e",
   "54ccedf67d03",
+  "54d26e369b8a",
   "555c26dbc116",
   "55dbd0fbe33e",
   "565108cc9717",
@@ -10935,6 +10865,7 @@
   "73d0821a42cd",
   "743ccc44c535",
   "7481b768ca66",
+  "74c85500d07a",
   "752fe39e2c64",
   "75341a5179a2",
   "758480fe8dda",
@@ -11089,6 +11020,7 @@
   "ac2154593a1c",
   "ac7afe8ada26",
   "ac946031d702",
+  "acad7bc6ea49",
   "acf3952063c2",
   "ad1edecac290",
   "ad2d492084cc",
