@@ -1,5 +1,5 @@
 {
- "_comment": "Fonti ufficiali monitorate. type = greenhouse | lever | recruitee | workday | smartrecruiters | workable | ashby | html_links | manual. Le fonti 'manual' non vengono lette dallo scraper: compaiono nella scheda Fonti come elenco di pagine da controllare a mano. Per aggiungere una fonte basta copiare una riga. verified=true significa che il 20-21 ottobre 2026 la pagina o l'API ha risposto con dati reali. Parametri utili: html_links.link_pattern (regex sul percorso dei link agli annunci), workday.searches (più ricerche), assume_months (durata tipica della fonte, usata solo se l'annuncio non la indica).",
+ "_comment": "Fonti ufficiali monitorate. type = greenhouse | lever | recruitee | workday | smartrecruiters | workable | ashby | html_links | manual. Le fonti 'manual' non vengono lette dallo scraper: compaiono nella scheda Fonti come elenco di pagine da controllare a mano. Per aggiungere una fonte basta copiare una riga. verified=true significa che il 20-21 ottobre 2026 la pagina o l'API ha risposto con dati reali. Parametri utili: html_links.link_pattern (regex sul percorso dei link agli annunci), workday.searches (più ricerche), assume_months (durata tipica della fonte, usata solo se l'annuncio non la indica). Le offerte possono essere stage (kind=stage) o graduate programme (kind=graduate): lo scraper le distingue dal titolo. html_links accetta anche params.urls (più pagine di elenco).",
  "sources": [
   {
    "id": "scalapay",
@@ -47,10 +47,14 @@
    "city": "Milano",
    "type": "html_links",
    "params": {
-    "url": "https://jobs.intesasanpaolo.com/search/?q=stage",
     "link_pattern": "^/job/",
     "limit": 40,
-    "assume_months": 6
+    "assume_months": 6,
+    "urls": [
+     "https://jobs.intesasanpaolo.com/search/?q=stage",
+     "https://jobs.intesasanpaolo.com/search/?q=graduate",
+     "https://jobs.intesasanpaolo.com/search/?q=talent"
+    ]
    },
    "careers_url": "https://jobs.intesasanpaolo.com/search/?q=stage",
    "verified": true,
@@ -96,7 +100,11 @@
     "site": "External",
     "searches": [
      "intern",
-     "summer"
+     "summer",
+     "graduate",
+     "trainee",
+     "analyst program",
+     "full time analyst"
     ]
    },
    "careers_url": "https://www.juliusbaer.com/en/careers/career-starters/internships/",
@@ -113,7 +121,14 @@
    "params": {
     "host": "lgtcp.wd502.myworkdayjobs.com",
     "tenant": "lgtcp",
-    "site": "lgtcpcurrentvacancies"
+    "site": "lgtcpcurrentvacancies",
+    "searches": [
+     "intern",
+     "graduate",
+     "trainee",
+     "analyst program",
+     "full time analyst"
+    ]
    },
    "careers_url": "https://www.lgtcp.com/jobs",
    "verified": false,
@@ -137,7 +152,11 @@
      "internship Geneva",
      "internship Lugano",
      "internship Milan",
-     "summer analyst"
+     "summer analyst",
+     "graduate",
+     "trainee",
+     "analyst program",
+     "full time analyst"
     ]
    }
   },
@@ -315,7 +334,11 @@
      "internship Geneva",
      "internship Lugano",
      "internship Milan",
-     "summer analyst"
+     "summer analyst",
+     "graduate",
+     "trainee",
+     "analyst program",
+     "full time analyst"
     ]
    }
   },
@@ -347,7 +370,11 @@
      "internship Geneva",
      "internship Lugano",
      "internship Milan",
-     "summer analyst"
+     "summer analyst",
+     "graduate",
+     "trainee",
+     "analyst program",
+     "full time analyst"
     ]
    }
   },

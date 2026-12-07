@@ -39,9 +39,42 @@ CLOSE_AFTER_DAYS = 3  # giorni di assenza prima di considerare chiusa un'offerta
 
 INTERN_RE = re.compile(
     r"\b(intern|interns|internship|internships|stage|stages|stagista|stagiaire|praktikum|praktikant|"
-    r"summer analyst|summer associate|summer program(?:me)?|summer placement|werkstudent)\b",
+    r"summer analyst|summer associate|summer program(?:me)?|summer placement|werkstudent|"
+    r"tirocinio|tirocini|tirocinante)\b",
     re.I,
 )
+# graduate programme e percorsi d'ingresso per neolaureati (contratto a tempo pieno, di solito 12-24 mesi)
+GRAD_RE = re.compile(
+    r"\b(graduates?|trainee(?:ship)?s?|traineeprogramm\w*|management trainee|neolaureat\w*|"
+    r"(?:full[- ]time|new|campus|graduate)\s+analysts?|analyst\s+(?:program(?:me)?|class|development)|"
+    r"associate\s+program(?:me)?|rotational\s+(?:program(?:me)?|analyst|scheme)|early\s+careers?\s+program(?:me)?|"
+    r"(?:young|junior)\s+(?:talent|professional)s?\s+program(?:me)?|talent\s+program(?:me)?|career\s+starter|"
+    r"programma\s+(?:graduate|giovani|trainee)|berufseinst\w*|hochschulabsolvent\w*|absolvent\w*|einsteigerprogramm\w*|"
+    r"jeunes?\s+diplômé\w*)\b",
+    re.I,
+)
+START_RE = re.compile(
+    r"(?:(?:start(?:s|ing)?|intake|class of|cohort|beginning|inizio|partenza|einstieg|eintritt|ab|from|dal)\b[^.\n]{0,40}?"
+    r"|(?:january|february|march|april|may|june|july|august|september|october|november|december|autumn|fall|spring|"
+    r"gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre|autunno|"
+    r"januar|februar|märz|juni|juli|oktober|dezember|herbst)\s+)(20[2-3]\d)",
+    re.I,
+)
+
+
+def job_kind(title: str, commitment: str = "") -> str:
+    """"stage" per gli stage, "graduate" per i graduate programme, "" per tutto il resto.
+    Se compaiono entrambe le parole (es. "Graduate Internship") vince lo stage."""
+    text = f"{title} {commitment}"
+    if INTERN_RE.search(text):
+        return "stage"
+    if GRAD_RE.search(text):
+        return "graduate"
+    return ""
+
+
+def is_target(text: str) -> bool:
+    return bool(INTERN_RE.search(text) or GRAD_RE.search(text))
 LUGANO_RE = re.compile(r"\b(lugano|ticino|bellinzona|locarno|chiasso|mendrisio|massagno|paradiso|manno)\b", re.I)
 MILANO_RE = re.compile(r"\b(milan|milano|mailand)\b", re.I)
 CH_RE = re.compile(
@@ -184,8 +217,8 @@ def season_ok(text: str) -> bool | None:
 
 
 def location_class(location: str) -> str:
-    if not location.strip():
-        return "sconosciuta"
+    if not location.strip() or re.match(r"^\s*\d+\s+(?:locations?|sedi|standorte)\s*$", location, re.I):
+        return "sconosciuta"  # Workday: "2 Locations" finché non si legge il dettaglio
     if LUGANO_RE.search(location):
         return "lugano"
     if MILANO_RE.search(location):
@@ -248,6 +281,9 @@ def classify(raw: dict) -> dict:
     months = parse_durations(blob)
     if raw.get("duration_text"):
         months = parse_durations(raw["duration_text"], require_context=False) or months
+    kind = raw.get("kind") or ("stage" if raw.get("force_intern") else job_kind(title, raw.get("commitment", "")))
+    if kind == "graduate":
+        return classify_graduate(raw, title, location, description, explicit, blob, months)
     d_ok = duration_ok(months)
     assumed = False
     if d_ok is None and not months and raw.get("assume_months"):
@@ -256,11 +292,11 @@ def classify(raw: dict) -> dict:
         d_ok = duration_ok(months)
     s_ok = season_ok(" ".join(filter(None, [title, explicit, description[:3000]])))
     loc = location_class(location)
-    is_intern = bool(INTERN_RE.search(title) or INTERN_RE.search(raw.get("commitment", "")) or raw.get("force_intern"))
+    is_intern = kind == "stage"
 
     excluded = []
     if not is_intern:
-        excluded.append("non è uno stage")
+        excluded.append("non è uno stage né un graduate programme")
     if loc == "fuori":
         excluded.append(f"sede fuori criteri ({location})")
     if d_ok is False:
@@ -279,10 +315,37 @@ def classify(raw: dict) -> dict:
 
     verdict = "excluded" if excluded else ("match" if not unknown else "check")
     return {
+        "kind": "stage" if is_intern else "",
         "location_class": loc,
         "duration_months": sorted(set(months)),
         "duration_ok": d_ok,
         "summer_ok": s_ok,
+        "relevance": "media" if raw.get("category") == "tech" else relevance(title, description, raw.get("category", "")),
+        "verdict": verdict,
+        "reasons": excluded if excluded else unknown,
+    }
+
+
+def classify_graduate(raw: dict, title: str, location: str, description: str, explicit: str, blob: str, months: list[float]) -> dict:
+    """Graduate programme: contano la sede (Svizzera o Milano) e che sia un ruolo d'ingresso.
+    Durata e periodo estivo non si applicano; l'anno di partenza viene solo mostrato."""
+    loc = location_class(location)
+    starts = sorted({int(y) for y in START_RE.findall(" ".join(filter(None, [title, explicit, description[:4000]])))})
+    excluded, unknown = [], []
+    if loc == "fuori":
+        excluded.append(f"sede fuori criteri ({location})")
+    if re.search(r"\b(experienced|senior|lateral|vice president|director|\d+\+?\s*years? of (?:professional )?experience)\b", title, re.I):
+        excluded.append("richiede esperienza: non è un programma per neolaureati")
+    if loc == "sconosciuta":
+        unknown.append("sede da verificare")
+    verdict = "excluded" if excluded else ("match" if not unknown else "check")
+    return {
+        "kind": "graduate",
+        "location_class": loc,
+        "duration_months": sorted(set(months)),
+        "duration_ok": None,
+        "summer_ok": None,
+        "start_years": starts,
         "relevance": "media" if raw.get("category") == "tech" else relevance(title, description, raw.get("category", "")),
         "verdict": verdict,
         "reasons": excluded if excluded else unknown,
@@ -493,8 +556,8 @@ def fetch_workday(src: dict) -> list[dict]:
             time.sleep(2)
     # dettaglio solo per gli annunci che sembrano stage: descrizione completa, sede, data di pubblicazione
     for item in out:
-        if not INTERN_RE.search(item["title"]):
-            continue
+        if not is_target(item["title"]) or location_class(item["location"] or "") == "fuori":
+            continue  # il dettaglio serve solo per gli annunci che possono rientrare nei criteri
         try:
             time.sleep(2)
             info = json.loads(http_get(f"https://{host}/wday/cxs/{tenant}/{site}{item['ext_id']}", headers={k: v for k, v in jh.items() if k != "Content-Type"}))
@@ -534,7 +597,7 @@ def fetch_smartrecruiters(src: dict) -> list[dict]:
         if offset >= data.get("totalFound", 0):
             break
     for item in out:
-        if not (INTERN_RE.search(item["title"]) or INTERN_RE.search(item["commitment"])):
+        if not (is_target(item["title"]) or is_target(item["commitment"])):
             continue
         try:
             time.sleep(0.5)
@@ -605,7 +668,7 @@ def is_job_link(href: str, text: str, list_url: str, pattern: str = "") -> bool:
     if href_p.netloc == list_p.netloc and href_p.path == list_p.path:
         return False  # stessa pagina con altri parametri
     path = parse.unquote(href_p.path)
-    return bool(INTERN_RE.search(text) or INTERN_RE.search(path))
+    return is_target(text) or is_target(path)
 
 
 def location_from_url(url: str) -> str:
@@ -621,20 +684,24 @@ def location_from_url(url: str) -> str:
 
 
 def fetch_html_links(src: dict) -> list[dict]:
+    """Legge una o più pagine di elenco (params.url oppure params.urls) e ne estrae i link agli annunci."""
     p = src["params"]
-    url = p["url"]
-    if not allowed_by_robots(url):
-        raise Blocked("robots.txt non consente l'accesso automatico")
-    page = http_get(url)
+    urls = p.get("urls") or [p["url"]]
     seen, items = set(), []
-    for href, text in extract_links(page, url):
-        href = href.split("#")[0]
-        if href in seen or not is_job_link(href, text, url, p.get("link_pattern", "")):
-            continue
-        if not INTERN_RE.search(text + " " + parse.unquote(href)):
-            continue
-        seen.add(href)
-        items.append((href, text))
+    for url in urls:
+        if not allowed_by_robots(url):
+            raise Blocked("robots.txt non consente l'accesso automatico")
+        page = http_get(url)
+        for href, text in extract_links(page, url):
+            href = href.split("#")[0]
+            if href in seen or not is_job_link(href, text, url, p.get("link_pattern", "")):
+                continue
+            if not is_target(text + " " + parse.unquote(href)):
+                continue
+            seen.add(href)
+            items.append((href, text))
+        if len(urls) > 1:
+            time.sleep(1)
     out = []
     for href, text in items[: p.get("limit", 40)]:
         item = {"title": text or "Stage", "location": location_from_url(href), "url": href,
@@ -701,6 +768,8 @@ def build_offer(raw: dict, src: dict, origin: str, today: str) -> dict:
     assume = (src.get("params") or {}).get("assume_months")
     offer.update(classify({**raw, "title": offer["title"], "location": offer["location"], "description": description,
                            "assume_months": raw.get("assume_months") or assume}))
+    if offer.get("kind") == "graduate" and not offer["period_text"] and offer.get("start_years"):
+        offer["period_text"] = "Partenza " + " / ".join(str(y) for y in offer["start_years"])
     return offer
 
 
@@ -758,7 +827,7 @@ def run(offline: bool, today: str | None = None) -> dict:
         src = src_by_id.get(lead.get("source_id"), {"id": lead.get("source_id", "manuale"), "name": lead["company"], "category": lead.get("category", "altro")})
         src = {**src, "category": lead.get("category", src.get("category", "altro")), "name": lead["company"]}
         key = lead.get("key") or lead["url"] + "|" + lead.get("location", "")
-        o = build_offer({**lead, "ext_id": key}, src, "manuale", today)
+        o = build_offer({**lead, "ext_id": key}, src, "manuale", today)  # lead["kind"] = "graduate" per i programmi
         (excluded if o["verdict"] == "excluded" else offers)[o["id"]] = o
 
     today_d = dt.date.fromisoformat(today)
@@ -798,7 +867,7 @@ def run(offline: bool, today: str | None = None) -> dict:
         "generated_at": now,
         "offers": sorted(offers.values(), key=lambda o: (o["deadline"] or "9999", {"lugano": 0, "milano": 1, "svizzera": 2}.get(o["location_class"], 3), o["company"])),
         "excluded": [
-            {k: o[k] for k in ("id", "company", "title", "location", "url", "reasons", "origin")}
+            {k: o.get(k, "") for k in ("id", "company", "title", "location", "url", "reasons", "origin", "kind")}
             for o in sorted(excluded.values(), key=lambda o: o["company"])
         ],
         "closed": closed,
@@ -812,11 +881,14 @@ def run(offline: bool, today: str | None = None) -> dict:
 def write_notification(result: dict, path: Path, site_url: str, mention: str) -> bool:
     new = set(result["new_ids"])
     fresh = [o for o in result["offers"] if o["id"] in new and o["relevance"] != "bassa"]
-    matches = [o for o in fresh if o["verdict"] == "match"]
+    stage = [o for o in fresh if o.get("kind", "stage") != "graduate"]
+    grads = [o for o in fresh if o.get("kind") == "graduate"]
+    matches = [o for o in stage if o["verdict"] == "match"]
     # "da verificare" entra nell'avviso solo se almeno sede o periodo sono già noti come compatibili:
     # un annuncio di cui non si sa nulla resta nella dashboard senza generare una notifica
-    checks = [o for o in fresh if o["verdict"] == "check" and (o["location_class"] != "sconosciuta" or o["summer_ok"])]
-    if not (matches or checks):
+    checks = [o for o in stage if o["verdict"] == "check" and (o["location_class"] != "sconosciuta" or o["summer_ok"])]
+    grad_ok = [o for o in grads if o["verdict"] == "match"]
+    if not (matches or checks or grad_ok):
         if path.exists():
             path.unlink()
         return False
@@ -829,13 +901,16 @@ def write_notification(result: dict, path: Path, site_url: str, mention: str) ->
 
     lines = []
     if mention:
-        lines.append(f"@{mention} ci sono nuove offerte di stage.\n")
+        lines.append(f"@{mention} ci sono nuove offerte di stage o graduate programme.\n")
     if matches:
         lines.append("### Corrispondono ai criteri")
         lines += [line(o) for o in matches]
     if checks:
         lines.append("\n### Da verificare")
         lines += [line(o) for o in checks]
+    if grad_ok:
+        lines.append("\n### Graduate programme")
+        lines += [line(o) for o in grad_ok]
     if site_url:
         lines.append(f"\nDashboard: {site_url}")
     path.parent.mkdir(parents=True, exist_ok=True)

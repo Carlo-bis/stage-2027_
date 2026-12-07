@@ -39,3 +39,7 @@ cd site && python3 -m http.server        # anteprima locale
 ```
 
 Le fonti sono in `data/sources.json`, le offerte trovate a mano in `data/manual_leads.json`. La libreria `docx` (MIT) è inclusa in `site/assets/vendor`.
+
+## Graduate programme
+
+Oltre agli stage, lo scraper riconosce i graduate programme (graduate, trainee, analyst program, neolaureati…) sulle stesse fonti. Per loro vale solo il criterio della sede (Svizzera o Milano): durata e periodo estivo non si applicano. Compaiono nella scheda **Graduate** del sito e in una sezione dedicata degli avvisi. I programmi trovati a mano sono in `data/manual_leads.json` con `"kind": "graduate"`.

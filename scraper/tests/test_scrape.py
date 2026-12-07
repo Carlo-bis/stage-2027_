@@ -155,6 +155,50 @@ class HtmlLinksTests(unittest.TestCase):
         self.assertEqual(r["verdict"], "match")
 
 
+class GraduateTests(unittest.TestCase):
+    def test_kind(self):
+        k = scrape.job_kind
+        self.assertEqual(k("Swiss Graduate Programme 2027_Private Bank"), "graduate")
+        self.assertEqual(k("2027 Analyst Program - Investment Banking"), "graduate")
+        self.assertEqual(k("Trainee Wealth Management"), "graduate")
+        self.assertEqual(k("Programma Neolaureati Finance"), "graduate")
+        self.assertEqual(k("Graduate Internship Risk"), "stage")        # vince lo stage
+        self.assertEqual(k("Summer Analyst Programme 2027"), "stage")
+        self.assertEqual(k("Tirocinio extracurriculare Risk"), "stage")
+        self.assertEqual(k("Undergraduate Relations Manager"), "")      # "undergraduate" non è "graduate"
+        self.assertEqual(k("Junior Relationship Manager"), "")
+        self.assertEqual(k("Senior Analyst"), "")
+
+    def test_classify_graduate(self):
+        r = scrape.classify({"title": "Swiss Graduate Programme 2027", "location": "Zürich Prime Tower",
+                             "description": "An 18-month rotational programme starting in September 2027."})
+        self.assertEqual((r["kind"], r["verdict"], r["start_years"]), ("graduate", "match", [2027]))
+        self.assertEqual(r["duration_ok"], None)  # il limite dei 3 mesi non si applica
+        r = scrape.classify({"title": "Graduate Programme - Operations", "location": "Dublin, Ireland"})
+        self.assertEqual(r["verdict"], "excluded")
+        r = scrape.classify({"title": "Graduate Trainee", "location": ""})
+        self.assertEqual((r["verdict"], r["reasons"]), ("check", ["sede da verificare"]))
+        r = scrape.classify({"title": "Graduate Programme Experienced Hire", "location": "Milano"})
+        self.assertEqual(r["verdict"], "excluded")
+        r = scrape.classify({"title": "Graduate Programme", "location": "2 Locations"})
+        self.assertEqual(r["location_class"], "sconosciuta")
+
+    def test_manual_graduate_lead_and_period(self):
+        src = {"id": "x", "name": "X Bank", "category": "banca"}
+        o = scrape.build_offer({"title": "Graduate Program", "location": "Lugano", "kind": "graduate",
+                                "description": "Start: September 2027."}, src, "manuale", "2026-12-07")
+        self.assertEqual((o["kind"], o["verdict"], o["period_text"]), ("graduate", "match", "Partenza 2027"))
+
+    def test_notification_graduate_section(self):
+        base = {"company": "DB", "deadline": None, "url": "u", "relevance": "alta", "reasons": [], "summer_ok": None}
+        res = {"new_ids": ["g"], "offers": [{**base, "id": "g", "title": "Swiss Graduate Programme", "location": "Zurigo",
+                                             "kind": "graduate", "verdict": "match", "location_class": "svizzera"}]}
+        with tempfile.TemporaryDirectory() as t:
+            note = Path(t) / "n.md"
+            self.assertTrue(scrape.write_notification(res, note, "", ""))
+            self.assertIn("### Graduate programme", note.read_text())
+
+
 class NewAdapterTests(unittest.TestCase):
     def setUp(self):
         self.old = scrape.http_get

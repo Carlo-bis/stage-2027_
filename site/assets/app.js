@@ -73,6 +73,11 @@
   function saveApps() { sset("apps", S.apps); }
 
   function allOffers() { return ((S.data && S.data.offers) || []).concat(S.manual); }
+  // due elenchi con la stessa interfaccia: stage estivi (#offerte) e graduate programme (#graduate)
+  function isListView() { return S.view === "offerte" || S.view === "graduate"; }
+  function curKind() { return S.view === "graduate" ? "graduate" : "stage"; }
+  function kindOf(o) { return o.kind === "graduate" ? "graduate" : "stage"; }
+  function kindOffers() { return allOffers().filter(function (o) { return kindOf(o) === curKind(); }); }
   function getOffer(id) { return allOffers().filter(function (o) { return o.id === id; })[0] || null; }
   function appOf(id) { return S.apps[id] || {}; }
   function statusLabel(id) { return (STATUSES.filter(function (s) { return s.id === id; })[0] || {}).label || ""; }
@@ -102,7 +107,7 @@
   /* ------------------------------------------------------------ filtri */
   function visibleOffers() {
     var q = S.prefs.q.trim().toLowerCase();
-    var list = allOffers().filter(function (o) {
+    var list = kindOffers().filter(function (o) {
       if (o.verdict === "check" && !S.prefs.check) return false;
       if (o.category === "tech" && !S.prefs.tech) return false;
       if (o.category !== "tech" && S.prefs.finance && o.relevance === "bassa") return false;
@@ -132,7 +137,9 @@
   function renderOfferte() {
     var v = $("#view");
     v.innerHTML =
-      '<div class="page-head"><h2>Offerte di stage estivo 2027</h2><p id="summary"></p></div>' +
+      (curKind() === "graduate"
+        ? '<div class="page-head"><h2>Graduate programme</h2><p id="summary"></p></div>'
+        : '<div class="page-head"><h2>Offerte di stage estivo 2027</h2><p id="summary"></p></div>') +
       '<section class="ruler-wrap" aria-labelledby="rulerTitle"><h3 id="rulerTitle">Prossime scadenze</h3>' +
       '<div class="ruler" id="ruler"></div><p class="ruler-note" id="rulerNote"></p></section>' +
       '<form class="filters" id="filters" onsubmit="return false">' +
@@ -159,13 +166,21 @@
   }
 
   function updateOfferte() {
-    if (S.view !== "offerte") return;
+    if (!isListView()) return;
+    var grad = curKind() === "graduate";
     var list = visibleOffers();
-    var all = allOffers();
+    var all = kindOffers();
     var matches = all.filter(function (o) { return o.verdict === "match" || o.verdict === "utente"; }).length;
     var checks = all.filter(function (o) { return o.verdict === "check"; }).length;
-    var excl = (S.data && S.data.excluded) || [];
+    var excl = ((S.data && S.data.excluded) || []).filter(function (e) { return grad ? e.kind === "graduate" : e.kind !== "graduate"; });
     var shown = list.length;
+    if (grad) {
+      $("#summary").textContent = all.length
+        ? plural(all.length, "programma aperto", "programmi aperti") + " per neolaureati (" + plural(matches, "è", "sono") + " in Svizzera o a Milano" +
+          (checks ? "; " + plural(checks, "va verificato", "vanno verificati") : "") + "). Durata e periodo di partenza non sono filtrati: li trovi nella colonna Durata e nel dettaglio. " +
+          (shown !== all.length ? "Con i filtri attuali ne vedi " + shown + ". " : "") + (excl.length ? plural(excl.length, "programma scartato", "programmi scartati") + "." : "")
+        : "Nessun graduate programme al momento. Lo scraper li cerca ogni giorno sulle stesse fonti degli stage.";
+    } else
     $("#summary").textContent = all.length
       ? plural(all.length, "offerta aperta", "offerte aperte") + " (" + plural(matches, "rispetta", "rispettano") + " tutti i criteri: estate 2027, massimo 3 mesi, Svizzera o Milano" +
         (checks ? "; " + plural(checks, "va verificata", "vanno verificate") : "") + "). " + (shown !== all.length ? "Con i filtri attuali ne vedi " + shown + ". " : "") +
@@ -239,7 +254,7 @@
   function renderExcluded(excl) {
     var wrap = $("#excludedWrap");
     if (!excl.length) { wrap.innerHTML = ""; return; }
-    var html = '<label class="check"><input type="checkbox" id="fExcl"' + (S.prefs.excluded ? " checked" : "") + "> Mostra le " + excl.length + " offerte scartate e perché</label>";
+    var html = '<label class="check"><input type="checkbox" id="fExcl"' + (S.prefs.excluded ? " checked" : "") + "> Mostra " + (curKind() === "graduate" ? "i " + excl.length + " programmi scartati" : "le " + excl.length + " offerte scartate") + " e perché</label>";
     if (!S.prefs.excluded) {
       wrap.innerHTML = html;
       $("#fExcl").addEventListener("change", function (e) { S.prefs.excluded = e.target.checked; savePrefs(); renderExcluded(excl); });
@@ -426,7 +441,7 @@
       ["Dati", esc(o.confidence || (o.origin === "auto" ? "letti dallo scraper" : "")) + (o.checked_on ? '<br><span class="muted small">controllati il ' + esc(fmtDate(o.checked_on)) + "</span>" : "")],
     ];
     if (o.verdict === "check") facts.push(["Da verificare", esc((o.reasons || []).join(", "))]);
-    var h = '<div class="drawer-head"><div><p class="co">' + esc(o.company) + " · " + esc(CATEGORIES[o.category] || "") + "</p><h2>" + esc(o.title) + '</h2></div><button type="button" class="close" data-close aria-label="Chiudi il dettaglio"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Chiudi</button></div>' +
+    var h = '<div class="drawer-head"><div><p class="co">' + esc(o.company) + " · " + esc(CATEGORIES[o.category] || "") + (kindOf(o) === "graduate" ? " · Graduate programme" : "") + "</p><h2>" + esc(o.title) + '</h2></div><button type="button" class="close" data-close aria-label="Chiudi il dettaglio"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Chiudi</button></div>' +
       '<dl class="facts">' + facts.map(function (f) { return "<dt>" + f[0] + "</dt><dd>" + f[1] + "</dd>"; }).join("") + "</dl>" +
       '<div class="block"><h3>Passaggi di selezione</h3><p>' + (o.process_text ? esc(o.process_text) : '<span class="muted">Non indicati nell\'annuncio.</span>') + "</p></div>";
     if (o.requirements) h += '<div class="block"><h3>Requisiti</h3><p>' + esc(o.requirements) + "</p></div>";
@@ -479,7 +494,7 @@
   }
 
   function refreshBehind() {
-    if (S.view === "offerte") updateOfferte();
+    if (isListView()) updateOfferte();
     else if (S.view === "candidature") renderCandidature();
   }
 
@@ -533,7 +548,7 @@
         if (r.a.assessmentDone) steps.push("assessment fatto");
         if (r.a.interviewsDone != null || r.a.interviewsPlanned != null) steps.push("colloqui " + (r.a.interviewsDone || 0) + (r.a.interviewsPlanned != null ? " di " + r.a.interviewsPlanned : ""));
         var d = r.o.deadline ? daysLeft(r.o.deadline) : null;
-        return '<button type="button" class="app-row" data-open="' + esc(r.o.id) + '"><span><strong>' + esc(r.o.company) + "</strong> · " + esc(r.o.title) + "</span>" +
+        return '<button type="button" class="app-row" data-open="' + esc(r.o.id) + '"><span><strong>' + esc(r.o.company) + "</strong> · " + esc(r.o.title) + (kindOf(r.o) === "graduate" ? ' <span class="tag">Graduate</span>' : "") + "</span>" +
           '<span class="muted small">' + (r.a.appliedOn ? "candidato il " + esc(fmtShort(r.a.appliedOn)) : d != null && d >= 0 ? "scade tra " + plural(d, "giorno", "giorni") : r.o.deadline ? "scadenza passata" : "senza scadenza") + "</span>" +
           '<span class="muted small">' + esc(steps.join(" · ")) + "</span></button>";
       }).join("") + "</section>";
@@ -784,10 +799,10 @@
   function route() {
     var h = (location.hash || "#offerte").replace(/^#/, "");
     var m = h.match(/^offerta\/(.+)$/);
-    S.view = ["offerte", "candidature", "fonti", "profilo"].indexOf(h) !== -1 ? h : "offerte";
+    S.view = ["offerte", "graduate", "candidature", "fonti", "profilo"].indexOf(h) !== -1 ? h : "offerte";
     render();
     if (m && getOffer(decodeURIComponent(m[1]))) openDrawer(decodeURIComponent(m[1]), null);
-    else if (!$("#drawer").hidden && h !== "offerte" && !m) closeDrawer();
+    else if (!$("#drawer").hidden && h !== "offerte" && h !== "graduate" && !m) closeDrawer();
   }
 
   document.addEventListener("click", function (e) {
@@ -846,7 +861,7 @@
   });
   window.addEventListener("hashchange", route);
   var rz;
-  window.addEventListener("resize", function () { clearTimeout(rz); rz = setTimeout(function () { if (S.view === "offerte") updateOfferte(); }, 150); });
+  window.addEventListener("resize", function () { clearTimeout(rz); rz = setTimeout(function () { if (isListView()) updateOfferte(); }, 150); });
 
   function boot() {
     fetch("data/offers.json", { cache: "no-cache" })
@@ -857,7 +872,7 @@
       })
       .then(function () {
         route();
-        if (S.loadError && S.view === "offerte") $("#summary").textContent = S.loadError;
+        if (S.loadError && isListView()) $("#summary").textContent = S.loadError;
         if (!persistOk) toast("Il browser non permette di salvare dati: le candidature non verranno conservate.");
       });
   }
