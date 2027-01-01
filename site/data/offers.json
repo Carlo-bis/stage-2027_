@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-31T12:22:05Z",
+ "generated_at": "2027-01-01T12:51:36Z",
  "offers": [
   {
    "id": "dbe6ed1007ca",
@@ -33,7 +33,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "21ff830d6a70",
@@ -66,7 +66,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "b1b2e309b871",
@@ -100,7 +100,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "4016ec3851d5",
@@ -133,7 +133,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "b571ff4460db",
@@ -166,7 +166,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "c9150de33291",
@@ -199,7 +199,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "91d150eb3512",
@@ -233,7 +233,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "d72d5420bef0",
@@ -267,7 +267,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "0c5050a66d30",
@@ -304,7 +304,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "ca3a4d14e3c6",
@@ -338,7 +338,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "c12f3e0917ac",
@@ -372,7 +372,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "3cf28d84298c",
@@ -426,7 +426,7 @@
    "summary": "R0451704",
    "description": "R0451704",
    "confidence": "",
-   "checked_on": "2026-12-31",
+   "checked_on": "2027-01-01",
    "kind": "stage",
    "location_class": "milano",
    "duration_months": [],
@@ -439,7 +439,75 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "269b9a0f05e8",
+   "source_id": "deutsche-bank",
+   "origin": "auto",
+   "company": "Deutsche Bank",
+   "category": "banca",
+   "title": "Internship Private Equity, Club Deal Team (f/m/x)",
+   "location": "Milano Via Turati 25-27",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship-Private-Equity--Club-Deal--Team--f-m-x-_R0435115",
+   "published": null,
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "R0435115",
+   "description": "R0435115",
+   "confidence": "",
+   "checked_on": "2027-01-01",
+   "kind": "stage",
+   "location_class": "milano",
+   "duration_months": [],
+   "duration_ok": null,
+   "summer_ok": null,
+   "relevance": "alta",
+   "verdict": "check",
+   "reasons": [
+    "durata non indicata o ambigua",
+    "periodo non indicato"
+   ],
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "3f6c92b5fdd3",
+   "source_id": "deutsche-bank",
+   "origin": "auto",
+   "company": "Deutsche Bank",
+   "category": "banca",
+   "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
+   "location": "Milano Via Turati 25-27",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455356",
+   "published": null,
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "R0455356",
+   "description": "R0455356",
+   "confidence": "",
+   "checked_on": "2027-01-01",
+   "kind": "stage",
+   "location_class": "milano",
+   "duration_months": [],
+   "duration_ok": null,
+   "summer_ok": null,
+   "relevance": "alta",
+   "verdict": "check",
+   "reasons": [
+    "durata non indicata o ambigua",
+    "periodo non indicato"
+   ],
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
   },
   {
    "id": "9f735815d14d",
@@ -473,7 +541,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "e660ef2644db",
@@ -507,7 +575,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "e78c77faebfc",
@@ -541,7 +609,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "7bb59a54baf2",
@@ -577,7 +645,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "3305d963892f",
@@ -598,7 +666,7 @@
    "summary": "At Scalapay, we’re shaping a culture with high standards, independent and critical thought, innovation, ownership, and continuous learning. We operate in a fast-moving, tech-driven environment, and we’re looking for people who thrive in change, think boldly, and take initiative.…",
    "description": "At Scalapay, we’re shaping a culture with high standards, independent and critical thought, innovation, ownership, and continuous learning. We operate in a fast-moving, tech-driven environment, and we’re looking for people who thrive in change, think boldly, and take initiative.\nIf you’re ready to put your potential to the test in a hiring process designed to spotlight exceptional talent, this is your chance to stand out and grow with one of Europe’s most ambitious fintech teams.\n#MakeItHappen #PlayAsATeam #StayCurious #FocusOnCustomer.\nTHE MISSION\nWant to see how a fast-growing fintech decides which merchants to trust? Join our Risk team and find out.\nWe're looking for a student or recent graduate who is curious, proactive and happy to learn at speed. From your first days you'll own real work and collaborate directly with Risk leaders across the company, building skills that will serve you well beyond this role. You won't be shadowing from the sidelines, but you’ll be a key player from the very beginning of your experience here.\nIf you like digging into data, asking \"why does this look off?\" and seeing your findings turn into decisions, you'll fit right in.\nWHAT WILL YOU DO\nKey responsibilities areas of competence will be the following:\nTrack the health of our merchant portfolio, build reports, monitor the metrics and propose solutions to address real problems;\nDive into strategic projects that shape how we onboard and manage merchants, driven by real business needs;\nInvestigate merchants day to day, spotting suspicious patterns and emerging trends before they turn into losses and helping the team act fast.\nWHO ARE WE LOOKING FOR:\nGraduate or Graduating from your Bachelor or Masters Degree in Finance, Economics, Statistics, Data Science, or related field;\nFamiliar with",
    "confidence": "",
-   "checked_on": "2026-12-31",
+   "checked_on": "2027-01-01",
    "kind": "stage",
    "location_class": "milano",
    "duration_months": [],
@@ -611,7 +679,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "14d6da2ae2cf",
@@ -647,7 +715,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "aeaa838772d8",
@@ -679,7 +747,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "fb63de897ff0",
@@ -747,40 +815,6 @@
    "last_seen": "2026-12-31"
   },
   {
-   "id": "aa7216ef8567",
-   "source_id": "deutsche-bank",
-   "origin": "auto",
-   "company": "Deutsche Bank",
-   "category": "banca",
-   "title": "Internship - Corporate Coverage Switzerland (F/M/X)",
-   "location": "Zürich Uraniastrasse 9",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Zrich-Uraniastrasse-9/Internship---Corporate-Coverage-Switzerland--F-M-X-_R0460621",
-   "published": null,
-   "deadline": null,
-   "deadline_note": "",
-   "duration_text": "",
-   "period_text": "",
-   "process_text": "",
-   "requirements": "",
-   "summary": "R0460621",
-   "description": "R0460621",
-   "confidence": "",
-   "checked_on": "2026-12-31",
-   "kind": "stage",
-   "location_class": "svizzera",
-   "duration_months": [],
-   "duration_ok": null,
-   "summer_ok": null,
-   "relevance": "bassa",
-   "verdict": "check",
-   "reasons": [
-    "durata non indicata o ambigua",
-    "periodo non indicato"
-   ],
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
-  },
-  {
    "id": "b58fd3624817",
    "source_id": "deutsche-bank",
    "origin": "auto",
@@ -799,7 +833,7 @@
    "summary": "R0450493",
    "description": "R0450493",
    "confidence": "",
-   "checked_on": "2026-12-31",
+   "checked_on": "2027-01-01",
    "kind": "graduate",
    "location_class": "svizzera",
    "duration_months": [],
@@ -810,7 +844,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "c4583fdda050",
@@ -821,34 +855,28 @@
    "title": "2027 Graduate Programme - DCM & Syndicate Analyst (f/m/x)",
    "location": "Zürich Uraniastrasse 9",
    "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Zrich-Uraniastrasse-9/XMLNAME-2027-Graduate-Programme---DCM---Syndicate-Analyst--f-m-x-_R0453097",
-   "published": "2026-12-03",
+   "published": null,
    "deadline": null,
    "deadline_note": "",
    "duration_text": "",
-   "period_text": "Partenza 2026 / 2027",
-   "process_text": "You'll find a wealth of helpful tools and information on our Employability Hub that will support you with your application, prepare for the assessment processes and adapt to a new working environment.",
+   "period_text": "",
+   "process_text": "",
    "requirements": "",
-   "summary": "Job Description: About the programme Graduates are entry-level, full-time employees in the bank’s Investment Banking Division who join the bank’s Graduate Training programme. Employees are classified as graduates for a 12-24 month period post the start of the Graduate Training…",
-   "description": "Job Description:\nAbout the programme\nGraduates are entry-level, full-time employees in the bank’s Investment Banking Division who join the bank’s Graduate Training programme. Employees are classified as graduates for a 12-24 month period post the start of the Graduate Training programme. Graduates gain practical first-hand experience of the bank from experienced employees, developing skills in line with the bank’s training programme and learning about the inner workings of the bank and their specific divisions.\nThis is a rare opportunity to join Deutsche Bank’s growing Debt Capital Markets (DCM) and Swiss Franc Bond Syndicate team in Zurich as a full-time Analyst. As a graduate in Deutsche Bank’s Investment Bank (IB), you will be an important team member in the origination and execution of the IB’s Debt Capital Markets business.\nAbout the division\nOur Debt Capital Markets and Syndicate teams sit within Deutsche Bank’s Investment Bank, originating and executing a wide range of debt capital markets transactions (including bonds, loans and liability management products) for our corporate, financial institution and public sector clients.\nAs a DCM/Syndicate Analyst in our Zurich office, you will contribute to the origination and execution of capital raising transactions. You will help build our reputation in the Swiss market through the seamless execution of bond transactions. Working with local senior bankers, product experts and origination bankers around the globe will give you exposure to a wide range of markets and products.\nYou will receive excellent training and gain exposure to a variety of issuer types and a broad range of capital markets products. By supporting the team on numerous client pitches and fixed income transactions, you will develop hands-on experience a",
+   "summary": "R0453097",
+   "description": "R0453097",
    "confidence": "",
-   "checked_on": "2026-12-31",
+   "checked_on": "2027-01-01",
    "kind": "graduate",
    "location_class": "svizzera",
-   "duration_months": [
-    12.0,
-    24.0
-   ],
+   "duration_months": [],
    "duration_ok": null,
    "summer_ok": null,
-   "start_years": [
-    2026,
-    2027
-   ],
+   "start_years": [],
    "relevance": "alta",
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "70adcc3cf039",
@@ -882,7 +910,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "b69df08fafe3",
@@ -914,7 +942,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "3eac52ccf21f",
@@ -948,7 +976,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "1cb6e4a358fc",
@@ -982,7 +1010,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "9936a6907cd1",
@@ -1003,7 +1031,7 @@
    "summary": "At Swissquote, we’re all in. All in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful. We’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building…",
    "description": "At Swissquote, we’re all in.\nAll in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful.\nWe’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building real financial solutions for over a million clients worldwide. From trading and investing to everyday banking, we cover the full picture. We move fast, but we build things we’re genuinely proud of. Have a look behind the scenes by checking Humans of Swissquote on Instagram.\nGrowing fast creates room. Room to try things, own things, and grow at a pace most places can’t offer. Whether you like the spotlight or prefer to just put your head down and do great work, there’s space for both here.\nWe’ve ditched the dress code — but never the chance to celebrate. Big win or small, we make it count. The kind of place where the atmosphere takes care of itself.\nAs an equal opportunity employer, we welcome candidates from all backgrounds, experiences and perspectives to join our team and contribute to our shared success.\nFeeling it? It’s a good start. Apply.\nJob Description\nAs a Brand Marketing Intern, you will be fully immersed in the dynamic environment of a Brand Team within the finance sector. Working closely with the social media and brand management team, you will contribute to the development of impactful marketing initiatives while gaining hands-on experience in client engagement, campaign coordination, and strategic analysis. This internship offers a unique opportunity to sharpen your creativity, analytical thinking, and project management skills in an international and fast-paced setting. \nIn this role, you will: \nFor the Social Media part:\nManage the Swissquote social media community: reply to comme",
    "confidence": "",
-   "checked_on": "2026-12-31",
+   "checked_on": "2027-01-01",
    "kind": "stage",
    "location_class": "svizzera",
    "duration_months": [],
@@ -1016,7 +1044,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "ce37978cc083",
@@ -1037,7 +1065,7 @@
    "summary": "At Swissquote, we’re all in. All in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful. We’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building…",
    "description": "At Swissquote, we’re all in.\nAll in to shake things up. All in to build the bank people actually want to use. All in to make finance less boring — and a lot more powerful.\nWe’re Switzerland’s leading digital bank — 1,500+ people across Europe, the Middle East and Asia, building real financial solutions for over a million clients worldwide. From trading and investing to everyday banking, we cover the full picture. We move fast, but we build things we’re genuinely proud of. Have a look behind the scenes by checking Humans of Swissquote on Instagram.\nGrowing fast creates room. Room to try things, own things, and grow at a pace most places can’t offer. Whether you like the spotlight or prefer to just put your head down and do great work, there’s space for both here.\nWe’ve ditched the dress code — but never the chance to celebrate. Big win or small, we make it count. The kind of place where the atmosphere takes care of itself.\nAs an equal opportunity employer, we welcome candidates from all backgrounds, experiences and perspectives to join our team and contribute to our shared success.\nFeeling it? It’s a good start. Apply.\nUI/UX Design & Prototyping: Create intuitive and engaging digital experiences using Figma, from initial wireframes to high-fidelity designs and interactive prototypes.\nDigital & Visual Design: Design creative assets for the Swissquote website, email campaigns, social media, and other digital communication channels.\nAI-Powered Creativity: Explore and experiment with generative AI tools (such as Adobe Firefly, ChatGPT, Midjourney, or similar) to support brainstorming, visual creation, image editing, and creative workflows.\nAI Skills & Innovation: Develop effective prompting techniques, discover how AI can enhance design processes, and stay curious about emer",
    "confidence": "",
-   "checked_on": "2026-12-31",
+   "checked_on": "2027-01-01",
    "kind": "stage",
    "location_class": "svizzera",
    "duration_months": [],
@@ -1050,7 +1078,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "b1a55e329e61",
@@ -1071,7 +1099,7 @@
    "summary": "Bei Swissquote sind wir ALL IN. All in, um Gewohntes zu hinterfragen. All in, um die Bank zu bauen, die Menschen wirklich nutzen möchten. All in, um Finanzdienstleistungen weniger langweilig und deutlich leistungsfähiger zu machen. Als führende Digitalbank der Schweiz…",
    "description": "Bei Swissquote sind wir ALL IN.\nAll in, um Gewohntes zu hinterfragen. All in, um die Bank zu bauen, die Menschen wirklich nutzen möchten. All in, um Finanzdienstleistungen weniger langweilig und deutlich leistungsfähiger zu machen.\nAls führende Digitalbank der Schweiz beschäftigen wir über 1'500 Mitarbeitende in Europa, dem Nahen Osten und Asien und entwickeln innovative Finanzlösungen für mehr als eine Million Kundinnen und Kunden weltweit. Von Trading und Investments bis zum täglichen Banking bieten wir ein umfassendes digitales Finanzangebot. Wir arbeiten schnell und entwickeln Lösungen, auf die wir stolz sind. Einen Blick hinter die Kulissen erhalten Sie bei Humans of Swissquote auf Instagram.\nUnser Wachstum schafft Raum – Raum, Neues auszuprobieren, Verantwortung zu übernehmen und sich persönlich weiterzuentwickeln. Ob Sie gerne im Mittelpunkt stehen oder lieber im Hintergrund Grossartiges leisten: Bei uns finden beide ihren Platz.\nWir verzichten auf einen Dresscode, nicht aber darauf, Erfolge gemeinsam zu feiern. Ob grosse oder kleine Meilensteine – wir nehmen uns die Zeit, sie gemeinsam zu würdigen. So schaffen wir eine Unternehmenskultur, in der sich Menschen mit unterschiedlichen Hintergründen, Erfahrungen und Perspektiven willkommen fühlen.\nAre you ALL IN? Don't be shy, apply!\nWerden Sie Teil unseres engagierten Customer Care Teams mit über 70 Mitarbeitenden in unserem modernen Customer Care Center in Dübendorf.\nAls Praktikant/in im Bereich Client Service unterstützen Sie unser Team während eines auf 12 Monate befristeten Praktikums. Sie sind die erste Ansprechperson für unsere Kundinnen und Kunden und tragen zu einem erstklassigen Kundenerlebnis im digitalen Banking bei. Mit einem umfassenden Onboarding und gezielten Schulungen bereiten wir Sie optimal auf Ih",
    "confidence": "",
-   "checked_on": "2026-12-31",
+   "checked_on": "2027-01-01",
    "kind": "stage",
    "location_class": "svizzera",
    "duration_months": [],
@@ -1084,7 +1112,7 @@
     "periodo non indicato"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "39a690e352eb",
@@ -1118,7 +1146,7 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "d37fa5abc766",
@@ -1152,7 +1180,112 @@
    "verdict": "match",
    "reasons": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "9c65f98776b6",
+   "source_id": "deutsche-bank",
+   "origin": "auto",
+   "company": "Deutsche Bank",
+   "category": "banca",
+   "title": "Investment Bank – Local Intern China",
+   "location": "2 Locations",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Shanghai-Two-IFC/Investment-Bank---Local-Intern-China_R0391022",
+   "published": null,
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "R0391022",
+   "description": "R0391022",
+   "confidence": "",
+   "checked_on": "2027-01-01",
+   "kind": "stage",
+   "location_class": "sconosciuta",
+   "duration_months": [],
+   "duration_ok": null,
+   "summer_ok": null,
+   "relevance": "alta",
+   "verdict": "check",
+   "reasons": [
+    "sede da verificare",
+    "durata non indicata o ambigua",
+    "periodo non indicato"
+   ],
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "05877c5513f1",
+   "source_id": "deutsche-bank",
+   "origin": "auto",
+   "company": "Deutsche Bank",
+   "category": "banca",
+   "title": "Corporate Bank – Local Intern China",
+   "location": "2 Locations",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Shanghai-Two-IFC/Corporate-Bank---Local-Intern-China_R0390987",
+   "published": null,
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "R0390987",
+   "description": "R0390987",
+   "confidence": "",
+   "checked_on": "2027-01-01",
+   "kind": "stage",
+   "location_class": "sconosciuta",
+   "duration_months": [],
+   "duration_ok": null,
+   "summer_ok": null,
+   "relevance": "alta",
+   "verdict": "check",
+   "reasons": [
+    "sede da verificare",
+    "durata non indicata o ambigua",
+    "periodo non indicato"
+   ],
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "83eea55cc5ec",
+   "source_id": "deutsche-bank",
+   "origin": "auto",
+   "company": "Deutsche Bank",
+   "category": "banca",
+   "title": "CFO Intern",
+   "location": "2 Locations",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/do-not-use-Mumbai-Nirlon-Knowledge-Pk-B1/CFO-Intern_R0415916",
+   "published": null,
+   "deadline": null,
+   "deadline_note": "",
+   "duration_text": "",
+   "period_text": "",
+   "process_text": "",
+   "requirements": "",
+   "summary": "R0415916",
+   "description": "R0415916",
+   "confidence": "",
+   "checked_on": "2027-01-01",
+   "kind": "stage",
+   "location_class": "sconosciuta",
+   "duration_months": [],
+   "duration_ok": null,
+   "summer_ok": null,
+   "relevance": "bassa",
+   "verdict": "check",
+   "reasons": [
+    "sede da verificare",
+    "durata non indicata o ambigua",
+    "periodo non indicato"
+   ],
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
   }
  ],
  "excluded": [
@@ -1462,19 +1595,6 @@
    "kind": ""
   },
   {
-   "id": "fa2af2cd09ca",
-   "company": "BlackRock",
-   "title": "Vice President, PEP/SLS Fund Accounting, PFS - Princeton, NJ",
-   "location": "Princeton, NJ",
-   "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Princeton-NJ/Director--PEP-SLS-Fund-Accounting--PFS---Princeton--NJ_R265398",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Princeton, NJ)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
    "id": "d14db7590a5b",
    "company": "BlackRock",
    "title": "Associate, Business Intelligence Developer/Business Analyst - PFS",
@@ -1506,1879 +1626,6 @@
    "title": "Forward Deployed Business Analyst, Associate - BTO",
    "location": "2 Locations",
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/New-York-NY/Forward-Deployed-Business-Analyst--Associate---BTO_R266856",
-   "reasons": [
-    "non è uno stage né un graduate programme"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "9ed1add51954",
-   "company": "Citi",
-   "title": "Credit Analysis & Valuation – Officer",
-   "location": "Mumbai Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Credit-Analysis---Valuation---Officer_26981658-1",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Mumbai Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "51fd5c7b1db6",
-   "company": "Citi",
-   "title": "Banking, Corporate Banking, Placement Analyst, Milan, Italy 2027 - January/February Start",
-   "location": "Milan Milano Italy",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Milan-Milano-Italy/Banking--Corporate-Banking--Placement-Analyst--Milan--Italy-2027---January-February-Start_261007566",
-   "reasons": [
-    "non è uno stage né un graduate programme"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "c6163cef8a83",
-   "company": "Citi",
-   "title": "Wealth - Citigold, Summer Analyst, Singapore, 2027",
-   "location": "Singapore  Singapore",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Wealth---Citigold--Summer-Analyst--Singapore--2027_26988476",
-   "reasons": [
-    "sede fuori criteri (Singapore  Singapore)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "82db9412b0f2",
-   "company": "Citi",
-   "title": "Enterprise Operations & Technology  Summer Analyst (Internship), Philippines",
-   "location": "Taguig  Philippines",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Enterprise-Operations---Technology--Summer-Analyst--Internship---Philippines_25855095-1",
-   "reasons": [
-    "sede fuori criteri (Taguig  Philippines)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "4a10f71a14e6",
-   "company": "Citi",
-   "title": "Wealth - Citigold, Summer Analyst, Hong Kong, 2027",
-   "location": "Hong Kong  Hong Kong",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Hong-Kong--Hong-Kong/Wealth---Citigold--Summer-Analyst--Hong-Kong--2027_26988474",
-   "reasons": [
-    "sede fuori criteri (Hong Kong  Hong Kong)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "27a14e801e8c",
-   "company": "Citi",
-   "title": "Wealth - Private Bank, Summer Analyst,  Singapore, 2027",
-   "location": "Singapore  Singapore",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Wealth---Private-Bank--Summer-Analyst---Singapore--2027_26988484",
-   "reasons": [
-    "sede fuori criteri (Singapore  Singapore)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "4b3f21c6ad86",
-   "company": "Citi",
-   "title": "Technology - Infrastructure, Summer Analyst (Internship), Philippines, 2027",
-   "location": "Taguig  Philippines",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Technology---Infrastructure--Summer-Analyst--Internship---Philippines--2027_261002885",
-   "reasons": [
-    "sede fuori criteri (Taguig  Philippines)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "c9d2f2c54765",
-   "company": "Citi",
-   "title": "Technology- Application Development, Summer Analyst, Singapore 2027",
-   "location": "Singapore  Singapore",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Technology--Application-Development--Summer-Analyst--Singapore-2027--_261005873",
-   "reasons": [
-    "sede fuori criteri (Singapore  Singapore)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "9f6a0eab8c99",
-   "company": "Citi",
-   "title": "Technology - Infrastructure, Summer Analyst, Hungary - Budapest, 2027",
-   "location": "Budapest  Hungary",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Budapest--Hungary/Technology---Infrastructure--Summer-Analyst--Hungary---Budapest--2027_261006351",
-   "reasons": [
-    "sede fuori criteri (Budapest  Hungary)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "a7e23097e4e3",
-   "company": "Citi",
-   "title": "Technology - Cybersecurity, Summer Analyst, Hungary - Budapest, 2027",
-   "location": "Budapest  Hungary",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Budapest--Hungary/Technology---Cybersecurity--Summer-Analyst--Hungary---Budapest--2027_261006458",
-   "reasons": [
-    "sede fuori criteri (Budapest  Hungary)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "dc1f989c18d5",
-   "company": "Citi",
-   "title": "Human Resources - Summer Analyst, United Kingdom - Belfast, 2027",
-   "location": "Belfast  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Human-Resources---Summer-Analyst--United-Kingdom---Belfast--2027_261006361",
-   "reasons": [
-    "sede fuori criteri (Belfast  United Kingdom)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "21d58cdfc7f2",
-   "company": "Citi",
-   "title": "Functions - Internal Audit, Summer Analyst - Mississauga, ON 2027",
-   "location": "Mississauga Ontario Canada",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Functions---Internal-Audit--Summer-Analyst---Mississauga--ON-2027_26951380",
-   "reasons": [
-    "sede fuori criteri (Mississauga Ontario Canada)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "2472426c415b",
-   "company": "Citi",
-   "title": "Functions - Internal Audit, Summer Analyst, Dallas - USA, 2027",
-   "location": "Irving Texas United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Functions---Internal-Audit--Summer-Analyst--Dallas---USA--2027_26951372",
-   "reasons": [
-    "sede fuori criteri (Irving Texas United States)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "ac7afe8ada26",
-   "company": "Citi",
-   "title": "Banking - Commercial Banking, Summer Analyst, Singapore – APAC, 2027",
-   "location": "Singapore  Singapore",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Banking---Commercial-Banking--Summer-Analyst--Singapore---APAC--2027_26985457",
-   "reasons": [
-    "sede fuori criteri (Singapore  Singapore)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "2d9c959fb3ac",
-   "company": "Citi",
-   "title": "Banking, Commercial Banking, Summer Analyst, Frankfurt - Germany 2027",
-   "location": "TAURUS",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/TAURUS/Banking--Commercial-Banking--Summer-Analyst--Frankfurt---Germany-2027_26993561",
-   "reasons": [
-    "sede fuori criteri (TAURUS)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "b2bf819868ac",
-   "company": "Citi",
-   "title": "Wealth - Private Bank, Summer Analyst, Hong Kong, 2027",
-   "location": "Hong Kong  Hong Kong",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Hong-Kong--Hong-Kong/Wealth---Private-Bank--Summer-Analyst--Hong-Kong--2027_26988478",
-   "reasons": [
-    "sede fuori criteri (Hong Kong  Hong Kong)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "184d74f7e0ab",
-   "company": "Citi",
-   "title": "Banking, Financing, Summer Analyst, London - United Kingdom 2027",
-   "location": "London  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Financing--Summer-Analyst--London---United-Kingdom-2027_26993182",
-   "reasons": [
-    "sede fuori criteri (London  United Kingdom)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "83cee2876acc",
-   "company": "Citi",
-   "title": "Technology- Cyber Security, Summer Analyst (Internship), Philippines 2027",
-   "location": "Taguig  Philippines",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Technology--Cyber-Security--Summer-Analyst--Internship---Philippines-2027_261002901",
-   "reasons": [
-    "sede fuori criteri (Taguig  Philippines)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "26d743b1456f",
-   "company": "Citi",
-   "title": "Banking, Corporate Banking, Summer Analyst, Dublin - Ireland, 2027",
-   "location": "Dublin  Ireland",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dublin--Ireland/Banking--Corporate-Banking--Summer-Analyst--Dublin---Ireland--2027_26994909",
-   "reasons": [
-    "sede fuori criteri (Dublin  Ireland)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "2cfcbd136b25",
-   "company": "Citi",
-   "title": "Technology, Application Development, Summer Analyst, Irving - USA, 2027",
-   "location": "Irving Texas United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Technology--Application-Development--Summer-Analyst--Irving---USA--2027_261003288",
-   "reasons": [
-    "sede fuori criteri (Irving Texas United States)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "e86abbd52ec1",
-   "company": "Citi",
-   "title": "Technology, Application Development, Summer Analyst, Jacksonville - USA, 2027",
-   "location": "Jacksonville Florida United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jacksonville-Florida-United-States/Technology--Application-Development--Summer-Analyst--Jacksonville---USA--2027_261004418",
-   "reasons": [
-    "sede fuori criteri (Jacksonville Florida United States)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "7b7e4c9f4ba8",
-   "company": "Citi",
-   "title": "Banking - Investment Banking, Summer Analyst, Chicago - US, 2028",
-   "location": "Chicago Illinois United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Chicago-Illinois-United-States/Banking---Investment-Banking--Summer-Analyst--Chicago---US--2028_261012451",
-   "reasons": [
-    "sede fuori criteri (Chicago Illinois United States)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "95e471066a9e",
-   "company": "Citi",
-   "title": "Banking - Investment Banking, Summer Analyst, Toronto - CAN, 2028",
-   "location": "Toronto - Canada",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Toronto---Canada/Banking---Investment-Banking--Summer-Analyst--Toronto---CAN--2028_261012374",
-   "reasons": [
-    "sede fuori criteri (Toronto - Canada)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "af3fa209c7f5",
-   "company": "Citi",
-   "title": "Banking - Investment Banking, Summer Analyst, Houston - US, 2028",
-   "location": "Houston Texas United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Houston-Texas-United-States/Banking---Investment-Banking--Summer-Analyst--Houston---US--2028_261012454",
-   "reasons": [
-    "sede fuori criteri (Houston Texas United States)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "0daccf11954e",
-   "company": "Citi",
-   "title": "Banking - Commercial Banking, Summer Analyst, Hong Kong – APAC, 2027",
-   "location": "Kowloon  Hong Kong",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Kowloon--Hong-Kong/Banking---Commercial-Banking--Summer-Analyst--Hong-Kong---APAC--2027_26985455",
-   "reasons": [
-    "sede fuori criteri (Kowloon  Hong Kong)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "a0f496b91a4f",
-   "company": "Citi",
-   "title": "Banking, Commercial Banking, Summer Analyst, Amsterdam - The Netherlands 2027",
-   "location": "Amsterdam  Netherlands",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Amsterdam--Netherlands/Banking--Commercial-Banking--Summer-Analyst--Amsterdam---The-Netherlands-2027_26993571",
-   "reasons": [
-    "sede fuori criteri (Amsterdam  Netherlands)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "1274cf503758",
-   "company": "Citi",
-   "title": "U.S. Consumer Cards Summer Analyst, New York - USA 2027",
-   "location": "New York New York United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/US-Consumer-Cards-Summer-Analyst--New-York---USA-2027_261006875",
-   "reasons": [
-    "sede fuori criteri (New York New York United States)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "11c7aa1fcfd7",
-   "company": "Citi",
-   "title": "U.S. Consumer Cards Summer Analyst, Jacksonville, FL - USA 2027",
-   "location": "Jacksonville Florida United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jacksonville-Florida-United-States/US-Consumer-Cards-Summer-Analyst--Jacksonville--FL---USA-2027_261006881",
-   "reasons": [
-    "sede fuori criteri (Jacksonville Florida United States)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "ee0a2e53ee62",
-   "company": "Citi",
-   "title": "U.S. Consumer Cards Summer Analyst, Wilmington, DE - USA 2027",
-   "location": "Wilmington Delaware United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Wilmington-Delaware-United-States/US-Consumer-Cards-Summer-Analyst--Wilmington--DE---USA-2026_261006863",
-   "reasons": [
-    "sede fuori criteri (Wilmington Delaware United States)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "bbd60d000bdf",
-   "company": "Citi",
-   "title": "Client - Citi Research, Summer Analyst, London - United Kingdom, 2027",
-   "location": "London  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Client---Citi-Research--Summer-Analyst--London---United-Kingdom--2027_26994966",
-   "reasons": [
-    "sede fuori criteri (London  United Kingdom)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "1881397e04fc",
-   "company": "Citi",
-   "title": "Services - Summer Analyst, UAE - Dubai, 2027 (UAE Nationals ONLY)",
-   "location": "Dubai United Arab Emirates",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/Services---Summer-Analyst--UAE---Dubai--2027--UAE-Nationals-ONLY-_26992564-1",
-   "reasons": [
-    "sede fuori criteri (Dubai United Arab Emirates)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "5f27f311b884",
-   "company": "Citi",
-   "title": "Banking - Corporate Banking Corporates, Summer Analyst, Toronto - CAN, 2027",
-   "location": "Toronto - Canada",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Toronto---Canada/Banking---Corporate-Banking-Corporates--Summer-Analyst--Toronto---CAN--2027_26950062",
-   "reasons": [
-    "sede fuori criteri (Toronto - Canada)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "04e34705ea3f",
-   "company": "Citi",
-   "title": "Banking - Investment Banking, Summer Analyst, New York - US 2028",
-   "location": "New York New York United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Banking---Investment-Banking--Summer-Analyst--New-York---US-2028_261013038",
-   "reasons": [
-    "sede fuori criteri (New York New York United States)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "664efb0e2b7f",
-   "company": "Citi",
-   "title": "Banking - Investment Banking, Summer Analyst, Boston Technology Software - US, 2028",
-   "location": "Boston Massachusetts United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Boston-Massachusetts-United-States/Banking---Investment-Banking--Summer-Analyst--Boston-Technology-Software---US--2028_261012368",
-   "reasons": [
-    "sede fuori criteri (Boston Massachusetts United States)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "93a573bf2fa6",
-   "company": "Citi",
-   "title": "Banking - Investment Banking, Summer Analyst, San Francisco Technology - US, 2028",
-   "location": "San Francisco California United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/San-Francisco-California-United-States/Banking---Investment-Banking--Summer-Analyst--San-Francisco-Technology---US--2028_261012380",
-   "reasons": [
-    "sede fuori criteri (San Francisco California United States)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "fe6a5acc48a0",
-   "company": "Citi",
-   "title": "Banking, Investment Banking, Real Estate, Summer Analyst, London, United Kingdom 2027",
-   "location": "London  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Investment-Banking--Real-Estate--Summer-Analyst--London--United-Kingdom-2027_26998422",
-   "reasons": [
-    "sede fuori criteri (London  United Kingdom)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "0d27a8022f76",
-   "company": "Citi",
-   "title": "Banking - Investment Banking – LatAm Summer Analyst, New York City - US, 2028",
-   "location": "New York New York United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Banking---Investment-Banking---LatAm-Summer-Analyst--New-York-City---US--2028_261012453",
-   "reasons": [
-    "sede fuori criteri (New York New York United States)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "3b93c35aeb02",
-   "company": "Citi",
-   "title": "Banking - Capital Markets LatAm, Summer Analyst, New York City - US, 2028",
-   "location": "New York New York United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Banking---Capital-Markets-LatAm--Summer-Analyst--New-York-City---US--2028_261012404",
-   "reasons": [
-    "sede fuori criteri (New York New York United States)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "bbbc951fce61",
-   "company": "Citi",
-   "title": "2025 Wealth Management Summer Internship, Dubai, UAE (UAE Nationals preferred)",
-   "location": "Dubai United Arab Emirates",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/XMLNAME-2025-Wealth-Management-Summer-Internship--Dubai--UAE--UAE-Nationals-preferred-_25820546",
-   "reasons": [
-    "sede fuori criteri (Dubai United Arab Emirates)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "f3ed830b1ef0",
-   "company": "Citi",
-   "title": "Early Career Program Manager - Assistant Vice President",
-   "location": "Chennai  India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Chennai--India/Early-Career-Program-Manager---Assistant-Vice-President_261017163-1",
-   "reasons": [
-    "sede fuori criteri (Chennai  India)",
-    "richiede esperienza: non è un programma per neolaureati"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "b5ae2b8bb151",
-   "company": "Citi",
-   "title": "Mehnaty Graduate Program (UAE Nationals Only)",
-   "location": "Dubai United Arab Emirates",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/REGISTER---Apprenticeship-Programmes-2025Dubai--Mehnaty--_25848278",
-   "reasons": [
-    "sede fuori criteri (Dubai United Arab Emirates)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "f5086a6a5b83",
-   "company": "Citi",
-   "title": "Fresh Graduate - Finance, Economics, Mathematics, Accounting, Business Administration, Commerce",
-   "location": "Taguig  Philippines",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Fresh-Graduate---Finance--Economics--Mathematics--Accounting--Business-Administration--Commerce_24743918-1",
-   "reasons": [
-    "sede fuori criteri (Taguig  Philippines)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "a22807cb0671",
-   "company": "Citi",
-   "title": "Graduan Career Fair  - Custody Asset Servicing Analyst / Senior Analyst",
-   "location": "Kuala Lumpur Selangor Malaysia",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Kuala-Lumpur-Selangor-Malaysia/Graduan-Career-Fair----Custody-Asset-Servicing-Analyst---Senior-Analyst_25868749",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Kuala Lumpur Selangor Malaysia)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "6ad9f7a58c70",
-   "company": "Citi",
-   "title": "SUPER DAY KYC Operations Analyst",
-   "location": "Kuala Lumpur Selangor Malaysia",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Kuala-Lumpur-Selangor-Malaysia/FRESH-GRADUATES-KYC-Operations-Analyst_25906408-2",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Kuala Lumpur Selangor Malaysia)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "c1e95477a09d",
-   "company": "Citi",
-   "title": "Job Requisition: 25843173 Citi India Apprenticeship Program - SS Ops",
-   "location": "Mumbai Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Job-Requisition--25843173-Citi-India-Apprenticeship-Program---SS-Ops_25843180",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Mumbai Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "f485c9369cfc",
-   "company": "Citi",
-   "title": "Retail Banking Operations - Financial Servicing & Accounting",
-   "location": "Pune Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Retail-Banking-Operations---Financial-Servicing---Accounting_261008767",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Pune Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "cadcf84cd604",
-   "company": "Citi",
-   "title": "Reference Data Management Representative",
-   "location": "Gurugram Haryana India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Gurugram-Haryana-India/Ref-Data-Mgmt-Rep-5---C05---Gurugram_26992902",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Gurugram Haryana India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "a25fdae111c0",
-   "company": "Citi",
-   "title": "2025 Corporate Banking Full Time Analyst Program - Mexico",
-   "location": "Ciudad De Mexico Distrito Federal Mexico",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/XMLNAME-2025-Corporate-Banking-Full-Time-Analyst-Program---Mexico_24801282",
-   "reasons": [
-    "sede fuori criteri (Ciudad De Mexico Distrito Federal Mexico)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "1d89c0fc38ec",
-   "company": "Citi",
-   "title": "Customer Solutions Officer",
-   "location": "2 Locations",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Customer-Solutions-Officer_25913692-1",
-   "reasons": [
-    "non è uno stage né un graduate programme"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "3d7ac6bf5939",
-   "company": "Citi",
-   "title": "Officer, Cash and Trade Processing",
-   "location": "Dhaka  Bangladesh",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dhaka--Bangladesh/Officer--Cash-and-Trade-Processing_21376205",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Dhaka  Bangladesh)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "be97a19d3806",
-   "company": "Citi",
-   "title": "Officer, Cash and Trade Processing",
-   "location": "Dhaka  Bangladesh",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dhaka--Bangladesh/Officer--Cash-and-Trade-Processing_21376214",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Dhaka  Bangladesh)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "9ea2c3a1a1db",
-   "company": "Citi",
-   "title": "2025 Debt Capital Markets, Full time Analyst  - Mexico",
-   "location": "Ciudad De Mexico Distrito Federal Mexico",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/XMLNAME-2025-Debt-Capital-Markets--Full-time-Analyst----Mexico_24802216",
-   "reasons": [
-    "sede fuori criteri (Ciudad De Mexico Distrito Federal Mexico)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "5eb03d468238",
-   "company": "Citi",
-   "title": "Reference Data Management Representative",
-   "location": "Pune Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Reference-Data-Management-Representative_261005246",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Pune Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "66e1d0e5283e",
-   "company": "Citi",
-   "title": "2025 LATAM Markets Analyst Program - Colombia",
-   "location": "Bogota  Colombia",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Bogota--Colombia/XMLNAME-2025-LATAM-Markets-Analyst-Program---Colombia_25831823",
-   "reasons": [
-    "sede fuori criteri (Bogota  Colombia)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "8b3c3ca78d07",
-   "company": "Citi",
-   "title": "Banking, Corporate Banking, Placement Analyst, Copenhagen - Denmark, 2027 - January Start",
-   "location": "Copenhagen  Denmark",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Copenhagen--Denmark/Banking--Corporate-Banking--Placement-Analyst--Copenhagen---Denmark--2027---January-Start_26993494",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Copenhagen  Denmark)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "856209157e27",
-   "company": "Citi",
-   "title": "Banking – Commercial Banking, Internship, São Paulo – Brazil, 2027",
-   "location": "Sao Paulo Sao Paulo Brazil",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Sao-Paulo-Sao-Paulo-Brazil/Banking---Commercial-Banking--Internship--So-Paulo---Brazil--2027_261009109",
-   "reasons": [
-    "sede fuori criteri (Sao Paulo Sao Paulo Brazil)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "8c870143892f",
-   "company": "Citi",
-   "title": "Banking – Commercial Banking, Internship, Ribeirão Preto – Brazil, 2027",
-   "location": "Ribeirao Preto Sao Paulo Brazil",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ribeirao-Preto-Sao-Paulo-Brazil/Banking---Commercial-Banking--Internship--Ribeiro-Preto---Brazil--2027_261017095",
-   "reasons": [
-    "sede fuori criteri (Ribeirao Preto Sao Paulo Brazil)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "e276ad292f73",
-   "company": "Citi",
-   "title": "Technology - Application Development, Placement Analyst, Belfast 2027",
-   "location": "Belfast  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Technology---Application-Development--Placement-Analyst--Belfast-2027_261002927",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Belfast  United Kingdom)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "3179c153ac5a",
-   "company": "Citi",
-   "title": "Banking – Corporate Baking, Internship, Bogotá – Colombia, 2026",
-   "location": "Bogota  Colombia",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Bogota--Colombia/Banking---Corporate-Baking--Internship--Bogot---Colombia--2026_25909660",
-   "reasons": [
-    "sede fuori criteri (Bogota  Colombia)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "eec6539e945d",
-   "company": "Citi",
-   "title": "Banking – Corporate Banking, Internship, São Paulo – Brazil, 2027",
-   "location": "Sao Paulo Sao Paulo Brazil",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Sao-Paulo-Sao-Paulo-Brazil/Banking---Corporate-Banking--Internship--So-Paulo---Brazil--2027_261017506",
-   "reasons": [
-    "sede fuori criteri (Sao Paulo Sao Paulo Brazil)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "458f951edb83",
-   "company": "Citi",
-   "title": "Markets – Sales and Trading, Internship, São Paulo - Brazil, 2027",
-   "location": "Sao Paulo Sao Paulo Brazil",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Sao-Paulo-Sao-Paulo-Brazil/Markets---Sales-and-Trading--Internship--So-Paulo---Brazil--2027_261017472",
-   "reasons": [
-    "sede fuori criteri (Sao Paulo Sao Paulo Brazil)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "ab7a049be27c",
-   "company": "Citi",
-   "title": "Fund Accounting Specialist 5",
-   "location": "Gurgaon Haryana India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Gurgaon-Haryana-India/Fund-Accounting-Specialist-5_25834899",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Gurgaon Haryana India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "ab87e896aeb3",
-   "company": "Citi",
-   "title": "Citi India Apprenticeship Program - Corporate Banking",
-   "location": "Mumbai Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Citi-India-Apprenticeship-Program---Corporate-Banking_25849760",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Mumbai Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "210f2deee5dd",
-   "company": "Citi",
-   "title": "Citi India Apprenticeship Program",
-   "location": "Mumbai Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Citi-India-Apprenticeship-Program_25854531",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Mumbai Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "4dc85837a93c",
-   "company": "Citi",
-   "title": "Citi India Apprenticeship Program - Treasury and Trade Solutions",
-   "location": "Mumbai Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Citi-India-Apprenticeship-Program---Treasury-and-Trade-Solutions_25873675",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Mumbai Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "54c7ba2f275d",
-   "company": "Citi",
-   "title": "Intelligence Senior Analyst",
-   "location": "Tampa Florida United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Intelligence-Senior-Analyst_26989998",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Tampa Florida United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "87cc5fffbaef",
-   "company": "Citi",
-   "title": "Technology - Infrastructure, Full-Time Analyst, Hungary - Budapest, 2027",
-   "location": "Budapest  Hungary",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Budapest--Hungary/Technology---Infrastructure--Full-Time-Analyst--Hungary---Budapest--2027_261006356",
-   "reasons": [
-    "sede fuori criteri (Budapest  Hungary)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "a10a29340fc6",
-   "company": "Citi",
-   "title": "Banamex | Trainee Banca Empresarial",
-   "location": "Zapopan Jalisco Mexico",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Zapopan-Jalisco-Mexico/Banamex---Trainee-Banca-Empresarial_261012424",
-   "reasons": [
-    "sede fuori criteri (Zapopan Jalisco Mexico)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "4d9be5ff39b2",
-   "company": "Citi",
-   "title": "AVP - Operations trainer",
-   "location": "DLF CYBERCITY 12B",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/DLF-CYBERCITY-12B/AVP---Operations-trainer_25911357",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (DLF CYBERCITY 12B)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "0a614f6b6ead",
-   "company": "Citi",
-   "title": "Technology, Application Development, Full Time Analyst, Irving - USA, 2027",
-   "location": "Irving Texas United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Technology--Application-Development--Full-Time-Analyst--Irving---USA--2027_261004387",
-   "reasons": [
-    "sede fuori criteri (Irving Texas United States)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "d51518cb8bd0",
-   "company": "Citi",
-   "title": "Functions - Finance, Full Time Associate, Buffalo - USA, 2027",
-   "location": "Getzville New York United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Getzville-New-York-United-States/Functions---Finance--Full-Time-Associate--Buffalo---USA--2027_261008026",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Getzville New York United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "8081d4949631",
-   "company": "Citi",
-   "title": "U.S. Consumer Cards - Full-Time Analyst, Wilmington, DE - USA, 2027",
-   "location": "Wilmington Delaware United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Wilmington-Delaware-United-States/US-Consumer-Cards---Full-Time-Analyst--Wilmington--DE---USA--2027_261005759",
-   "reasons": [
-    "sede fuori criteri (Wilmington Delaware United States)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "fd47f44e1741",
-   "company": "Citi",
-   "title": "U.S. Consumer Cards - Full-Time Leadership Associate, Wilmington, DE - USA, 2027",
-   "location": "Wilmington Delaware United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Wilmington-Delaware-United-States/US-Consumer-Cards---Full-Time-Leadership-Associate--Wilmington--DE---USA--2027_261005776",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Wilmington Delaware United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "89a711b660d9",
-   "company": "Citi",
-   "title": "U.S. Consumer Cards Summer Leadership Associate, Jacksonville, FL - USA 2027",
-   "location": "Jacksonville Florida United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jacksonville-Florida-United-States/US-Consumer-Cards-Summer-Leadership-Associate--Jacksonville--FL---USA-2027_261007227",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Jacksonville Florida United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "b721918fd5cd",
-   "company": "Citi",
-   "title": "U.S. Consumer Cards Summer Leadership Associate, Wilmington, DE - USA 2027",
-   "location": "Wilmington Delaware United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Wilmington-Delaware-United-States/US-Consumer-Cards-Summer-Leadership-Associate--Wilmington--DE---USA-2027_261007220",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Wilmington Delaware United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "c851921f4a69",
-   "company": "Citi",
-   "title": "U.S. Consumer Cards Summer Leadership Associate, New York, NY - USA 2027",
-   "location": "New York New York United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/US-Consumer-Cards-Summer-Leadership-Associate--New-York--NY---USA-2027_261007222",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (New York New York United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "57dba23fc0ba",
-   "company": "Citi",
-   "title": "Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027",
-   "location": "London  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Client---Citi-Institutional-Credit-Management--Full-Time-Analyst--London--UK-2027_261014346",
-   "reasons": [
-    "sede fuori criteri (London  United Kingdom)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "b018597cab6d",
-   "company": "Citi",
-   "title": "KDB+ Developer - Training Provided (Assistant Vice President)",
-   "location": "Singapore  Singapore",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/KDB--Developer--Equities-Electronic-Trading-Analytics--Assistant-Vice-President-_261007327",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Singapore  Singapore)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "934e7bf29c8d",
-   "company": "Citi",
-   "title": "Fraud Specialist - Train On-Site Home Office Program - Salary up to $21.05/hour",
-   "location": "San Antonio Texas United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/San-Antonio-Texas-United-States/Fraud-Specialist---Train-On-Site-Home-Office-Program---Salary-up-to--2105-hour_261004702",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (San Antonio Texas United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "5ff28e35ca3a",
-   "company": "Citi",
-   "title": "Fraud Specialist - Train On-Site Home Office Program - Salary up to $21/hour",
-   "location": "Ofallon Missouri United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ofallon-Missouri-United-States/Fraud-Specialist---Train-On-Site-Home-Office-Program---Salary-up-to--21-hour_261005166",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Ofallon Missouri United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "440152afe8dd",
-   "company": "Citi",
-   "title": "Credit Specialist - Train On-Site Home Office Program - Salary up to $20.70/hour",
-   "location": "Meridian Idaho United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Meridian-Idaho-United-States/Credit-Specialist---Train-On-Site-Home-Office-Program---Salary-up-to--2070-hour_261009900",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Meridian Idaho United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "c4db266a884e",
-   "company": "Citi",
-   "title": "Credit Specialist - Train On-Site Home Office Program - Salary up to $20.70/hour",
-   "location": "Johnson City Tennessee United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Johnson-City-Tennessee-United-States/Credit-Specialist---Train-On-Site-Home-Office-Program---Salary-up-to--2070-hour_261010525",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Johnson City Tennessee United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "471662158658",
-   "company": "Citi",
-   "title": "Customer Service Specialist - Train On-Site Home Office Program - Salary up to $21/hour",
-   "location": "4600 HOUSTON RD BLDG 2 FLORENCE",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/4600-HOUSTON-RD-BLDG-2-FLORENCE/Florence-Customer-Service-Advocate---Train-On-Site-Home-Office-Program---Salary-up-to--21-hour_26995520",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (4600 HOUSTON RD BLDG 2 FLORENCE)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "5abce9914445",
-   "company": "Citi",
-   "title": "Fraud Specialist - Train On-Site Home Office Program - Salary up to $21 an hour",
-   "location": "Jacksonville Florida United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jacksonville-Florida-United-States/Fraud-Specialist---Train-On-Site-Home-Office-Program---Salary-up-to--21-hour_261002141",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Jacksonville Florida United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "9dfc7e06eb40",
-   "company": "Citi",
-   "title": "Customer Service Specialist - Train On-Site Home Office Program - Salary up to $21/hour",
-   "location": "Tucson Arizona United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tucson-Arizona-United-States/Customer-Service-Specialist---Train-On-Site-Home-Office-Program---Salary-up-to--21-hour_261005089",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Tucson Arizona United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "54d26e369b8a",
-   "company": "Citi",
-   "title": "Customer Service Advocate - Train On-Site Home Office Program - Salary up to $21/hour",
-   "location": "Jacksonville Florida United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jacksonville-Florida-United-States/Customer-Service-Advocate---Train-On-Site-Home-Office-Program---Salary-up-to--21-hour_261014963",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Jacksonville Florida United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "493d6158a3f2",
-   "company": "Citi",
-   "title": "Collections Specialist - Train Onsite Work from Home. Salary up to $20/hourly - Johnson City, TN",
-   "location": "Johnson City Tennessee United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Johnson-City-Tennessee-United-States/Collections-Specialist---Train-Onsite-Work-from-Home-Salary-up-to--20-hourly---Johnson-City--TN_26975926",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Johnson City Tennessee United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "cfbce10945ae",
-   "company": "Citi",
-   "title": "Banking - Investment Banking, Full Time Analyst, Houston - US 2027",
-   "location": "Houston Texas United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Houston-Texas-United-States/Banking---Investment-Banking--Full-Time-Analyst--Houston---US-2027_26978694",
-   "reasons": [
-    "sede fuori criteri (Houston Texas United States)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "380246de9498",
-   "company": "Citi",
-   "title": "NAM Corporate Credit Underwriter – Energy, Senior Vice President",
-   "location": "Houston Texas United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Houston-Texas-United-States/NAM-Corporate-Credit-Underwriter---Energy--Senior-Vice-President_25924817",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Houston Texas United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "c38aaf040a24",
-   "company": "Citi",
-   "title": "Tax Analyst (Tax reporting FATCA CRS) Officer",
-   "location": "Mumbai Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Office--Tax-Analyst-2--Tax-reporting--FATCA--CRS-_25900127",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Mumbai Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "963a2e513f75",
-   "company": "Citi",
-   "title": "Tax Specialist (Tax reporting FATCA)",
-   "location": "Mumbai Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Officer--Tax-Specialist--Tax-reporting-FATCA-_25901107",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Mumbai Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "1e2f767d0487",
-   "company": "Citi",
-   "title": "Tax Analyst (Tax reporting FATCA CRS) Officer",
-   "location": "Mumbai Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Office--Tax-Analyst--Tax-reporting--FATCA--CRS-_25900105",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Mumbai Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "f46c65e0bc5e",
-   "company": "Citi",
-   "title": "Officer - HR Benefits Analyst 1, Philippines (Hybrid)",
-   "location": "Taguig  Philippines",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Officer---HR-Benefits-Analyst-1--Philippines--Hybrid-_25821211",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Taguig  Philippines)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "b077e6a0c087",
-   "company": "Citi",
-   "title": "Officer - HR Benefits Analyst 1, Philippines (Hybrid)",
-   "location": "Taguig  Philippines",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Officer---HR-Benefits-Analyst-1--Philippines--Hybrid-_25821219",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Taguig  Philippines)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "3144d3ed6083",
-   "company": "Citi",
-   "title": "Officer - HR Benefits Analyst 1, Philippines (Hybrid)",
-   "location": "Taguig  Philippines",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Officer---HR-Benefits-Analyst-1--Philippines--Hybrid-_25821220",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Taguig  Philippines)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "4b09932e3748",
-   "company": "Citi",
-   "title": "Facility Operations Analyst",
-   "location": "Mumbai Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Facility-Operations-Analyst_26997866",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Mumbai Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "3279d6cfc3bc",
-   "company": "Citi",
-   "title": "Banamex - Ejecutivo Implant Hermosillo",
-   "location": "Hermosillo Sonora Mexico",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Hermosillo-Sonora-Mexico/Banamex---Ejecutivo-Implant-Hermosillo_25899989",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Hermosillo Sonora Mexico)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "638062fae49b",
-   "company": "Citi",
-   "title": "Ejecutivo Implant",
-   "location": "Mexicali Baja California Mexico",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mexicali-Baja-California-Mexico/Ejecutivo-Implant_25918917",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Mexicali Baja California Mexico)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "5a252d294387",
-   "company": "Citi",
-   "title": "Asset Servicing Senior Analyst",
-   "location": "Pune Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Asset-Servicing-Senior-Analyst_26935362",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Pune Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "0720931f3cb2",
-   "company": "Citi",
-   "title": "Asset Servicing Senior Analyst",
-   "location": "Pune Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Asset-Servicing-Senior-Analyst_26935363",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Pune Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "9e250535f8c5",
-   "company": "Citi",
-   "title": "Market Operations Junior Analyst Program Hybrid",
-   "location": "Getzville New York United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Getzville-New-York-United-States/Market-Operations-Junior-Analyst-Program-Hybrid_26991391-1",
-   "reasons": [
-    "sede fuori criteri (Getzville New York United States)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "993ee28cba9f",
-   "company": "Citi",
-   "title": "Services Program Analyst- Dubai (UAE Nationals ONLY)",
-   "location": "Dubai United Arab Emirates",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/Services-Program-Analyst--Dubai--UAE-Nationals-ONLY-_261012961-1",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Dubai United Arab Emirates)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "b249d3c720a2",
-   "company": "Citi",
-   "title": "Program Management Sr Program Manager",
-   "location": "Tampa Florida United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Program-Management-Sr-Program-Manager_261003770",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Tampa Florida United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "54510947065e",
-   "company": "Citi",
-   "title": "Program Management Sr Analyst",
-   "location": "DLF CYBERCITY 12B",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/DLF-CYBERCITY-12B/Program-Management-Sr-Analyst---C12_25911326",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (DLF CYBERCITY 12B)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "fdaf00b76e1d",
-   "company": "Citi",
-   "title": "Program Management Jr Analyst",
-   "location": "DLF CYBERCITY 12B",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/DLF-CYBERCITY-12B/Program-Management-Jr-Analyst_26976210",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (DLF CYBERCITY 12B)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "99395aae972a",
-   "company": "Citi",
-   "title": "Program Management Intermediate Analyst",
-   "location": "DLF CYBERCITY 12B",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/DLF-CYBERCITY-12B/Program-Management-Intermediate-Analyst_261001626",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (DLF CYBERCITY 12B)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "92295880380e",
-   "company": "Citi",
-   "title": "Program Manager",
-   "location": "Belfast  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Program-Manager_261008562",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Belfast  United Kingdom)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "5dfd28f7f365",
-   "company": "Citi",
-   "title": "Program Management Analyst - C10 - DALIAN",
-   "location": "Dalian Shanghai China",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dalian-Shanghai-China/Program-Management-Analyst---C10---DALIAN_25823271-1",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Dalian Shanghai China)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "8a9c600d1766",
-   "company": "Citi",
-   "title": "Program Management Analyst - Korean Speaker",
-   "location": "Taguig  Philippines",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Program-Management-Analyst---Korean-Speaker_25887624",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Taguig  Philippines)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "f7c855fc1262",
-   "company": "Citi",
-   "title": "Program Management Lead",
-   "location": "Mississauga Ontario Canada",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Program-Management-Lead_25832561",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Mississauga Ontario Canada)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "44cacdf7781a",
-   "company": "Citi",
-   "title": "Program management Lead",
-   "location": "Kuala Lumpur Selangor Malaysia",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Kuala-Lumpur-Selangor-Malaysia/Program-management-Lead_26984916",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Kuala Lumpur Selangor Malaysia)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "e7a69dddd93b",
-   "company": "Citi",
-   "title": "Grants Analyst",
-   "location": "New York New York United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Grants-Analyst_261017945",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (New York New York United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "6350ff02e6d4",
-   "company": "Citi",
-   "title": "Java  Development Programmer Analyst",
-   "location": "Chennai Tamil Nadu India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Chennai-Tamil-Nadu-India/Java--Development-Programmer-Analyst_26999438",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Chennai Tamil Nadu India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "8a633157d7e9",
-   "company": "Citi",
-   "title": "Java Senior Programmer Analyst",
-   "location": "Chennai Tamil Nadu India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Chennai-Tamil-Nadu-India/Java-Senior-Programmer-Analyst_26995912",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Chennai Tamil Nadu India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "b79c2fd46104",
-   "company": "Citi",
-   "title": "Banking, Commercial Banking, Full Time Analyst, Paris - France 2027",
-   "location": "Paris  France",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Paris--France/Banking--Commercial-Banking--Full-Time-Analyst--Paris---France-2027_26996668",
-   "reasons": [
-    "sede fuori criteri (Paris  France)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "18e42ca644c4",
-   "company": "Citi",
-   "title": "Early Career Program Manager - Assistant Vice President",
-   "location": "Chennai Tamil Nadu India, Pune Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Chennai-Tamil-Nadu-India/Early-Career-Program-Manager---Assistant-Vice-President_261011644",
-   "reasons": [
-    "sede fuori criteri (Chennai Tamil Nadu India, Pune Maharashtra India)",
-    "richiede esperienza: non è un programma per neolaureati"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "76a7735ab525",
-   "company": "Citi",
-   "title": "Banking, Commercial Banking, Full Time Analyst, Stockholm - Sweden 2027",
-   "location": "Stockholm  Sweden",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Stockholm--Sweden/Banking--Commercial-Banking--Full-Time-Analyst--Stockholm---Sweden-2027_26993677",
-   "reasons": [
-    "sede fuori criteri (Stockholm  Sweden)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "34eb8e61061d",
-   "company": "Citi",
-   "title": "Banking, Commercial Banking, Full Time Analyst, Frankfurt - Germany 2027",
-   "location": "TAURUS",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/TAURUS/Banking--Commercial-Banking--Full-Time-Analyst--Frankfurt---Germany-2027_26993638",
-   "reasons": [
-    "sede fuori criteri (TAURUS)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "ec0b796f5567",
-   "company": "Citi",
-   "title": "Early Careers Program Management Senior Analyst",
-   "location": "Tampa Florida United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Early-Careers-Program-Management-Senior-Analyst_261005973",
-   "reasons": [
-    "sede fuori criteri (Tampa Florida United States)",
-    "richiede esperienza: non è un programma per neolaureati"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "8293fe387ada",
-   "company": "Citi",
-   "title": "Securities & Derivatives Analyst - Entry-Level Program",
-   "location": "Ciudad De Mexico Distrito Federal Mexico",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Securities---Derivatives-Analyst---Entry-Level-Program_261019258",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Ciudad De Mexico Distrito Federal Mexico)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "8f65705c8f6d",
-   "company": "Citi",
-   "title": "Securities& Derivatives Analyst ( Entry level program)",
-   "location": "Bogota  Colombia",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Bogota--Colombia/Securities--Derivatives-Analyst---Entry-level-program-_261019222",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Bogota  Colombia)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "6ce123b5ba22",
-   "company": "Citi",
-   "title": "Assistant Vice President, Early Career Program  Manager - CHENNAI",
-   "location": "Chennai Tamil Nadu India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Chennai-Tamil-Nadu-India/Assistant-Vice-President--Early-Career-Program--Manager---CHENNAI_261010243",
-   "reasons": [
-    "sede fuori criteri (Chennai Tamil Nadu India)",
-    "richiede esperienza: non è un programma per neolaureati"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "38e4ec0a4929",
-   "company": "Citi",
-   "title": "Program Management Lead - C13 - Chennai",
-   "location": "DLF CYBERCITY 12B",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/DLF-CYBERCITY-12B/Program-Management-Lead---C13---Chennai_26933353-1",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (DLF CYBERCITY 12B)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "e90740dd3a0e",
-   "company": "Citi",
-   "title": "Operations - Full Time Analyst, Penang , 2026",
-   "location": "Penang Pulau Pinang (penang) Malaysia",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Penang-Pulau-Pinang-penang-Malaysia/Operations---Full-Time-Analyst--Penang---2026_26972919",
-   "reasons": [
-    "sede fuori criteri (Penang Pulau Pinang (penang) Malaysia)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "630a30002781",
-   "company": "Citi",
-   "title": "APAC Markets, 2025 Full Time Analyst, India",
-   "location": "Mumbai Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/APAC-Markets--2025-Full-Time-Analyst--India_25849780",
-   "reasons": [
-    "sede fuori criteri (Mumbai Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "5c0a2aa9e9c4",
-   "company": "Citi",
-   "title": "Technology-Infrastructure, Full Time Analyst, Philippines 2027",
-   "location": "Taguig  Philippines",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Technology-Infrastructure--Full-Time-Analyst--Philippines-2027_261004147",
-   "reasons": [
-    "sede fuori criteri (Taguig  Philippines)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "81709e377948",
-   "company": "Citi",
-   "title": "Technology- Cyber Security, Full Time Analyst, Philippines 2027",
-   "location": "Taguig  Philippines",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Technology--Cyber-Security--Full-Time-Analyst--Philippines-2027_261004140",
-   "reasons": [
-    "sede fuori criteri (Taguig  Philippines)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "d16d8f9aa951",
-   "company": "Citi",
-   "title": "Technology - Cyber Security, Full Time Analyst, Warsaw 2027",
-   "location": "Warsaw  Poland",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Warsaw--Poland/Technology---Cyber-Security--Full-Time-Analyst--Warsaw-2027_26999740",
-   "reasons": [
-    "sede fuori criteri (Warsaw  Poland)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "a409eb24fe07",
-   "company": "Citi",
-   "title": "Technology - Cybersecurity, Full-Time Analyst, Hungary - Budapest, 2027",
-   "location": "Budapest  Hungary",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Budapest--Hungary/Technology---Cybersecurity--Full-Time-Analyst--Hungary---Budapest--2027_261006357",
-   "reasons": [
-    "sede fuori criteri (Budapest  Hungary)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "5af6da483b05",
-   "company": "Citi",
-   "title": "Technology- Application Development, Full Time Analyst, Singapore 2027",
-   "location": "Singapore  Singapore",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Technology--Application-Development--Full-Time-Analyst--Singapore-2027_261005876",
-   "reasons": [
-    "sede fuori criteri (Singapore  Singapore)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "c523ea4262dc",
-   "company": "Citi",
-   "title": "Corporate Banking Full Time Analyst, Dubai, UAE 2027",
-   "location": "Dubai United Arab Emirates",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/Corporate-Banking-Full-Time-Analyst--Dubai--UAE-2027_261008789-1",
-   "reasons": [
-    "sede fuori criteri (Dubai United Arab Emirates)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "98e7a54f2118",
-   "company": "Citi",
-   "title": "Technology, Production Support, Full Time Analyst, Mississauga, Canada, 2027",
-   "location": "Mississauga Ontario Canada",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Technology--Production-Support--Full-Time-Analyst--Mississauga--Canada--2027_261003387",
-   "reasons": [
-    "sede fuori criteri (Mississauga Ontario Canada)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "af1c4a1ea7e9",
-   "company": "Citi",
-   "title": "Banking, Corporate Banking, Full Time Analyst, Amsterdam - Netherlands, 2027",
-   "location": "Amsterdam  Netherlands",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Amsterdam--Netherlands/Banking--Corporate-Banking--Full-Time-Analyst--Amsterdam---Netherlands--2027_26991007",
-   "reasons": [
-    "sede fuori criteri (Amsterdam  Netherlands)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "a1b9c1f4a563",
-   "company": "Citi",
-   "title": "Banking, Investment Banking, Full Time Analyst, Stockholm – Sweden 2027",
-   "location": "Stockholm  Sweden",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Stockholm--Sweden/Banking--Investment-Banking--Full-Time-Analyst--Stockholm---Sweden-2027_26993432",
-   "reasons": [
-    "sede fuori criteri (Stockholm  Sweden)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "c801bb5cd15e",
-   "company": "Citi",
-   "title": "Banking, Investment Banking, Full-Time Analyst, Tel Aviv - Israel 2027",
-   "location": "Tel Aviv  Israel",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tel-Aviv--Israel/Banking--Investment-Banking--Full-Time-Analyst--Tel-Aviv---Israel-2027_26997894",
-   "reasons": [
-    "sede fuori criteri (Tel Aviv  Israel)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "1404cfe35e32",
-   "company": "Citi",
-   "title": "Banking - Commercial Banking, Full Time Analyst, Korea, Republic of – APAC, 2027",
-   "location": "Seoul  Korea, Republic Of",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Seoul--Korea-Republic-Of/Banking---Commercial-Banking--Full-Time-Analyst--Korea--Republic-of---APAC--2027_26997014",
-   "reasons": [
-    "sede fuori criteri (Seoul  Korea, Republic Of)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "8ab1dcf10809",
-   "company": "Citi",
-   "title": "Banking, Corporate Banking, Full Time Analyst, Paris - France, 2027 - January Start",
-   "location": "Paris  France",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Paris--France/Banking--Corporate-Banking--Full-Time-Analyst--Paris---France--2027_26992880",
-   "reasons": [
-    "sede fuori criteri (Paris  France)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "94e4650cef67",
-   "company": "Citi",
-   "title": "Human Resources - Full-Time Analyst, United Kingdom - Belfast, 2027 (2026 Summer Intern Converts Only)",
-   "location": "Belfast  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Human-Resources---Full-Time-Analyst--United-Kingdom---Belfast--2027--2026-Summer-Intern-Converts-Only-_261016957",
-   "reasons": [
-    "sede fuori criteri (Belfast  United Kingdom)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "acad7bc6ea49",
-   "company": "Citi",
-   "title": "国内新卒採用本選考 オペレーション部門（沖縄） フルタイム アナリスト (28卒) / Operations, Full-Time Analyst, Okinawa - Japan (Class of 2028)",
-   "location": "Naha-shi Tokyo Japan",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Naha-shi-Tokyo-Japan/-------28----Operations--Full-Time-Analyst--Okinawa---Japan--Class-of-2028-_261011586",
-   "reasons": [
-    "sede fuori criteri (Naha-shi Tokyo Japan)"
-   ],
-   "origin": "auto",
-   "kind": "graduate"
-  },
-  {
-   "id": "792aedaf32df",
-   "company": "Citi",
-   "title": "Full Time Universal Banker - Palisades Branch (On Site)",
-   "location": "Washington District Of Columbia United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Washington-District-Of-Columbia-United-States/Full-Time-Universal-Banker---Palisades-Branch--On-Site-_24818268",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Washington District Of Columbia United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "39aee265dc31",
-   "company": "Citi",
-   "title": "Full Time Head Universal Banker - Temple City Branch (Bilingual Mandarin Preferred)",
-   "location": "Temple City California United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Temple-City-California-United-States/Full-Time-Head-Universal-Banker---Temple-City-Branch--Bilingual-Mandarin-Preferred-_24807833",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Temple City California United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "6d149382ac41",
-   "company": "Citi",
-   "title": "Full Stack Developer",
-   "location": "1/124, SHIVAJI GARDENS, MOONLI",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/1124-SHIVAJI-GARDENS-MOONLI/Full-Stack-Developer_26996731",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (1/124, SHIVAJI GARDENS, MOONLI)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "3e5ec70def88",
-   "company": "Citi",
-   "title": "Java Full stack Developer",
-   "location": "DLF CYBERCITY 12B",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/DLF-CYBERCITY-12B/Java-Full-stack-Developer_261015315",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (DLF CYBERCITY 12B)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "8ed8e64e3008",
-   "company": "Citi",
-   "title": "Senior .NET Full Stack Developer",
-   "location": "Pune Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-NET-Full-Stack-Developer_26992810",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Pune Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "801842d9d544",
-   "company": "Citi",
-   "title": "Java Python full stack developer",
-   "location": "Pune Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Java-Python-full-stack-developer_26999005",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Pune Maharashtra India)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "947dae58a493",
-   "company": "Citi",
-   "title": "Java Full Stack Developer",
-   "location": "1/124, SHIVAJI GARDENS, MOONLI",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/1124-SHIVAJI-GARDENS-MOONLI/Java-Full-Stack-Developer_261007005",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (1/124, SHIVAJI GARDENS, MOONLI)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "f3083d97f5fa",
-   "company": "Citi",
-   "title": "Full Stack Developer",
-   "location": "Irving Texas United States",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Applications-Development-Sr-Programmer-Analyst---C12---IRVING_261011970",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Irving Texas United States)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "f07279a8b0e8",
-   "company": "Citi",
-   "title": "Full Stack Developer",
-   "location": "Mississauga Ontario Canada",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Applications-Development-Sr-Programmer-Analyst---C12---MISSISSAUGA_25834648",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Mississauga Ontario Canada)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "721a346937ca",
-   "company": "Citi",
-   "title": "Full Stack Angular UI Developer",
-   "location": "2 Locations",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Full-Stack-Angular-UI-Developer_261008533-1",
-   "reasons": [
-    "non è uno stage né un graduate programme"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "b9938a473ac1",
-   "company": "Citi",
-   "title": "Full Stack Senior Java Lead",
-   "location": "2 Locations",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jersey-City-New-Jersey-United-States/Full-Stack-Senior-Java-Lead_261007210",
    "reasons": [
     "non è uno stage né un graduate programme"
    ],
@@ -3578,13 +1825,14 @@
    "kind": ""
   },
   {
-   "id": "269b9a0f05e8",
+   "id": "aa7216ef8567",
    "company": "Deutsche Bank",
-   "title": "Internship Private Equity, Club Deal Team (f/m/x)",
-   "location": "Milano Via Turati 25-27",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship-Private-Equity--Club-Deal--Team--f-m-x-_R0435115",
+   "title": "Internship - Corporate Coverage Switzerland (F/M/X)",
+   "location": "Zürich Uraniastrasse 9",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Zrich-Uraniastrasse-9/Internship---Corporate-Coverage-Switzerland--F-M-X-_R0460621",
    "reasons": [
-    "durata oltre i 3 mesi: 6 mesi"
+    "durata oltre i 3 mesi: 6 mesi",
+    "partenza non estiva"
    ],
    "origin": "auto",
    "kind": "stage"
@@ -3595,18 +1843,6 @@
    "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
    "location": "Milano Via Turati 25-27",
    "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455361",
-   "reasons": [
-    "durata oltre i 3 mesi: 6/6 mesi"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "3f6c92b5fdd3",
-   "company": "Deutsche Bank",
-   "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
-   "location": "Milano Via Turati 25-27",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455356",
    "reasons": [
     "durata oltre i 3 mesi: 6/6 mesi"
    ],
@@ -3639,18 +1875,6 @@
    "kind": ""
   },
   {
-   "id": "e34991c11681",
-   "company": "Deutsche Bank",
-   "title": "Director, Relationship Manager Geneva (CE)",
-   "location": "Geneva Place des Bergues 3",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Geneva-Place-des-Bergues-3/Director--Relationship-Manager-Geneva--CE-_R0426863-1",
-   "reasons": [
-    "non è uno stage né un graduate programme"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
    "id": "8b42f1ae5118",
    "company": "Deutsche Bank",
    "title": "Corporate Banking Coverage (CBC), Industrials, Infrastructure & Energy",
@@ -3659,6 +1883,18 @@
    "reasons": [
     "non è uno stage né un graduate programme",
     "sede fuori criteri (New York, 1 Columbus Circle)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
+   "id": "e34991c11681",
+   "company": "Deutsche Bank",
+   "title": "Director, Relationship Manager Geneva (CE)",
+   "location": "Geneva Place des Bergues 3",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Geneva-Place-des-Bergues-3/Director--Relationship-Manager-Geneva--CE-_R0426863-1",
+   "reasons": [
+    "non è uno stage né un graduate programme"
    ],
    "origin": "auto",
    "kind": ""
@@ -3758,42 +1994,6 @@
    ],
    "origin": "auto",
    "kind": ""
-  },
-  {
-   "id": "9c65f98776b6",
-   "company": "Deutsche Bank",
-   "title": "Investment Bank – Local Intern China",
-   "location": "Shanghai Two IFC, Beijing China Central Place",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Shanghai-Two-IFC/Investment-Bank---Local-Intern-China_R0391022",
-   "reasons": [
-    "sede fuori criteri (Shanghai Two IFC, Beijing China Central Place)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "05877c5513f1",
-   "company": "Deutsche Bank",
-   "title": "Corporate Bank – Local Intern China",
-   "location": "Shanghai Two IFC, Beijing China Central Place",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Shanghai-Two-IFC/Corporate-Bank---Local-Intern-China_R0390987",
-   "reasons": [
-    "sede fuori criteri (Shanghai Two IFC, Beijing China Central Place)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
-  },
-  {
-   "id": "83eea55cc5ec",
-   "company": "Deutsche Bank",
-   "title": "CFO Intern",
-   "location": "(do not use) Mumbai Nirlon Knowledge Pk B1, Pune - Business Bay",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/do-not-use-Mumbai-Nirlon-Knowledge-Pk-B1/CFO-Intern_R0415916",
-   "reasons": [
-    "sede fuori criteri ((do not use) Mumbai Nirlon Knowledge Pk B1, Pune - Business Bay)"
-   ],
-   "origin": "auto",
-   "kind": "stage"
   },
   {
    "id": "f2908bedfdbd",
@@ -4062,6 +2262,84 @@
    "reasons": [
     "non è uno stage né un graduate programme",
     "sede fuori criteri ((do not use) Bangalore, Velankani Tech Park)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
+   "id": "39858aebfa3b",
+   "company": "Deutsche Bank",
+   "title": "Clearing and Settlement Analyst, AS",
+   "location": "Jaipur",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Jaipur/Clearing-and-Settlement-Analyst--AS_R0457267",
+   "reasons": [
+    "non è uno stage né un graduate programme",
+    "sede fuori criteri (Jaipur)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
+   "id": "cbe9e3865cd3",
+   "company": "Deutsche Bank",
+   "title": "Clearing and Settlement Analyst, NCT",
+   "location": "Bangalore Velankani ISC",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Bangalore-Velankani-ISC/Clearing-and-Settlement-Analyst--NCT_R0457260",
+   "reasons": [
+    "non è uno stage né un graduate programme",
+    "sede fuori criteri (Bangalore Velankani ISC)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
+   "id": "f0a529804e9f",
+   "company": "Deutsche Bank",
+   "title": "Clearing and Settlement Analyst, NCT",
+   "location": "Bangalore Velankani ISC",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Bangalore-Velankani-ISC/Clearing-and-Settlement-Analyst--NCT_R0457318",
+   "reasons": [
+    "non è uno stage né un graduate programme",
+    "sede fuori criteri (Bangalore Velankani ISC)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
+   "id": "00443cb5ccb8",
+   "company": "Deutsche Bank",
+   "title": "Clearing and Settlement Analyst, NCT",
+   "location": "Bangalore Velankani ISC",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Bangalore-Velankani-ISC/Clearing-and-Settlement-Analyst--NCT_R0457328",
+   "reasons": [
+    "non è uno stage né un graduate programme",
+    "sede fuori criteri (Bangalore Velankani ISC)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
+   "id": "2dc98c01a4e2",
+   "company": "Deutsche Bank",
+   "title": "Clearing and Settlement Analyst, NCT",
+   "location": "Bangalore Velankani ISC",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Bangalore-Velankani-ISC/Clearing-and-Settlement-Analyst--NCT_R0457269",
+   "reasons": [
+    "non è uno stage né un graduate programme",
+    "sede fuori criteri (Bangalore Velankani ISC)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
+   "id": "acc7ca9a4571",
+   "company": "Deutsche Bank",
+   "title": "Clearing and Settlement Analyst, NCT",
+   "location": "Bangalore Velankani ISC",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Bangalore-Velankani-ISC/Clearing-and-Settlement-Analyst--NCT_R0457319",
+   "reasons": [
+    "non è uno stage né un graduate programme",
+    "sede fuori criteri (Bangalore Velankani ISC)"
    ],
    "origin": "auto",
    "kind": ""
@@ -4415,84 +2693,6 @@
    "kind": ""
   },
   {
-   "id": "79cf056023a6",
-   "company": "Deutsche Bank",
-   "title": "Compliance Advisor",
-   "location": "Brussels Avenue Marnix 13-15",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Brussels-Avenue-Marnix-13-15/Compliance-Officer_R0457321-4",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Brussels Avenue Marnix 13-15)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "1150c4e13780",
-   "company": "Deutsche Bank",
-   "title": "Operational Engineer –Custody Operations (Settlements / Asset Servicing), AVP",
-   "location": "Mumbai, Nirlon Knowledge Park",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Operational-Engineer--Custody-Operations--Settlements---Asset-Servicing---AVP_R0455484-1",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Mumbai, Nirlon Knowledge Park)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "01934df05c76",
-   "company": "Deutsche Bank",
-   "title": "Development Lead, Director",
-   "location": "Pune - Business Bay",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Pune---Business-Bay/Development-Lead--Director_R0439912",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Pune - Business Bay)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "41452a837a88",
-   "company": "Deutsche Bank",
-   "title": "Loan Operations Analyst",
-   "location": "Jaipur",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Jaipur/Loan-Operations-Analyst_R0461442",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Jaipur)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "16cb5e138136",
-   "company": "Deutsche Bank",
-   "title": "Compliance - Anti-Bribery and Corruption (ABC) Officer",
-   "location": "Manila Net Quad Center",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Manila-Net-Quad-Center/Compliance---Anti-Bribery-and-Corruption--ABC--Officer_R0397644",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Manila Net Quad Center)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "025af0f31074",
-   "company": "Deutsche Bank",
-   "title": "Business Functional Analyst, NCT",
-   "location": "Pune - Margarpatta",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Pune---Margarpatta/Business-Management-Analyst--NCT_R0453274",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Pune - Margarpatta)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
    "id": "301ad8b68f66",
    "company": "Deutsche Bank",
    "title": "AML Program Office - Assistant Vice President",
@@ -4526,6 +2726,19 @@
    "reasons": [
     "non è uno stage né un graduate programme",
     "sede fuori criteri (Frankfurt Taunusanlage 12)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
+   "id": "1150c4e13780",
+   "company": "Deutsche Bank",
+   "title": "Operational Engineer –Custody Operations (Settlements / Asset Servicing), AVP",
+   "location": "Mumbai, Nirlon Knowledge Park",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Operational-Engineer--Custody-Operations--Settlements---Asset-Servicing---AVP_R0455484-1",
+   "reasons": [
+    "non è uno stage né un graduate programme",
+    "sede fuori criteri (Mumbai, Nirlon Knowledge Park)"
    ],
    "origin": "auto",
    "kind": ""
@@ -4830,6 +3043,19 @@
    "kind": ""
   },
   {
+   "id": "7fb0b7d29413",
+   "company": "Deutsche Bank",
+   "title": "Business Architect Private Bank Germany (f/m/x)",
+   "location": "Frankfurt Theodor-H-A IBC",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Frankfurt-Theodor-H-A-IBC/Business-Architect-Private-Bank-Germany--d-m-w-_R0448074",
+   "reasons": [
+    "non è uno stage né un graduate programme",
+    "sede fuori criteri (Frankfurt Theodor-H-A IBC)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
    "id": "d8094bdcb5ce",
    "company": "Deutsche Bank",
    "title": "Operations Analyst, NCT",
@@ -4848,6 +3074,19 @@
    "title": "Operations Analyst, NCT",
    "location": "Pune - Margarpatta",
    "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Pune---Margarpatta/Operations-Analyst--NCT_R0454073",
+   "reasons": [
+    "non è uno stage né un graduate programme",
+    "sede fuori criteri (Pune - Margarpatta)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
+   "id": "4087c376a7eb",
+   "company": "Deutsche Bank",
+   "title": "Full Stack Engineer, AS",
+   "location": "Pune - Margarpatta",
+   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Pune---Margarpatta/Full-Stack-Engineer--AS_R0420945",
    "reasons": [
     "non è uno stage né un graduate programme",
     "sede fuori criteri (Pune - Margarpatta)"
@@ -5337,19 +3576,6 @@
    "kind": ""
   },
   {
-   "id": "a9b8db94b4f8",
-   "company": "Deutsche Bank",
-   "title": "Accounting Control Senior Analyst, AS",
-   "location": "Mumbai, Nirlon Knowledge Park",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Accounting-Control-Senior-Analyst--AS_R0444254",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Mumbai, Nirlon Knowledge Park)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
    "id": "b0b5a0508fa1",
    "company": "Intesa Sanpaolo",
    "title": "Cyber and Infrastructure Security Audit - Stage extra curriculare",
@@ -5431,8 +3657,7 @@
    "location": "Zurich",
    "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Strategic-Pricing---Product-Management-Intern-100---f-m-d-----Fixed-Term-Contract-of-6-12-months-_r-20118",
    "reasons": [
-    "durata oltre i 3 mesi: 6/12 mesi",
-    "partenza non estiva"
+    "durata oltre i 3 mesi: 6/12 mesi"
    ],
    "origin": "auto",
    "kind": "stage"
@@ -5484,6 +3709,19 @@
    "reasons": [
     "non è uno stage né un graduate programme",
     "sede fuori criteri (London)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
+   "id": "429307fa9051",
+   "company": "Julius Baer",
+   "title": "Compliance Officer, Compliance Controls",
+   "location": "Singapore",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Compliance-Officer--Compliance-Controls_r-20838-1",
+   "reasons": [
+    "non è uno stage né un graduate programme",
+    "sede fuori criteri (Singapore)"
    ],
    "origin": "auto",
    "kind": ""
@@ -5886,27 +4124,13 @@
    "kind": ""
   },
   {
-   "id": "4043d3af37d8",
+   "id": "e80ccc80d0b9",
    "company": "Julius Baer",
-   "title": "Portfolio Manager",
-   "location": "Singapore",
-   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Portfolio-Manager_r-19797-1",
+   "title": "Finance Business Partner – Corporate Functions 80% - 100% (f/m/d)",
+   "location": "Zurich",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Finance-Business-Partner---Corporate-Functions-80----100---f-m-d-_r-20867-1",
    "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Singapore)"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "c4110d0ecccb",
-   "company": "Julius Baer",
-   "title": "Corporate Actions Specialist",
-   "location": "Singapore",
-   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Corporate-Actions-Specialist_r-20042-1",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Singapore)"
+    "non è uno stage né un graduate programme"
    ],
    "origin": "auto",
    "kind": ""
@@ -6382,11 +4606,11 @@
    "kind": ""
   },
   {
-   "id": "d2de63440a16",
+   "id": "5d79f87b4aa8",
    "company": "Julius Baer",
    "title": "Software Engineer",
    "location": "Singapore",
-   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Software-Engineer_r-20550-2",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Software-Engineer_r-20285-2",
    "reasons": [
     "non è uno stage né un graduate programme",
     "sede fuori criteri (Singapore)"
@@ -6395,11 +4619,11 @@
    "kind": ""
   },
   {
-   "id": "5d79f87b4aa8",
+   "id": "d2de63440a16",
    "company": "Julius Baer",
    "title": "Software Engineer",
    "location": "Singapore",
-   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Software-Engineer_r-20285-2",
+   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Software-Engineer_r-20550-2",
    "reasons": [
     "non è uno stage né un graduate programme",
     "sede fuori criteri (Singapore)"
@@ -6825,19 +5049,6 @@
    "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Zurich/Asset---Liability-Manager---Finance-Treasury-and-Credit-100---f-m-d-_r-19491-1",
    "reasons": [
     "non è uno stage né un graduate programme"
-   ],
-   "origin": "auto",
-   "kind": ""
-  },
-  {
-   "id": "2e891f2da5b1",
-   "company": "Julius Baer",
-   "title": "Periodic Review Compliance Officer",
-   "location": "Singapore",
-   "url": "https://juliusbaer.wd3.myworkdayjobs.com/en-US/External/job/Singapore/Periodic-Review-Compliance-Officer_r-16561-2",
-   "reasons": [
-    "non è uno stage né un graduate programme",
-    "sede fuori criteri (Singapore)"
    ],
    "origin": "auto",
    "kind": ""
@@ -7943,6 +6154,44 @@
    "reasons": [
     "non è uno stage né un graduate programme",
     "sede fuori criteri (Barcelona, Spain)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
+   "id": "35d5e1be6dd7",
+   "company": "Satispay",
+   "title": "Head of AML Operations",
+   "location": "Luxembourg, Luxembourg",
+   "url": "https://jobs.ashbyhq.com/satispay/f620f480-791c-4fdf-9390-890a82823401",
+   "reasons": [
+    "non è uno stage né un graduate programme",
+    "sede fuori criteri (Luxembourg, Luxembourg)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
+   "id": "4174b7ae3379",
+   "company": "Satispay",
+   "title": "Head of AML Operations (Relocation to Luxembourg)",
+   "location": "Barcelona, Spain",
+   "url": "https://jobs.ashbyhq.com/satispay/f882aff6-1eac-484c-8b07-e22981d07325",
+   "reasons": [
+    "non è uno stage né un graduate programme",
+    "sede fuori criteri (Barcelona, Spain)"
+   ],
+   "origin": "auto",
+   "kind": ""
+  },
+  {
+   "id": "47c2dd930347",
+   "company": "Satispay",
+   "title": "Head of AML Operations (Relocation to Luxembourg)",
+   "location": "Milan, Italy",
+   "url": "https://jobs.ashbyhq.com/satispay/e778f69c-dd70-4018-be9a-513d55f96cd0",
+   "reasons": [
+    "non è uno stage né un graduate programme"
    ],
    "origin": "auto",
    "kind": ""
@@ -9262,7 +7511,7 @@
    "opens_hint": null,
    "count": 8,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "ok"
   },
   {
@@ -9277,7 +7526,7 @@
    "opens_hint": null,
    "count": 6,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "ok"
   },
   {
@@ -9292,7 +7541,7 @@
    "opens_hint": null,
    "count": 16,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "ok"
   },
   {
@@ -9307,7 +7556,7 @@
    "opens_hint": null,
    "count": 5,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "ok"
   },
   {
@@ -9322,7 +7571,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "ok"
   },
   {
@@ -9337,7 +7586,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "ok"
   },
   {
@@ -9350,9 +7599,9 @@
    "verified": false,
    "note": "Collegamento Workday sperimentale. Il 5 dicembre rispondeva 429 (troppe richieste): ora lo scraper riprova con attese crescenti.",
    "opens_hint": "Stage estivi di circa 10 settimane con partenza a luglio; candidature fino a fine marzo (dalla pagina ufficiale).",
-   "count": 113,
+   "count": 112,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "ok"
   },
   {
@@ -9367,7 +7616,7 @@
    "opens_hint": null,
    "count": 14,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "ok"
   },
   {
@@ -9380,9 +7629,9 @@
    "verified": false,
    "note": "Programmi 2027 inseriti come lead manuali. Portale senza API pubblica. Collegamento Workday sperimentale aggiunto il 5 dicembre 2026: se in Fonti compare un errore, la fonte va controllata a mano.",
    "opens_hint": null,
-   "count": 27,
+   "count": 26,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "ok"
   },
   {
@@ -9397,7 +7646,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9412,7 +7661,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9427,7 +7676,7 @@
    "opens_hint": "Candidature per le partenze di luglio e settembre: tra gennaio e marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9442,7 +7691,7 @@
    "opens_hint": "Recruiting a marzo 2027.",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9457,7 +7706,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9472,7 +7721,7 @@
    "opens_hint": "Candidature dal 5 al 15 novembre 2026 (per la partenza di marzo).",
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9487,7 +7736,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9502,7 +7751,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9517,7 +7766,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9532,7 +7781,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9547,7 +7796,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9562,7 +7811,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9577,7 +7826,7 @@
    "opens_hint": null,
    "count": 12,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "ok"
   },
   {
@@ -9592,7 +7841,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9607,7 +7856,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9620,9 +7869,9 @@
    "verified": false,
    "note": "Candidature su careers.db.com/students-graduates/search-programmes (dinamico). Collegamento Workday sperimentale aggiunto il 5 dicembre 2026: se in Fonti compare un errore, la fonte va controllata a mano.",
    "opens_hint": null,
-   "count": 143,
+   "count": 145,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "ok"
   },
   {
@@ -9637,7 +7886,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9650,10 +7899,10 @@
    "verified": false,
    "note": "Esistono annunci Summer Analyst 2027 a Zurigo e Ginevra (anche 10 settimane a Ginevra), ma le pagine non erano apribili dallo scraper: controllare a mano. Collegamento Workday sperimentale aggiunto il 5 dicembre 2026: se in Fonti compare un errore, la fonte va controllata a mano.",
    "opens_hint": null,
-   "count": 153,
-   "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
-   "run": "ok"
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "checked_at": "2027-01-01T12:51:36Z",
+   "run": "errore"
   },
   {
    "id": "azimut",
@@ -9667,7 +7916,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9682,7 +7931,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9697,7 +7946,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9712,7 +7961,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9727,7 +7976,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9742,7 +7991,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9757,7 +8006,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9772,7 +8021,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9787,7 +8036,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9802,7 +8051,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9817,7 +8066,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9832,7 +8081,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9847,7 +8096,7 @@
    "opens_hint": null,
    "count": 47,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "ok"
   },
   {
@@ -9862,7 +8111,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9875,9 +8124,9 @@
    "verified": true,
    "note": "API pubblica Ashby, trovata nella pagina carriere ufficiale (sonda del 5 dicembre 2026: 79 annunci, 2 stage a Milano).",
    "opens_hint": null,
-   "count": 66,
+   "count": 69,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "ok"
   },
   {
@@ -9892,7 +8141,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9907,7 +8156,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9922,7 +8171,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9937,7 +8186,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9952,7 +8201,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9967,7 +8216,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9982,7 +8231,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   },
   {
@@ -9997,7 +8246,7 @@
    "opens_hint": null,
    "count": 0,
    "error": "",
-   "checked_at": "2026-12-31T12:22:05Z",
+   "checked_at": "2027-01-01T12:51:36Z",
    "run": "manuale"
   }
  ],
@@ -10007,6 +8256,7 @@
   "0023eebf31b9",
   "0024676351f0",
   "0040240531ee",
+  "00443cb5ccb8",
   "0056e802240e",
   "00a9a51378a3",
   "00c19d1a6345",
@@ -10196,6 +8446,7 @@
   "2d9a81cf4cfc",
   "2d9c959fb3ac",
   "2da096424b16",
+  "2dc98c01a4e2",
   "2e2c32153029",
   "2e66b579387d",
   "2e6a8ee4f608",
@@ -10227,6 +8478,7 @@
   "34eb8e61061d",
   "355a58c76478",
   "358e7a94887f",
+  "35d5e1be6dd7",
   "35e47d2cac4a",
   "36df142d5473",
   "371c5c9b1d90",
@@ -10238,6 +8490,7 @@
   "3853fa52ef3a",
   "38e4ec0a4929",
   "394dcde46e1a",
+  "39858aebfa3b",
   "39a690e352eb",
   "39aee265dc31",
   "3a54e1be5f1a",
@@ -10266,11 +8519,14 @@
   "4016ec3851d5",
   "4043d3af37d8",
   "40720cbeb28e",
+  "4087c376a7eb",
   "41452a837a88",
   "416afd6e57dc",
+  "4174b7ae3379",
   "421bc7429e9e",
   "4230d8bd9cd8",
   "42365bd60379",
+  "429307fa9051",
   "42dd976d913f",
   "42f8f1c3dc09",
   "43cc580d12bd",
@@ -10287,6 +8543,7 @@
   "471662158658",
   "471a9ec5e947",
   "478010dbd9f9",
+  "47c2dd930347",
   "48cb6d4ce846",
   "48da566c778c",
   "49125c2981f7",
@@ -10655,6 +8912,7 @@
   "ac7afe8ada26",
   "ac946031d702",
   "acad7bc6ea49",
+  "acc7ca9a4571",
   "acf3952063c2",
   "acfaaaff9f07",
   "ad0e956d7b1a",
@@ -10785,6 +9043,7 @@
   "cb0ed67180ae",
   "cbaa7f1b73f3",
   "cbb2bf15749e",
+  "cbe9e3865cd3",
   "cc06090577c9",
   "cc3c03aa8632",
   "cc3f967f64bc",
@@ -10881,6 +9140,7 @@
   "e75603543a3a",
   "e78c77faebfc",
   "e7a69dddd93b",
+  "e80ccc80d0b9",
   "e86abbd52ec1",
   "e894c091eed2",
   "e901e8353b7b",
@@ -10912,6 +9172,7 @@
   "ef927d0bd4c0",
   "f02f75cd9f77",
   "f07279a8b0e8",
+  "f0a529804e9f",
   "f0e9e979b316",
   "f12478ed2328",
   "f1537470e073",
